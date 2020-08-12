@@ -9,18 +9,9 @@ Items should be consumable, wear out, or otherwise not be able to last forever.
 
 Having permanent items causes them to accumulate within the economy over time, and eventually (with enough continued supply) become less valuable due to losing their intended rarity.
 
-Every item that is not best-in-slot becomes effectively worthless if there is ample availability of an objectively better item of that type.
+Every item that is not best-in-slot becomes effectively worthless if there is ample availability of an objectively better item of that type, which reduces a player's decision to buy a particular item down to a stat check.
 
-## No junk items
-
-Every item should have inherent value, and be usable for something, whether that be directly consumable (or fed into a game system), or as a crafting ingredient for another useful item.
-
-## No direct trading of glory
-Glory is meant to be a generic gameplay currency, not a medium of exchange between players.
-
-## NPCs don't buy items
-
-Being able to sell items back to the game (NPCs) is a way to . This suggests that there are some items that are fundamentally of no value to the game, and exist only to be converted to glory, at which point they could have just been given the glory to begin with.
+Players should have to think about how appropriate their purchase is for what they are going to use it for (i.e. not using the best items for something where a worse item would perform just as well), and cost efficiency of each item (i.e. the damage dealt per currency spent for a weapon).
 
 ## Player item production should be more efficient than buying from NPCs
 
@@ -38,6 +29,22 @@ Example of bars per minute, with the goal of getting swords (either from buying 
 Buying items from NPC shops is meant to be an expensive convenience and a supplement to the crafting process, and not something that players rely on.
 
 For this reason shop prices should be more expensive than what would seem reasonable. Players with excess glory may use shops as a way to buy a time shortcut to the items they want, but they should not be able to do so indefinitely. Their glory should run out quickly with excessive shop usage.
+
+## NPCs don't buy items
+
+Being able to sell an item back to the game (NPC shops) would create a minimum value for that item, that is not determined by other players. 
+
+Another problem is the inverse of the above principle, where if selling items to shops is a more time efficient way of gaining glory, then doing the actual content that is intended to be the main source of glory (and hopefully source of more fun) becomes less rewarding.
+
+## No junk items
+
+Every item should have inherent value, and be usable for something, whether that be directly consumable (or fed into a game system), or as a crafting ingredient for another useful item.
+
+This also relates to the **NPCs don't buy items** principle, as if there are junk items with fundamentally no value to the game, and exist only to be converted to glory through a shop (and therefore have a minimum glory value), then the player could have just been given the glory instead of the item on receiving it.
+
+## No direct trading of glory
+
+Glory is meant to be a generic gameplay currency, not a medium of exchange between players.
 
 
 ### Insightful articles:
