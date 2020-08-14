@@ -8,7 +8,7 @@ White vale
 
 Valley of death
 * In the swamp area on vampire island
-* Zombies, death knight (armoured zombie, crypt warden variant), rat,
+* Zombies, death knight (armoured zombie, crypt warden variant), rat, adumbral (shadow, ghost variant)
 * Boss: Deathbinder - Necromancer
 
 Items:
