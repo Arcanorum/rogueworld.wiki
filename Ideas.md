@@ -23,11 +23,11 @@ Base staff to upgrade into other versions.
 Energy blast. Basic mid range attack, low magic damage, high energy cost.
 Crafted from wood.
 
-### Shock bolt / Shock gem
+### Shock gem / Shock staff/ Shock bolt
 Low damage, high armour pierce, high move speed.
 If another entity is close another bolt will spawn moving towards it. Damage decreases with each jump.
 
-### Ice shard / Ice gem
+### Ice gem / Ice staff / Ice shard
 Slows target briefly on hit.
 Used by mountain creatures.
 
