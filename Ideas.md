@@ -18,13 +18,27 @@
 Low damage, short range, high attack rate, beginner weapon, physical damage
 Feathers + bones
 
-### Fire dart
-Low damage, short range, high attack rate, magic and physical damage, causes burning
-Fire gem + Feathers
-Fire gem + Feather dart
+### Shock bolt
+Low damage, high armour pierce, high move speed.
+If another entity is close another bolt will spawn moving towards it. Damage decreases with each jump.
+
+### Ice bolt / Ice gem
+Slows target briefly on hit.
+Used by mountain creatures.
+
+# Structures
+
+Enchantment table
+
+Crafting station for combining items to add magical effects.
+i.e. Iron sword + fire gems = Iron sword of fire
+Feathers + fire gems = Feather darts of fire
 
 # Creatures
 
 ### Phoenix
-Hawk variant. Magic projectile attack (fire darts)
-Drops: Fire darts, phoenix ashes, fire gems
+Hawk variant. Magic projectile attack (Feather darts of fire)
+Drops: Feather darts of fire, phoenix ashes, fire gems
+
+### Battle-mage
+Knight-Mage hybrid. A few around the city. Casts ward, shock bolt.
