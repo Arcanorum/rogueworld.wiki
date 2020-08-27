@@ -18,11 +18,16 @@
 Low damage, short range, high attack rate, beginner weapon, physical damage
 Feathers + bones
 
-### Shock bolt
+### Staff
+Base staff to upgrade into other versions.
+Energy blast. Basic mid range attack, low magic damage, high energy cost.
+Crafted from wood.
+
+### Shock bolt / Shock gem
 Low damage, high armour pierce, high move speed.
 If another entity is close another bolt will spawn moving towards it. Damage decreases with each jump.
 
-### Ice bolt / Ice gem
+### Ice shard / Ice gem
 Slows target briefly on hit.
 Used by mountain creatures.
 
