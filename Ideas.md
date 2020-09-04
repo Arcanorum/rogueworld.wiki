@@ -23,7 +23,7 @@ Base staff to upgrade into other versions.
 Energy blast. Basic mid range attack, low magic damage, high energy cost.
 Crafted from wood.
 
-### Shock gem / Shock staff/ Shock bolt
+### Shock gem / Shock staff / Shock bolt
 Low damage, high armour pierce, high move speed.
 If another entity is close another bolt will spawn moving towards it. Damage decreases with each jump.
 
@@ -47,3 +47,9 @@ Drops: Feather darts of fire, phoenix ashes, fire gems
 
 ### Battle-mage
 Knight-Mage hybrid. A few around the city. Casts ward, shock bolt.
+
+### Spirits
+Enchantment mobs, have some kind of effect on nearby creatures.
+Spirit of fury - Attack rate increase
+Spirit of haste - Move rate increase
+Spirit of mending - Heal over time
