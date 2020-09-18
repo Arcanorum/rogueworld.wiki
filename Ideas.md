@@ -31,6 +31,9 @@ If another entity is close another bolt will spawn moving towards it. Damage dec
 Slows target briefly on hit.
 Used by mountain creatures.
 
+### Agonite
+New metal tier, red
+
 # Structures
 
 Enchantment table
