@@ -48,7 +48,7 @@ Feathers + fire gems = Feather darts of fire
 Hawk variant. Magic projectile attack (Feather darts of fire)
 Drops: Feather darts of fire, phoenix ashes, fire gems
 
-### Battle-mage
+### Spellsword
 Knight-Mage hybrid. A few around the city. Casts ward, shock bolt.
 
 ### Spirits
@@ -56,3 +56,18 @@ Enchantment mobs, have some kind of effect on nearby creatures.
 Spirit of fury - Attack rate increase
 Spirit of haste - Move rate increase
 Spirit of mending - Heal over time
+
+# Mechanics
+
+### Special abilities
+
+Players can unlock special abilities that they can use at will without needing an item.
+They can be unlocked by doing certain challenges. i.e. Beat dungeon X without taking damage
+
+## Shadow dash
+
+Teleport behind the first target in front of the player like assassins do.
+
+## Spawn grass scamps
+
+Summon a group of grass scamps like the great gnarl does.
