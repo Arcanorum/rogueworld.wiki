@@ -62,7 +62,9 @@ Spirit of mending - Heal over time
 ## Special abilities
 
 Players can unlock special abilities that they can use at will without needing an item.
-They can be unlocked by doing certain challenges. i.e. Beat dungeon X without taking damage
+They can be unlocked by doing certain challenges. i.e. Beat dungeon X without taking damage.
+Can be then be bought from the special ability shop for death points.
+Abilities are lost on death and must be bought again.
 
 ### Shadow dash
 
@@ -71,3 +73,13 @@ Teleport behind the first target in front of the player like assassins do.
 ### Spawn grass scamps
 
 Summon a group of grass scamps like the great gnarl does.
+
+### Pilfer
+
+Gain a random item from the drop list of the target if standing behind them. Inspired by the bandits.
+
+## Death points (?)
+
+On death, gain an amount of death points based on how much total exp you lost when you last died.
+These points can be used to unlock the above special abilities. Works like a shop where the abilities have a cost to them.
+These points are locked to a character and cannot be traded.
