@@ -59,15 +59,15 @@ Spirit of mending - Heal over time
 
 # Mechanics
 
-### Special abilities
+## Special abilities
 
 Players can unlock special abilities that they can use at will without needing an item.
 They can be unlocked by doing certain challenges. i.e. Beat dungeon X without taking damage
 
-## Shadow dash
+### Shadow dash
 
 Teleport behind the first target in front of the player like assassins do.
 
-## Spawn grass scamps
+### Spawn grass scamps
 
 Summon a group of grass scamps like the great gnarl does.
