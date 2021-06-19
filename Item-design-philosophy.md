@@ -1,4 +1,3 @@
-# Item design philosophy
 Items should be designed with the following philosophy in mind.
 
 
