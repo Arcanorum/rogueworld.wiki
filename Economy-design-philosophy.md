@@ -36,7 +36,7 @@ Being able to sell an item back to the game (NPC shops) would create a minimum v
 
 Another problem is the inverse of the above principle, where if selling items to shops is a more time efficient way of gaining glory, then doing the actual content that is intended to be the main source of glory (and hopefully source of more fun) becomes less rewarding.
 
-## No junk items
+## No "junk" items
 
 Every item should have inherent value, and be usable for something, whether that be directly consumable (or fed into a game system), or as a crafting ingredient for another useful item.
 
