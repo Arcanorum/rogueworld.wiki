@@ -42,10 +42,5 @@ Every item should have inherent value, and be usable for something, whether that
 
 This also relates to the **NPCs don't buy items** principle, as if there are junk items with fundamentally no value to the game, and exist only to be converted to glory through a shop (and therefore have a minimum glory value), then the player could have just been given the glory instead of the item on receiving it.
 
-## No direct trading of glory
-
-Glory is meant to be a generic gameplay currency, not a medium of exchange between players.
-
-
 ### Insightful articles:
 * https://www.gamasutra.com/view/feature/134576/virtual_economic_theory_how_mmos_.php?print=1
