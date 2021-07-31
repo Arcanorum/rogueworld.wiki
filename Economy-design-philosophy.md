@@ -9,7 +9,7 @@ Items should be consumable, wear out, or otherwise not be able to last forever.
 
 Having permanent items causes them to accumulate within the economy over time, and eventually (with enough continued supply) become less valuable due to losing their intended rarity.
 
-Every item that is not best-in-slot becomes effectively worthless if there is ample availability of an objectively better item of that type, which reduces a player's decision to buy a particular item down to a stat check.
+Every item that is not best-in-slot becomes effectively worthless if there is ample availability of an objectively better item of that type, which reduces a player's decision to pursue getting a particular item down to a stat check.
 
 Players should have to think about how appropriate their purchase is for what they are going to use it for (i.e. not using the best items for something where a worse item would perform just as well), and cost efficiency of each item (i.e. the damage dealt per currency spent for a weapon).
 
