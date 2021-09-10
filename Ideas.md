@@ -23,6 +23,10 @@ Base staff to upgrade into other versions.
 Energy blast. Basic mid range attack, low magic damage, high energy cost.
 Crafted from wood.
 
+### Ghostly arrows
+Arrows that can pass through multiple targets, damaging each one.
+Encourages lining up targets to be effective.
+
 ### Shock gem / Shock staff / Shock bolt
 Low damage, high armour pierce, high move speed.
 If another entity is close another bolt will spawn moving towards it. Damage decreases with each jump.
