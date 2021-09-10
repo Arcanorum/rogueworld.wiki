@@ -32,6 +32,20 @@ Effective when used on grouped targets.
 Slows target briefly on hit.
 Used by mountain creatures.
 
+### Brazier
+Can be placed on the ground (like a trap).
+Any projectiles that move onto it will have a burn effect on hit added.
+Encourages planning and good positioning to be effective.
+
+### Bowl/Fountain
+A set of potionry items, like potions, but can be used by many players (or other creatures) from a single use.
+When used, places a bowl-looking object on the ground (like a trap) for a set amount of time.
+Any creatures that move onto it will have a status effect applied to them.
+Allows potionry to be used more as part of the support/healer archetype. Set down a single bowl to be able to offer healing to your whole team.
+- Healing bowl: Adds health regen status effect.
+- Energy bowl: Adds energy regen status effect.
+- Cure bowl: Adds cure status effect.
+- Anti-freeze bowl: Adds cold resistance status effect.
 
 # Structures
 
@@ -72,10 +86,6 @@ Teleport behind the first target in front of the player like assassins do.
 ### Spawn grass scamps
 
 Summon a group of grass scamps like the great gnarl does.
-
-### Pilfer
-
-Gain a random item from the drop list of the target if standing behind them. Inspired by the bandits.
 
 ## Death points (?)
 
