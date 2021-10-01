@@ -5,6 +5,9 @@ Pros:
 Cons:
 
 Problems:
+* Hard to differentiate clan bases from static map-owned structures.
+* * Remove fixed structures/settlements/POIs? Just have player-made POIs? Or more organic, non-structural POIs?
+
 * Bases can be built around spawn points for players and mobs.
 * * Make mobs not spawn in set locations, but instead randomly around the world, so clans can't build "zoos" around mob spawners to just farm them easily/restrict access to other players.
 * * Some kind of main road around the world that players are spawned on to that can't be built on?
