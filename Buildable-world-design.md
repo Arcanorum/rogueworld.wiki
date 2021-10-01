@@ -2,9 +2,16 @@
 
 Pros:
 
+* Dynamic content, different as the world evolves.
+
 Cons:
 
+* Less tailored new user experience.
+
 Problems:
+* Updating the game world map with existing structures? i.e. a base already in a place I want to change the geography of.
+  * Allow "refunding" the clan the lost structures if things have to be removed to make space?
+
 * Hard to differentiate clan bases from static map-owned structures.
   * Remove fixed structures/settlements/POIs? Just have player-made POIs? Or more organic, non-structural POIs?
 
