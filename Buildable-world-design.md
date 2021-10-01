@@ -4,6 +4,8 @@ Pros:
 
 * Dynamic content, different as the world evolves.
 
+* More "io"-like.
+
 Cons:
 
 * Less tailored new user experience.
