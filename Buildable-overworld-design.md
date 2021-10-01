@@ -1,4 +1,4 @@
-
+The ability for players to build whatever structures they want around the overworld.
 
 Pros:
 
@@ -9,6 +9,10 @@ Pros:
 Cons:
 
 * Less tailored new user experience.
+
+* Areas of content can be blocked off by other players.
+
+* Favours established players that already have a base/access to resources.
 
 Problems:
 * Updating the game world map with existing structures? i.e. a base already in a place I want to change the geography of.
