@@ -1,5 +1,7 @@
 The ability for players to build whatever structures they want around the overworld.
 
+The aim would be to encourage players to create their own settlements (from primitive wooden huts to elaborate fortresses) by giving them a set of structural building blocks (walls, doors, crafting stations, banks, and other facilities that facilitate new gameplay).
+
 Pros:
 
 * Dynamic content, different as the world evolves.
