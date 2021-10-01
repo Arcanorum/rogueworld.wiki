@@ -1,0 +1,18 @@
+
+
+Pros:
+
+Cons:
+
+Problems:
+* Bases can be built around spawn points for players and mobs.
+* * Make mobs not spawn in set locations, but instead randomly around the world, so clans can't build "zoos" around mob spawners to just farm them easily/restrict access to other players.
+* * Some kind of main road around the world that players are spawned on to that can't be built on?
+* * Maybe spawner "totems"/"burrows"/"portals"/whatever that spawn randomly around the world that pump out mobs. World has N amount of max mobs it can have, so if there is less space due to many bases taking up space, then the existing space becomes more packed with mobs?
+
+* Light emitting structures can be used to tank player's client performance
+* * Limit them per clan?
+* * Remove entirely?
+* * Can't just make them require some resource to keep on as even if they can be used momentarily to grief clients it is unacceptable
+* * Is it basically already the case for things like fire staffs?
+* * Maybe something else can give the client performance boost needed to be able to just power through it?
