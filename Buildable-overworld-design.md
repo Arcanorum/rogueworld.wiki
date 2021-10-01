@@ -2,13 +2,13 @@ The ability for players to build whatever structures they want around the overwo
 
 The aim would be to encourage players to create their own settlements (from primitive wooden huts to elaborate fortresses) by giving them a set of structural building blocks (walls, doors, crafting stations, banks, and other facilities that facilitate new gameplay).
 
-Pros:
+## Pros
 
 * Dynamic content, different as the world evolves.
 
 * More "io"-like.
 
-Cons:
+## Cons
 
 * Less tailored new user experience.
 
@@ -16,7 +16,7 @@ Cons:
 
 * Favours established players that already have a base/access to resources.
 
-Problems:
+## Problems
 * Updating the game world map with existing structures? i.e. a base already in a place I want to change the geography of.
   * Allow "refunding" the clan the lost structures if things have to be removed to make space?
 
