@@ -37,6 +37,7 @@ This would be a radical change in the core of the game, and would be an experime
 * Light emitting structures can be used to tank player's client performance.
   * Limit them per clan?
   * Remove entirely?
+  * Remove night on overworld?
   * Can't just make them require some resource to keep on as even if they can be used momentarily to grief clients it is unacceptable.
   * Is it basically already the case for things like fire staffs?
   * Maybe something else can give the client performance boost needed to be able to just power through it?
