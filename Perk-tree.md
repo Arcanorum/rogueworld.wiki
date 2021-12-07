@@ -1,25 +1,47 @@
 >**_Melee_** +5% melee weapon attack speed
->>**_DPS_** +5% melee weapon damage
+>>**_Strength_** +5% melee weapon damage
 >>>**_Sharp weapons_** +10% bleeding duration
 >>>
 >>>**_Blunt weapons_** +10% broken bones duration
 >>
->> **_Tank_** +5% hitpoints
->>>+%5 defence
+>>**_Endurance_** +5% max hitpoints
+>>>**_Durability_** +%5 defence
 >>>
->>>>-5% status effect duration
+>>>>**_Resistance_** -5% status effect duration
 >>>
->>>-5% food consumption
+>>>**_Fasting_** -5% food consumption
 >>>
->>>>+5% food from items
->
->>**_Burst_** +5% melee weapon attack speed
->>>+10% surprise damage
->>>+5% move speed
+>>>>**_Rations_** +5% food from items
+>>
+>>**_Initiative_** +5% melee weapon attack speed
+>>>**_Surprise_** +10% surprise damage
+>>>
+>>>**_Haste_**+5% move speed
 >
 >**_Ranged_** +5% ranged weapon attack speed
+>>**_Precision_** +5% ranged weapon attack speed
+>>
+>>**_Preparation_** +5% trap activation speed
+>>
+>>**_Ingenuity_** +5% status effect duration
 >
 >**_Magic_** +5% magic weapon attack speed
+>>**_Elemental_** +5% status effect duration
+>>>**_Destruction_** +5% magic weapon damage
+>>>
+>>>**_Creation_** +5% construct hitpoints
+>>
+>>**_Light_** +5% healing given
+>>>**_Healing_** +5% healing given
+>>>
+>>>**_Enchanting_** +5% enchantment duration
+>>
+>>**_Dark_** +5% healing received
+>>>**_Blood I_** +5% max hitpoints
+>>>>**_Blood II_** +5% max hitpoints
+>>>
+>>>**_Summoning I_** +5% hitpoint regeneration
+>>>>**_Summoning II_** +5% minion max hitpoints
 >
 >**_Gathering_** +5% gathering speed
 >
@@ -28,5 +50,31 @@
 >>**_Mining_** +5% ore gathering speed
 >>
 >>**_Foraging_**+5% food gathering speed
-
-etc.
+>
+>**_Weaponry_** -5% weapon crafting speed
+>
+>>**_Melee_** -10% melee weapon crafting speed
+>>>**_Blades_** +5% sword & dagger weapon quantity crafted
+>>>
+>>>**_Blunts_** +5% hammer weapon quantity crafted
+>>
+>>**_Ranged_** -5% ranged weapon crafting speed
+>>>**_Archery_** +5% bow & arrow quantity crafted
+>>>
+>>>**_Thrown_** +5% thrown weapon quantity crafted
+>>
+>>**_Magic_** -5% magic weapon crafting speed
+>>>**_Staffs_** +5% staff quantity crafted
+>>>
+>>>**_Scrolls_** +5% scroll quantity crafted
+>
+>**_Armoury_** -5% armour crafting speed
+>
+>>**_Light I_** +5% robe quantity crafted
+>>>**_Light II_** +5% robe quantity crafted
+>>
+>>**_Medium I_** +5% cloak quantity crafted
+>>>**_Medium II_** +5% cloak quantity crafted
+>>
+>>**_Heavy I_** +5% panoply quantity crafted
+>>>**_Heavy II_** +5% panoply quantity crafted
