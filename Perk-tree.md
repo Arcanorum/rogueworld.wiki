@@ -39,7 +39,7 @@
 
   - **_Ingenuity_** +5% status effect duration
 
-    - **_Poisons_** +5% damage dealt
+    - **_Poisons_** +5% poison damage
 
 - **_Magic_** +5% magic weapon attack speed
 
