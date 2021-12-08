@@ -27,9 +27,19 @@
 
   - **_Precision_** +5% ranged weapon attack speed
 
-  - **_Preparation_** +5% trap activation speed
+    - **_Vulnerability_** +5% ranged weapon defence penetration
+
+    - **_Criticality_** +5% ranged weapon damage against targets with a status effect
+
+  - **_Preparation_** +5% inventory weight
+
+    - **_Trapping_** -5% trap activation speed
+
+    - **_???_** +5% max food
 
   - **_Ingenuity_** +5% status effect duration
+
+    - **_Poisons_** +5% damage dealt
 
 - **_Magic_** +5% magic weapon attack speed
 
