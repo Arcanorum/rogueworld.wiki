@@ -5,47 +5,49 @@ Benefits include more efficient food sources and rarer crafting materials.
 # Biomes
 
 ## Plains
-Creatures: Goblin
-Bosses:
-Hazards: None
-Hunting: Rabbit
-Forage: Berry
-Best farmables: Potato
+* Creatures: Goblin
+* Bosses: ???
+* Hazards: None
+* Hunting: Rabbit
+* Forage: Berry
+* Best farmables: Potato
 
 ## Desert
-Creatures: Mummy, Scorpion
-Bosses: Pharaoh
-Hazards: Sandstorm (all actions take longer)
-Hunting: 
-Forage: Date
-Best farmables: Tomato
+* Creatures: Mummy, Scorpion
+* Bosses: Pharaoh
+* Hazards: Sandstorm (all actions take longer)
+* Hunting: ???
+* Forage: Date
+* Best farmables: Tomato
 
 ## Jungle
-Creatures: Spider, Jaguar, Lizardman
-Bosses: Dragonewt
-Hazards: Outbreak (randomly afflicted with disease, disease spreads faster)
-Hunting: Fowl
-Forage: Avocado
-Best farmables: Eggplant
+* Creatures: Spider, Jaguar, Lizardman
+* Bosses: Dragonewt
+* Hazards: Outbreak (randomly afflicted with disease, disease spreads faster)
+* Hunting: Fowl
+* Forage: Avocado
+* Best farmables: Eggplant
 
 ## Mountain
-Creatures: Dwarf, Ork
-Bosses: Dwarf King, Ork shaman
-Hazards: Snowstorm (randomly afflicted with chill, chill lasts longer)
-Hunting: Sheep
-Forage: Nuts
-Best farmables: Pumpkin
+* Creatures: Dwarf, Ork
+* Bosses: Dwarf King, Ork shaman
+* Hazards: Snowstorm (randomly afflicted with chill, chill lasts longer)
+* Hunting: Sheep
+* Forage: Nuts
+* Best farmables: Pumpkin
 
 ## Cursed
-Creatures: Bat, Zombie, Vampire
-Bosses: Blood Lord, Lich
-Hazards: Always night
-Forage: Mushrooms
-Best farmables: Spinach
+* Creatures: Bat, Zombie, Vampire
+* Bosses: Blood Lord, Lich
+* Hazards: Always night
+* Hunting: ???
+* Forage: Mushrooms
+* Best farmables: Spinach
 
 ## Volcano
-Creatures: Imp, Hellhound, Dragon
-Bosses: Cerberus
-Hazards: Eruption (rocks falling onto random tiles)
-Forage: None
-Best farmables: All
+* Creatures: Imp, Hellhound, Dragon
+* Bosses: Cerberus
+* Hazards: Eruption (rocks falling onto random tiles)
+* Hunting: None
+* Forage: None
+* Best farmables: All
