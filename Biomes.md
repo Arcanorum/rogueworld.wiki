@@ -6,6 +6,7 @@ Benefits include more efficient food sources and rarer crafting materials.
 
 ## Plains
 Creatures: Goblin
+Bosses:
 Hazards: None
 Hunting: Rabbit
 Forage: Berry
@@ -13,19 +14,23 @@ Best farmables: Potato
 
 ## Desert
 Creatures: Mummy, Scorpion
+Bosses: Pharaoh
 Hazards: Sandstorm (all actions take longer)
+Hunting: 
 Forage: Date
 Best farmables: Tomato
 
 ## Jungle
-Creatures: Spider
+Creatures: Spider, Jaguar, Lizardman
+Bosses: Dragonewt
 Hazards: Outbreak (randomly afflicted with disease, disease spreads faster)
-Hunting: Chicken
+Hunting: Fowl
 Forage: Avocado
 Best farmables: Eggplant
 
 ## Mountain
-Creatures: Troll
+Creatures: Dwarf, Ork
+Bosses: Dwarf King, Ork shaman
 Hazards: Snowstorm (randomly afflicted with chill, chill lasts longer)
 Hunting: Sheep
 Forage: Nuts
@@ -33,12 +38,14 @@ Best farmables: Pumpkin
 
 ## Cursed
 Creatures: Bat, Zombie, Vampire
+Bosses: Blood Lord, Lich
 Hazards: Always night
 Forage: Mushrooms
 Best farmables: Spinach
 
 ## Volcano
-Creatures: Dragons
+Creatures: Imp, Hellhound, Dragon
+Bosses: Cerberus
 Hazards: Eruption (rocks falling onto random tiles)
 Forage: None
 Best farmables: All
