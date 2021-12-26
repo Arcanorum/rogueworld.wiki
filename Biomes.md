@@ -11,6 +11,12 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: Rabbit
 * Forage: Berry
 * Best farmables: Potato
+* Materials:
+  * Bone (basic tools & weapons)
+  * Copper (metal tools, heavy armour)
+  * Fur (medium armour)
+  * Flax (light armour)
+  * Clay (kiln, cooking) (jugs, water for desert) (brick walls)
 
 ## Desert
 * Creatures: Mummy, Scorpion
@@ -19,6 +25,10 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: ???
 * Forage: Date
 * Best farmables: Tomato
+* Materials:
+  * Iron (metal tools, heavy armour)
+  * Leather (medium armour)
+  * Cotton (light armour)
 
 ## Jungle
 * Creatures: Spider, Jaguar, Lizardman
@@ -27,6 +37,10 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: Fowl
 * Forage: Avocado
 * Best farmables: Eggplant
+* Materials:
+  * Dungium (metal tools, heavy armour)
+  * Scales (medium armour)
+  * Silk (light armour)
 
 ## Mountain
 * Creatures: Dwarf, Ork
@@ -35,6 +49,9 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: Sheep
 * Forage: Nuts
 * Best farmables: Pumpkin
+* Materials:
+  * Agonite (metal, heavy armour)
+  * Wool (medium armour)
 
 ## Cursed
 * Creatures: Bat, Zombie, Vampire
@@ -43,6 +60,8 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: ???
 * Forage: Mushrooms
 * Best farmables: Spinach
+* Materials:
+  * Noctis (heavy armour)
 
 ## Volcano
 * Creatures: Imp, Hellhound, Dragon
@@ -51,3 +70,5 @@ Benefits include more efficient food sources and rarer crafting materials.
 * Hunting: None
 * Forage: None
 * Best farmables: All
+* Materials:
+  * Noctis (heavy armour)
