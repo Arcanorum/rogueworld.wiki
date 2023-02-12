@@ -15,4 +15,4 @@ _Core values: Community membership, belongingness, acceptance._
 
 
 ## Considerations
-- Too many cooks problem. _"We have too many cooks, not enough farmers, some people need to respec"_
+- [Too many cooks](https://en.wiktionary.org/wiki/too_many_cooks_spoil_the_broth) problem. _"We have too many cooks, not enough farmers, some people need to respec"_
