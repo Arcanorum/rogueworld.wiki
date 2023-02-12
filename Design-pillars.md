@@ -7,7 +7,7 @@ _Core values: Community membership, belongingness, acceptance._
   - Drive recognition of the player among the group. "Timmy built a new farm area", "Janie is best at making magic gear".
 - **Dependency**: You depend on other players, so don't piss them off. Other players depend on you too, so they better not piss you off either.
 - **Specialisation**: Sacrifice independence for power. Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
-- **Purpose**: Your purpose in the game world, and to other players. "We need you to upgrade the main doors", "Can someone enchant this for me pls?"
+- **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade the main doors"_, _"Can someone enchant this for me pls?"_
 
 ### Mechanics:
 - **Jobs**: Do a particular thing better than others. Player's strive for efficiency, working together to cover the areas that other jobs don't cover is more efficient than one player trying to do everything themselves.
