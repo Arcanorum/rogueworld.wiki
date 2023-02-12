@@ -12,3 +12,6 @@ _Core values: Community membership, belongingness, acceptance._
 ### Mechanics:
 - **Jobs**: Do a particular thing better than others. Player's strive for efficiency, working together to cover the areas that other jobs don't cover is more efficient than one player trying to do everything themselves.
 - **Guilds**: Groupings of players around particular archetypes and identities, collaboration on the evolution/meta of each role.
+
+### Considerations
+- Too many cooks problem. _"We have too many cooks, not enough farmers, some people need to respec"_
