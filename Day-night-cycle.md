@@ -14,14 +14,8 @@ The day phase should arrive with a sign of relief immediately following the nigh
 - **Restock**: For items that are useful in large quantities in short bursts (i.e. potions, ammunition), replenishing anything that is getting low.
 - **Expand**: Adding more potential to either the individual and/or the team. Upgrades to player equipment. Adding more facilities (farming, crafting, utility, etc.) to the base.
 
-
 ## Night
-Every night an invasion of hostile creatures will start, aiming to destroy the world tree.
-
-- Fight
-- Cooperate
-- Communicate: Players should prompt each other to act.
-- Survive: 
-- Defend
-- Consume weapons/consumables
-- Focused, intense
+Every night an invasion of hostile creatures will start, aiming to destroy the world tree. Players must come together to defend their base against the onslaught, while avoiding death themselves. The progress the players have made so far should be put to the test. With increasing intensity, players will need to remain focused under pressure and trust in their preparations.
+- **Fight**: Provoke all players to engage in combat. The opportunity for players to make a name for themselves. _"Wow Timmy wiped out half of them by themself"_, _"thanks for heal, I nearly died lol"_
+- **Cooperate**: Players should prompt each other to act. _"Need more help on east wall!"_, _"anyone have spare potions??"_
+- **Damage**: Undo some amount of the progress the players have made so far, setting them back just enough to trigger new demand for items during the next day phase. Cause a lot of weapons & consumables to get used up, so players doing item production based jobs remain relevant. Damage to structures around the base that need to be either repaired, replaced, or another layout considered entirely. Just enough of a setback to give players the opportunity to assess the efficacy of what they are doing, and whether they want to try a different option.
