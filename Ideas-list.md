@@ -18,6 +18,7 @@ Too much of a personal punishment. Means nothing to the team. They should be inc
 
 # No weight carry limit
 Players can carry as much stuff as they want.
+
 Risk of losing more stuff when killed.
 
 
