@@ -1,3 +1,5 @@
+Do a particular thing better than other players. Player's strive for efficiency, working together to cover the areas that other jobs don't cover is more efficient than one player trying to do everything themselves.
+
 Primarily economy focused. The way items are produced and how you set yourself apart.
 
 Certain items are locked behind certain jobs, so the team needs a variety of people doing different jobs among the community to reach the highest tiers of certain items, to know who they are specifically (get to know the other players who fill a certain niche), and to be on good terms with them (don't be a dick as you might want something from them).
