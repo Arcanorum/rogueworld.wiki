@@ -1,5 +1,3 @@
-# Jobs
-
 Primarily economy focused. The way items are produced and how you set yourself apart.
 
 Certain items are locked behind certain jobs, so the team needs a variety of people doing different jobs among the community to reach the highest tiers of certain items, to know who they are specifically (get to know the other players who fill a certain niche), and to be on good terms with them (don't be a dick as you might want something from them).
@@ -24,7 +22,7 @@ The team is constantly pressured by the game to gather resources from the world 
 
 ### Processing
 Survival requires primitive tools to gather other resources more efficiently. More advanced tools free up more time for player's to pursue more advanced jobs & classes.
-- Builder: Structures placed by a builder assemble faster and have a chance come fortified (given extra max HP).
-  - Mason: Can fortify any existing structure.
-- Weaponsmith: Higher chance to craft high quality grade weapon items. Only job that has a chance to craft masterwork grade weapon items.
-- Armorer: Higher chance to craft high quality grade clothing items. Only job that has a chance to craft masterwork grade clothing items.
+- **Builder**: Structures placed by a builder assemble faster and have a chance come fortified (given extra max HP).
+  - **Mason**: Can fortify any existing structure.
+- **Weaponsmith**: Higher chance to craft high quality grade weapon items. Only job that has a chance to craft masterwork grade weapon items.
+- **Armorer**: Higher chance to craft high quality grade clothing items. Only job that has a chance to craft masterwork grade clothing items.
