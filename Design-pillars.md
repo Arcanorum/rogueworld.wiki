@@ -1,3 +1,9 @@
+Consider the following "design pillars" to be the foundational aspects of the game vision, that can be thought of as lenses through which to scrutinise any ideas for the game.
+
+Provides a framework around which ideas can be fit into the game in a more harmonious and purposeful way, rather than just adding an idea "because it seems cool", even if it doesn't address a particular issue or enhance an existing feature.
+
+Mechanics should be designed such that they support one or more of these pillars.
+
 ## "The Tribe"
 _Core values: Community membership, belongingness, acceptance._
 
