@@ -18,7 +18,6 @@ _Core values: Community membership, belongingness, acceptance._
 ### Mechanics:
 - **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
 - **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Gear is still **not** class locked, can use whatever you like, but item type perks for each class, so players will want to use whatever is most efficient to use for their class.
-- **Guilds**: Groupings of players around particular archetypes and identities, collaboration on the evolution/meta of each role.
 - **[Day/night cycle](https://github.com/Arcanorum/rogueworld/wiki/Day-night-cycle)**
 
 ## Considerations
