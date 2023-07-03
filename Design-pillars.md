@@ -7,7 +7,7 @@
 ## "The Tribe"
 _Core values: Community membership, belongingness, acceptance._
 
-- **Sharing is caring**:
+- **Reciprocity**:
   - Prompt players to communicate and propose cooperation between each other. _"What do you need?"_
   - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
   - Drive recognition of the player among the group. _"Timmy built a new farm area"_, _"Janie is best at making magic gear"_.
