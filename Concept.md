@@ -31,9 +31,18 @@ Principles:
 - **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 ## No comfort zone
+Lean into how the most chaotic, stressful, and exciting part of many survival games is the very early-game experience right at the start, capturing that feeling of being thrown into a hostile environment and having to quickly cobble together some basic survival infrastructure from whatever resources are available, while there is still a genuine threat posed to the player from the game world.
+
+Often in these kinds of survival games, when the player reaches the point that they have firmly established themselves and set up a reliable and consistent income of resources, such as having built a large, well equipped and easily defended base, have a stockpile of rare resources saved up, and a farm to quickly, easily and safely generate any resource they may need more of, and have reached the end tier gear, then the threat of the game largely subsides and those games often enter a boring limbo period when there are no further challenges of meaningful threat to the player, and any loses to the player from any remaining threats can be recovered from relatively easily using the player's existing infrastructure. i.e. they can rebuild very easily, so losing items through character death loses impact.
+
+Allow base building with an emphasis on capturing
+ , heightened excitement
+Address the rapid drop-off of the excitement curve that occurs in many survival games after the very-early starting experience  of many   and the tendency for players to default to what they are used to from other games of the genre, 
+
 Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying. Get players to explore more perspectives of teamwork than what they might used to.
 
-Base building with an emphasis on capturing that feeling of being thrown into a hostile environment and having to cobble together some basic survival infrastructure from whatever resources are available.
+Pillars:
+- 
 - Being given a blank canvas to establish a relatively simple base on (every world generation starts off with no structures), and a set of constraints to work around (terrain, available resources, environmental threats).
 - The same kind of early-game experience of survival/crafting games (Minecraft, ARK, Rust) and strategy games (Age of Empires, Command & Conquer, StarCraft), having to do the best with a given starting state and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta strategy cannot be easily established/the game cannot be "solved".
 - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself. Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
