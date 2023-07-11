@@ -4,6 +4,8 @@ Rogueworld is a project with three main objectives:
 - Fill an apparent gap in the browser gaming space for an RPG with an emphasis on teamwork and fostering positive player interactions and community building, that also facilitates a simple drop-in-and-play format with minimal barriers to entry.
 - A personal challenge of game design, software development, and project management.
 
+# Design pillars
+
 ## End of the world
 Expanding the roguelike concept to the world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
