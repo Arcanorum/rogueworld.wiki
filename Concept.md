@@ -21,7 +21,7 @@ Each world generation should feel like it's own campaign in an RPG.
 ## Strength in numbers
 Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
 
-Principles:
+Pillars:
 - **Reciprocity**:
   - Prompt players to communicate and propose cooperation between each other. _"What do you need?"_
   - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
@@ -31,18 +31,24 @@ Principles:
 - **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 ## No comfort zone
-Lean into how the most chaotic, stressful, and exciting part of many survival games is the very early-game experience right at the start, capturing that feeling of being thrown into a hostile environment and having to quickly cobble together some basic survival infrastructure from whatever resources are available, while there is still a genuine threat posed to the player from the game world.
+
+Lean into how the most chaotic, stressful, and exciting part of many survival/crafting games (Minecraft, ARK, Rust) is often the very early-game experience right at the start, capturing that feeling of being thrown into a hostile environment and having to quickly cobble together some basic survival infrastructure from whatever resources are available, while there is still a genuine threat posed to the player from the game world.
 
 Often in these kinds of survival games, when the player reaches the point that they have firmly established themselves and set up a reliable and consistent income of resources, such as having built a large, well equipped and easily defended base, have a stockpile of rare resources saved up, and a farm to quickly, easily and safely generate any resource they may need more of, and have reached the end tier gear, then the threat of the game largely subsides and those games often enter a boring limbo state when there are no further challenges of meaningful threat to the player, and any loses to the player from any remaining threats can be recovered from relatively easily using the player's existing infrastructure. i.e. they can rebuild very easily, so losing items through character death loses impact.
 
-Allow base building with an emphasis on capturing
- , heightened excitement
-Address the rapid drop-off of the excitement curve that occurs in many survival games after the very-early starting experience  of many   and the tendency for players to default to what they are used to from other games of the genre, 
+The regeneration of the game world (which includes wiping all built structures) when the objective is accomplished, is a means of putting players in that more exciting early-game state more frequently, and discouraging players from optimising the fun out of the game.
 
-Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying. Get players to explore more perspectives of teamwork than what they might used to.
+Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying, due the tendency for players to default to what they are used to from other games of a genre.
+
+Get players to explore more perspectives of their team than what they might used to, and be better able to empathise with the benefits and constraints of players in other roles, and develop a more holistic understanding of what good teamwork looks like within the context of the game.
 
 Pillars:
-- 
-- Being given a blank canvas to establish a relatively simple base on (every world generation starts off with no structures), and a set of constraints to work around (terrain, available resources, environmental threats).
-- The same kind of early-game experience of survival/crafting games (Minecraft, ARK, Rust) and strategy games (Age of Empires, Command & Conquer, StarCraft), having to do the best with a given starting state and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta strategy cannot be easily established/the game cannot be "solved".
-- Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself. Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
+- **Adaptation**:
+  - Given players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
+  - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
+- **Make do / Exploration**
+  - Make players have to do what they can with a given starting state, and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta strategy cannot be easily established/the game cannot be "solved".
+  - Every map generation is unique, so nobody knows where the optimal places to build are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resource are.
+- **Impermanence**
+  - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
+  - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
