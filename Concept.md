@@ -6,6 +6,12 @@ Rogueworld is a project with three main objectives:
 
 # Design pillars
 
+> Consider the following "design pillars" to be the foundational aspects of the game vision, that can be thought of as lenses through which to scrutinise any ideas for the game.
+
+> Provides a framework around which ideas can be fit into the game in a more harmonious and purposeful way, rather than just adding an idea "because it seems cool", even if it doesn't address a particular issue or enhance an existing feature.
+
+> Mechanics should be designed such that they support one or more of these pillars.
+
 ## End of the world
 Expanding the roguelike concept to the world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
