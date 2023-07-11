@@ -19,8 +19,16 @@ Players aim to complete each world generation to trigger a new generation, as a 
 Each world generation should feel like it's own campaign in an RPG.
 
 ## Strength in numbers
-Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play.
-Almost everything seems to be PvP focused, with only minor or superficial teamwork elements.
+Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
+
+Principles:
+- **Reciprocity**:
+  - Prompt players to communicate and propose cooperation between each other. _"What do you need?"_
+  - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
+  - Drive recognition of the player among the group. _"Timmy expanded the farm area"_, _"Janie is best at making magic gear"_.
+- **Specialisation**: Sacrifice independence for power. Division of labour; Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
+- **Dependency**: You depend on other players, so don't piss them off. Other players depend on you too, so they better not piss you off either.
+- **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 ## No comfort zone
 Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying. Get players to explore more perspectives of teamwork than what they might used to.
