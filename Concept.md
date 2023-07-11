@@ -1,3 +1,20 @@
+# Goal
+Rogueworld is a mission
 
+## End of the world
+Expanding the roguelike concept to the world itself.
+A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
+Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
+Each world generation should feel like it's own campaign in an RPG.
 
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1bbebed9-a74c-4a99-9f55-8612a0200db0/dfiap5d-96d2ef3f-a2b7-4b62-8c13-cb6b1257a694.png/v1/fill/w_1024,h_768,q_80,strp/concept_art_of_medieval_city_during_night_by_inung48_dfiap5d-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6IlwvZlwvMWJiZWJlZDktYTc0Yy00YTk5LTlmNTUtODYxMmEwMjAwZGIwXC9kZmlhcDVkLTk2ZDJlZjNmLWEyYjctNGI2Mi04YzEzLWNiNmIxMjU3YTY5NC5wbmciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.jiJ2Jxn-d5FuCmoEevC_1MqHxAGvHULGicihv2wDoA8)
+## Strength in numbers
+Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play.
+Almost everything seems to be PvP focused, with only minor or superficial teamwork elements.
+
+## No comfort zone
+Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying. Get players to explore more perspectives of teamwork than what they might used to.
+
+Base building with an emphasis on capturing that feeling of being thrown into a hostile environment and having to cobble together some basic survival infrastructure from whatever resources are available.
+- Being given a blank canvas to plan a relatively simple base on, and a set of constraints to work around (geography, available resources, environmental threats).
+- The same kind of early-game experience of survival/crafting games (Minecraft, ARK, Rust) and strategy games (Age of Empires, Command & Conquer, StarCraft), having to do the best with a given starting state and manage with incomplete information.
+- Less emphasis on being a long-term persistent city-building sim, due to the impermanence of the world instance itself. Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned to maximise efficiency.
