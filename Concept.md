@@ -13,15 +13,24 @@ Rogueworld is a project with three main development objectives:
 > Mechanics should be designed such that they support one or more of these pillars.
 
 ## End of the world
-Expanding the roguelike concept to the world itself.
+Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
+
 Each world generation should feel like it's own campaign in an RPG.
+
+**Pillars**:
+- **Clear goal**:
+- **Replayability**:
+- **Embrace change**:
+
+**Mechanics**:
+- **Procedural generation**
 
 ## Strength in numbers
 Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
 
-Pillars:
+**Pillars**:
 - **Reciprocity**:
   - Prompt players to communicate and propose cooperation between each other. _"What do you need?"_
   - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
@@ -29,6 +38,10 @@ Pillars:
 - **Specialisation**: Sacrifice independence for power. Division of labour; Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
 - **Dependency**: You depend on other players, so don't piss them off. Other players depend on you too, so they better not piss you off either.
 - **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
+
+**Mechanics**:
+- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
+- **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
 
 ## No comfort zone
 
@@ -52,7 +65,3 @@ Get players to explore more perspectives of their team than what they might used
 - **Impermanence**
   - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
   - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
-
-**Mechanics**:
-- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
-- **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Gear is still **not** class locked, can use whatever you like, but item type perks for each class, so players will want to use whatever is most efficient to use for their class.
