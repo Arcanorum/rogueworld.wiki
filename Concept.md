@@ -42,7 +42,7 @@ Roleplaying with emphasis on frequent iterations of class archetypes/builds, esp
 
 Get players to explore more perspectives of their team than what they might used to, and be better able to empathise with the benefits and constraints of players in other roles, and develop a more holistic understanding of what good teamwork looks like within the context of the game.
 
-Pillars:
+**Pillars**:
 - **Adaptation**:
   - Given players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
   - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
@@ -52,3 +52,8 @@ Pillars:
 - **Impermanence**
   - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
   - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
+
+**Mechanics**:
+- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
+- **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Gear is still **not** class locked, can use whatever you like, but item type perks for each class, so players will want to use whatever is most efficient to use for their class.
+- **[Day/night cycle](https://github.com/Arcanorum/rogueworld/wiki/Day-night-cycle)**
