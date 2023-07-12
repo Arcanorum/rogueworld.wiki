@@ -22,10 +22,10 @@ Each world generation should feel like it's own campaign in an RPG.
 **Pillars**:
 - **Clear goal**:
 - **Replayability**:
-- **Embrace change**:
+- **Embracing change**:
 
 **Mechanics**:
-- **Procedural generation**
+- **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
 
 ## Strength in numbers
 Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
