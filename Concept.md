@@ -1,3 +1,20 @@
+# Pitch
+Rogueworld is a subversive take on the roguelike genre, one that takes the ending of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
+
+Players inhabit a series of procedurally generated game worlds, each with their own end boss, that when defeated, will trigger the generation of the next game world.
+
+The player's character is erased on death, but they can still spawn again as a new character on the same game world, giving them a new opportunity to try again, either with minor adjustments to their character's strategy based on how they performed in their previous run, or even to fulfil an entirely different role within the team based on what is in-demand by other players.
+
+Effective teamwork is essential to the players' shared end goal, with the boss generated with each game world intended to be too powerful to face alone.
+
+# Inspirations
+Realm of the Mad God
+- Drop in and play, light RPG elements with basic character customisation, emphasis on replayability by unlocking new classes to try.
+- Pseudo-round based, with the "realms" that are wiped upon defeating the end boss.
+
+Minecraft
+- Primitive base building, intense early-game, freedom to explore an unknown world.
+
 # Goal
 Rogueworld is a project with three main development objectives:
 - Make the creation of online multiplayer browser games more accessible and understandable to those just starting out, through demonstrating the application of relevant software development techniques within the context of a working product of a non-trivial scope, and to serve as a potential portfolio piece for those capable of and interested in contributing to open-source software.
