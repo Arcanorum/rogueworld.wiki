@@ -29,7 +29,7 @@ Rogueworld is a project with three main development objectives:
 
 > Mechanics should be designed such that they support one or more of these pillars.
 
-## End of the world
+## Rebirth
 Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
@@ -44,7 +44,7 @@ Each world generation should feel like it's own campaign in an RPG, with a decis
 **Mechanics**:
 - **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
 
-## Strength in numbers
+## The Tribe
 Address the lack of games in the multiplayer browser gaming space with a focus meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
 
 **Pillars**:
@@ -60,7 +60,7 @@ Address the lack of games in the multiplayer browser gaming space with a focus m
 - **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
 - **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
 
-## The great unknown
+## The Great Unknown
 
 Lean into how the most chaotic, stressful, and exciting part of many survival/crafting games (Minecraft, ARK, Rust) is often the very early-game experience right at the start, capturing that feeling of being thrown into a hostile environment and having to quickly cobble together some basic survival infrastructure from whatever resources are available, while there is still a genuine threat posed to the player from the game world.
 
