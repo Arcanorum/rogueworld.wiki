@@ -34,7 +34,7 @@ Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
 
-Each world generation should feel like it's own campaign in an RPG.
+Each world generation should feel like it's own campaign in an RPG, with a decisive end point.
 
 **Pillars**:
 - **Clear goal**:
@@ -60,7 +60,7 @@ Address the lack of games in the multiplayer browser gaming space with a focus m
 - **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
 - **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
 
-## No comfort zone
+## The great unknown
 
 Lean into how the most chaotic, stressful, and exciting part of many survival/crafting games (Minecraft, ARK, Rust) is often the very early-game experience right at the start, capturing that feeling of being thrown into a hostile environment and having to quickly cobble together some basic survival infrastructure from whatever resources are available, while there is still a genuine threat posed to the player from the game world.
 
@@ -74,11 +74,12 @@ Get players to explore more perspectives of their team than what they might used
 
 **Pillars**:
 - **Adaptation**:
-  - Given players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
+  - Give players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
   - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
 - **Make do / Exploration**
   - Make players have to do what they can with a given starting state, and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta strategy cannot be easily established/the game cannot be "solved".
-  - Every map generation is unique, so nobody knows where the optimal places to build are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resource are.
+  - Every map generation is unique, so nobody knows where the optimal places to build are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resources are.
+  - Encourage players to explore the unknown world and gather more information to make better decisions based on.
 - **Impermanence**
   - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
   - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
