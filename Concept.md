@@ -34,7 +34,7 @@ Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
 
-Each world generation should feel like it's own campaign in an RPG, with a decisive end point.
+Each world generation should feel like it's own campaign in an RPG.
 
 **Pillars**:
 - **Clear goal**:
