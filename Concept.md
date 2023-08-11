@@ -1,5 +1,5 @@
 # Pitch
-Rogueworld is a subversive take on the roguelike genre, one that takes the ending of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
+Rogueworld is a subversive take on the roguelike genre, one that takes the ending/death of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
 
 Players inhabit a series of procedurally generated game worlds, each with their own end boss, that when defeated, will trigger the generation of the next game world.
 
