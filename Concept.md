@@ -1,9 +1,15 @@
 # Pitch
 Rogueworld is a subversive take on the roguelike genre, one that takes the ending/death of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
 
-Players inhabit a series of procedurally generated game worlds, each with their own end boss, that when defeated, will trigger the generation of the next game world.
-
-The player's character is erased on death, but they can still spawn again as a new character on the same game world, giving them a new opportunity to try again, either with minor adjustments to their character's strategy based on how they performed in their previous run, or even to fulfil an entirely different role within the team based on what is in-demand by other players.
+- Players are spawned into a series of procedurally generated game worlds.
+- They must hunt down and defeat some end boss that exists somewhere out in the world.
+  - _e.g. The Ender Dragon in Minecraft, but featuring  a wider roster of potential bosses._
+- When the boss is defeated, that world will then be considered completed/"saved", and a new world generation will be triggered, with players being prompted to enter this next iteration, leaving their current character behind.
+- Players' characters don't transfer between worlds, but a player may recreate a previous character build, or try something different entirely.
+  - _e.g. Experimenting with different champions/builds in each match of a MOBA, as you level up and acquire gear & abilities, but still start from scratch every match._
+- When dying on a world, the player's current character is erased. Their character cannot be respawned.
+- The player can still spawn again on this same world, but as a new character, giving them a new opportunity to try again, either with minor adjustments to their previous character's strategy based on how they performed in their previous run, or even to fulfil an entirely different role within the team based on what is in-demand by other players at the time.
+  - _e.g. Similar to class switching in team based shooters like TF2/Overwatch/Battlefield to better balance a team composition as needed._
 
 Effective teamwork is essential to the players' shared end goal, with the boss generated with each game world intended to be too powerful to face alone.
 
