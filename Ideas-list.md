@@ -26,3 +26,11 @@ Risk of losing more stuff when killed.
 All storage is shared across all players.
 Available resources can be accessed by anyone.
 Up to each player to decide if they want to give stuff away, potentially to trolls who will just waste it or log out.
+
+# Very limited initial class options
+### Problem
+The new user experience for many RPGs can be very overwhelming for those not familiar with the genre, being bombarded by many options for character customisation (classes, stats, appearance, etc.).
+This fundamental decision about how the user wants to play the game comes right at the start of the game, before they have even had a chance to play a single second of the game and learn something about the world & mechanics, leading to a disorienting experience & potentially regretted decisions later on.
+### Solution
+Keep the range of customisation options extremely limited for brand new players, potentially to just a single class with the simplest mechanics.
+A good candidate would be the bog standard [warrior](https://www.youtube.com/watch?v=fTiLb0yYxXU) archetype, with a clear way to be played, a low barrier for entry, and a low skill ceiling (encouraging players to branch out into more complex classes as they unlock them), with easy to obtain and self-explanatory equipment (swords, armour).
