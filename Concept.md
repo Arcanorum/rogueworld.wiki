@@ -1,3 +1,5 @@
+**move mechanics to their own pages**
+
 # Pitch
 Rogueworld is a subversive take on the roguelike genre, one that takes the ending/death of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
 
@@ -36,6 +38,7 @@ Rogueworld is a project with three main development objectives:
 > Mechanics should be designed such that they support one or more of these pillars.
 
 ## Rebirth
+
 Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
@@ -51,6 +54,7 @@ Each world generation should feel like it's own campaign in an RPG.
 - **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
 
 ## The Tribe
+
 Address the lack of games in the multiplayer browser gaming space with a focus on meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
 
 **Pillars**:
@@ -63,8 +67,9 @@ Address the lack of games in the multiplayer browser gaming space with a focus o
 - **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 **Mechanics**:
-- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
 - **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
+- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
+- **Player count**: Embrace lower maximum player counts (10-20?) that can can inhabit a given world instance. More chances to encounter the same players multiple times, form more meaningful connections. Each player has more impact, and can feel more important to the team. Easier to design challenges around, rather than players just being to overwhelm challenges through sheer numbers. More Guild Wars 1 (multiplayer RPG, but not massive) than Guild Wars 2 (true MMO).
 
 ## The Great Unknown
 
