@@ -1,0 +1,21 @@
+Strength
+Melee items
+
+Dexterity
+Ranged items
+
+Stealth
+Sneak attack abilities
+Traps
+
+Warding
+Area of effect passive beneficial items
+
+Summoning
+Minion summoning items
+
+Enchanting
+On-action effect beneficial items
+
+Cursing
+On-action effect offensive items
