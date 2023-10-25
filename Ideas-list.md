@@ -15,7 +15,7 @@ This fundamental decision about how the user wants to play the game comes right 
 Keep the range of customisation options extremely limited for brand new players, potentially to just a single class with the simplest mechanics.
 A good candidate would be the bog standard [warrior](https://www.youtube.com/watch?v=fTiLb0yYxXU) archetype, with a clear way to be played, a low barrier for entry, and a low skill ceiling (encouraging players to branch out into more complex classes as they unlock them), with easy to obtain and self-explanatory equipment (swords, armour).
 
-This starter class essentially becomes part of the tutorial for the game, restricting more complex mechanics behind additional classes, so they are introduced gradually to the player at their own pace. Not front-loading the tutorial of the game like this avoids the first few minutes of the game being a big info dump.
+This starter class essentially becomes part of the tutorial for the game, restricting more complex mechanics behind additional classes, so they are introduced gradually to the player at their own pace. Not front-loading the tutorial of the game like this avoids the first few minutes of the game being a big info dump, and standardises the onboarding flow for all players.
 
 # Class tree, upgrade as you play ??
 Fighter -> Upgrade into a choice of more specialised classes
