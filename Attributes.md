@@ -1,21 +1,24 @@
-Strength
+#### Strength
+
 Melee items
 
-Dexterity
+#### Dexterity
+
 Ranged items
 
-Stealth
-Sneak attack abilities
+#### Stealth
+Sneak attack items
+
 Traps
 
-Warding
+#### Warding
 Area of effect passive beneficial items
 
-Summoning
+#### Summoning
 Minion summoning items
 
-Enchanting
+#### Enchanting
 On-action effect beneficial items
 
-Cursing
+#### Cursing
 On-action effect offensive items
