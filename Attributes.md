@@ -7,9 +7,9 @@ Melee items
 Ranged items
 
 #### Stealth
-Sneak attack items
+Damage avoidance
 
-Traps
+traps/sneak attack items
 
 #### Warding
 Area of effect passive beneficial items
