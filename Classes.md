@@ -56,3 +56,19 @@ A level 20 warrior would have 120 strength and 40 dexterity.
 |Cursing|2|
 
 **Spell slots:** 3
+
+### Considered classes
+
+#### Necromancer
+Decided not to go with this archetype, at least in the typical "lich-lord" minion master sense, as it goes against _The Tribe_ pillar of _Dependency_, in that they can become too useful by themselves.
+
+In many online RPGs (Everquest, Guild Wars, Path of Exile), the necromancer class (or whatever it is called) is often known for being a very good generalist and solo class, that can handle a wide variety of situations by themselves, which reduces dependency on other players and doesn't offer a lot to a team.
+
+Elements of this were incorporated into the Druid and Occultist, able to summon spirits with area effects, and suicide minions.
+
+#### Assassin
+Decided not to go with this archetype, as it goes against _The Tribe_ pillar of _Dependency_, in that it is an inherently solitary playstyle, that doesn't work well with the chaos of multiple people running around in a combat encounter.
+
+Assassin classes usually emphasise careful individual planning and precise execution against a single target at a time, which doesn't really have anything to do with any of the core design pillars, and just leads to people playing by themselves, which isn't what the game is about.
+
+Elements of this were incorporated into the Hunter, such as providing group/area stealth, careful planning via traps, and ranged damage support.
