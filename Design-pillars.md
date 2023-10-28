@@ -6,6 +6,8 @@
 
 > Mechanics should be designed such that they support one or more of these pillars.
 
+> These pillars are organised around high-level concepts (an abstract idea that related pillars can be grouped under) and their respective low-level pillars (specific, concrete and actionable pillars that can be used to justify features).
+
 ## Rebirth
 
 Expanding the roguelike concept to the game world itself.
