@@ -45,10 +45,10 @@ Players aim to complete each world generation to trigger a new generation, as a 
 
 Each world generation should feel like it's own campaign in an RPG.
 
-**Pillars**:
-- **Clear goal**:
-- **Replayability**:
-- **Embracing change**:
+**Pillars**
+- **Clear goal**
+- **Replayability**
+- **Embracing change**
 
 **Mechanics**:
 - **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
@@ -57,14 +57,19 @@ Each world generation should feel like it's own campaign in an RPG.
 
 Address the lack of games in the multiplayer browser gaming space with a focus on meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
 
-**Pillars**:
-- **Reciprocity**:
+**Pillars**
+- **Reciprocity**
   - Prompt players to communicate and propose cooperation between each other. _"What do you need?"_
   - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
   - Drive recognition of the player among the group. _"Timmy expanded the farm area"_, _"Janie is best at making magic gear"_.
-- **Specialisation**: Sacrifice independence for power. Division of labour; Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
-- **Dependency**: You depend on other players, so don't piss them off. Other players depend on you too, so they better not piss you off either.
-- **Purpose**: Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
+- **Specialisation**
+  - Sacrifice independence for power.
+  - Division of labour; Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
+- **Dependency**
+  - You depend on other players, so don't piss them off.
+  - Other players depend on you too, so they better not piss you off either.
+- **Purpose**
+  - Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 **Mechanics**:
 - **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
@@ -83,8 +88,8 @@ Roleplaying with emphasis on frequent iterations of class archetypes/builds, esp
 
 Get players to explore more perspectives of their team than what they might used to, and be better able to empathise with the benefits and constraints of players in other roles, and develop a more holistic understanding of what good teamwork looks like within the context of the game.
 
-**Pillars**:
-- **Adaptation**:
+**Pillars**
+- **Adaptation**
   - Give players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
   - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
 - **Make do / Exploration**
@@ -94,3 +99,18 @@ Get players to explore more perspectives of their team than what they might used
 - **Impermanence**
   - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
   - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
+
+## Accessibility
+
+**Pillars**
+- **Pick up and play**
+  - Don't assume any previous knowledge of a system or mechanic from some other game.
+  - Treat every player as someone who is brand new to games in general.
+  - Make it easy for non-gamer friends & family to play with an existing player.
+- **K.I.S.S.**
+  - Keep it simple, stupid.
+  - Don't assume that everyone will be able to pick up every concept for a mechanic that we may think to add.
+  - Provide optional depth and complexity for those that want it, but keep it op-in (highly specialised classes).
+- **Tactics over reflexes**
+  - Reward strategising with other players to deal with encounters, over individual micro ability.
+  - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
