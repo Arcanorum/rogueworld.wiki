@@ -1,12 +1,28 @@
-**Attribute scaling:** How many points in each attribute a character gains per level.
+# Classes
 
-Attribute points are applied to a character automatically based on this scaling.
+The playable classes in the game are primarily a way of grouping attributes that a player can gain points in around a particular theme or character archetype.
 
-This is done to simplify the class attribute system for unfamiliar players and reduce the amount of decisions they need to make, instead of giving them some attribute points every level and leaving it up to them to pick which attributes to spend the points on, which they may not understand and get wrong if they aren't familiar with RPGs.
+#### Attribute scaling
 
-Each level 20 character should have a total of 160 attribute points across all of their attributes.
+_"Attribute scaling"_ refers to how many points in each attribute a character gains per character level.
 
-Each character starts at level 1.
+Attribute points are applied to a character automatically based on this scaling. They don't need to be (and can't be) manually spent/assigned to a user's choice of attributes.
+
+This is done to simplify the class attribute system for unfamiliar players and reduce the amount of decisions they need to make (_K.I.S.S._), instead of giving them some unspent/unassigned attribute points every level and leaving it up to them to pick which attributes to spend the points on, which they may not understand and get wrong if they aren't familiar with RPGs (_Pick up and play_). While this lacks the flexibility and depth that more invested RPG players may expect, it massively reduces the scope to design and balance around when it comes to ensuring that each class is viable, which helps keep development more manageable.
+
+This system is also intended to allow low level players to be more similar,
+As characters gain more levels, 
+This system of players being increasingly shepherded into conforming to the increasingly specialised role of their class
+
+More specialised classes with different attribute scaling arrangements may be added in the future based on demand.
+
+Additional options may be added for players seeking more depth in character customisability in the form of optional perks.
+
+Each character starts at level 1, with 8 attribute points in total assigned to various attributes.
+
+Every time they level up, they gain another 8 attribute points, assigned to those same attributes.
+
+Each level 20 character should have a total of 160 attribute points across all of their attributes (20 levels x 8 attribute points per level).
 
 ### Warrior
 **Summary:** The most basic class, that serves to familiarise players to the core elements of the game, and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
