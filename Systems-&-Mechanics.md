@@ -19,6 +19,8 @@
 ### Spells
 
 ### Resources
+These are items with little to no purpose of their own, and whose primary purpose is to be crafted into other items.
+These kinds of items act as increments of a goal for players working towards gaining other items.
 
 ### Item attribute scaling
 
