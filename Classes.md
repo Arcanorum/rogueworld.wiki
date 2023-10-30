@@ -2,7 +2,7 @@
 
 The playable classes in the game are primarily a way of grouping attributes that a player can gain points in around a particular theme or character archetype.
 
-#### Attribute scaling
+### Attribute scaling
 
 _"Attribute scaling"_ refers to how many points in each attribute a character gains per character level.
 
