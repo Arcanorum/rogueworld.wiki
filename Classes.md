@@ -6,13 +6,15 @@ The playable classes in the game are primarily a way of grouping attributes that
 
 _"Attribute scaling"_ refers to how many points in each attribute a character gains per character level.
 
-Attribute points are applied to a character automatically based on this scaling. They don't need to be (and can't be) manually spent/assigned to a user's choice of attributes.
+Attribute points (APs) are applied to a character automatically based on this scaling. They don't need to be (and can't be) manually spent/assigned to a user's choice of attributes.
 
 This is done to simplify the class attribute system for unfamiliar players and reduce the amount of decisions they need to make (_K.I.S.S._), instead of giving them some unspent/unassigned attribute points every level and leaving it up to them to pick which attributes to spend the points on, which they may not understand and get wrong if they aren't familiar with RPGs (_Pick up and play_). While this lacks the flexibility and depth that more invested RPG players may expect, it massively reduces the scope to design and balance around when it comes to ensuring that each class is viable, which helps keep development more manageable.
 
-This system is also intended to allow low level players to be more similar,
-As characters gain more levels, 
-This system of players being increasingly shepherded into conforming to the increasingly specialised role of their class
+This system is also intended to allow low level characters to be more similar and flexible in their roles in the team early on, as there isn't as much need for role specialisation early on due to most players still being involved in gathering resources, exploring the map, and building a basic base.
+
+The ability for anyone to use generic items roughly as well as each other regardless of class allows them to just use whatever they have available to them at the time, while the team is still gearing up and gradually acquiring class-specific items, that they can then start to redistribute among each other to better take advantage of their respective class attributes. As characters gain more levels, players are increasingly shepherded into conforming to the specialised role of their class, based on their accumulated attribute points (_Specialisation_).
+
+A level 1 Witch Doctor may be able to wield a basic sword and use it almost as effectively as a level 1 Warrior, but if the power of the sword scales with the Strength attribute, as the Witch Doctor and the Warrior gain levels, the sword becomes relatively more effective when used by a Warrior, as they gain APs in Strength and the Witch Doctor doesn't, so they should give the sword (or whatever other items they have that another class would benefit more from) to them instead (and vice versa) (_Reciprocity_).
 
 More specialised classes with different attribute scaling arrangements may be added in the future based on demand.
 
