@@ -26,7 +26,18 @@ Every time they level up, they gain another 8 attribute points, assigned to thos
 
 Each level 20 character should have a total of 160 attribute points across all of their attributes (20 levels x 8 attribute points per level).
 
-### Warrior
+### Limit initial class options
+The new user experience for many RPGs can be very overwhelming for those not familiar with the genre, being bombarded by many options for character customisation (classes, races, perks, stats, appearance, etc.).
+
+This fundamental decision about how the user wants to play the game comes right at the start of the game, before they have even had a chance to play a single second of the game and learn something about the world & mechanics, leading to a disorienting experience & potentially regretted decisions later on.
+
+With these problems in mind, it is best to keep the range of customisation options extremely limited for brand new players, potentially to just a single class with the simplest mechanics.
+
+For this, the bog standard [warrior](https://www.youtube.com/watch?v=fTiLb0yYxXU) archetype is ideal, with a clear way to be played, a low barrier for entry, and a low skill ceiling (encouraging players to branch out into more complex classes as they unlock them, and as they become more familiar with the game systems), with easy to obtain and self-explanatory equipment (swords).
+
+This starter class essentially becomes part of the tutorial for the game, restricting more complex mechanics behind additional classes, so they are introduced gradually to the player at their own pace. Not front-loading the tutorial of the game like this avoids the first few minutes of the game being a big info dump, and standardises the onboarding flow for all players.
+
+## Warrior
 **Summary:** The most basic class, that serves to familiarise players to the core elements of the game, and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
@@ -41,7 +52,7 @@ Cursing | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 
 **Spell slots:** 1
 
-### Paladin
+## Paladin
 **Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters, both passively by deploying beneficial wards, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to a fair range of supportive wards and enchantments, which helps to keep them alive given their poor ranged offence options. Makes for a good meat-shield to benefit ranged damage dealer allies.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
@@ -56,7 +67,7 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Spell slots:** 2
 
-### Hunter
+## Hunter
 **Summary:** The main ranged damage dealer, providing additional damage from afar, especially useful for picking off weakened enemies to remove them from a fight before they can recover, and can also fall back on a limited set of melee weapons in a pinch if caught in close-quarters. Particularly useful in deciding when to engage or disengage from an encounter through their use of stealth, able to conceal nearby allies from detection, or set them up for an ambush on enemies.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
@@ -71,7 +82,7 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Spell slots:** 1
 
-### Druid
+## Druid
 **Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage, taking pressure off of allies, and deploying potent wards to boost their spirits and allies alike.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
@@ -86,7 +97,7 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Spell slots:** 2
 
-### Witch Doctor
+## Witch Doctor
 **Summary:** The closest thing to a pure support role, that focuses on conditions and status effects, excelling at manipulating any curses on themselves and their allies, inflicting curses on themselves to heal allies, converting curses on themselves and allies into enchantments, consuming curses to heal themselves, and transferring curses to enemies. Also adept at other general support duties, such as enchanting (without curses), and providing beneficial wards, but with the most limited offensive capabilities.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
@@ -101,7 +112,7 @@ Cursing | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60
 
 **Spell slots:** 3
 
-### Occultist
+## Occultist
 **Summary:** The closest thing to a traditional mage, they have access to the widest range of magical abilities, but lacking any particular speciality, being something of a highly flexible magical jack of all trades, well suited to covering duties that aren't already covered by some other role in a given team composition. Given how many options they have available to them, they have the most scope for creative combinations of magical effects that wouldn't otherwise be possible or viable for any other class, and as such suits a player who already has a firm grasp of how each type of magic is applied in other classes, and who can bring this knowledge together to greater effect. Being over-reliant on their magic comes at the cost of a lack of consistent damage dealing ability through advanced weapons, and can risk becoming a worse version of some other specialist class if they focus on doing one thing and don't make effective use of their flexibility.
 
 Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
