@@ -121,7 +121,7 @@ Cursing | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 |
 ### Necromancer
 Decided not to go with this archetype, at least in the typical "lich-lord" minion master sense, as it goes against _The Tribe_ pillar of _Dependency_, in that they can become too useful by themselves.
 
-In many online RPGs (EverQuest, Guild Wars, Path of Exile), the necromancer class (or whatever it is called) is often known for being a very good generalist and solo class, that can handle a wide variety of situations by themselves, which reduces dependency on other players and doesn't offer a lot to a team.
+In many online RPGs (EverQuest, Guild Wars, Path of Exile), the necromancer class (or whatever it is called) is often known for being a very good generalist and solo class, that can handle a wide variety of situations by themselves (as they can summon their own teammates, usually from a range of different minion types that they can create their ideal team composition out of), which reduces dependency on other players and doesn't offer a lot to the rest of a team.
 
 Elements of this were incorporated into the Druid and Occultist, able to summon spirits with area effects, and suicide minions.
 
@@ -137,6 +137,6 @@ Elements of this were incorporated into the Hunter, such as providing group/area
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
 ### Monk / Priest / Healer
-I don't think a pure traditional healer class would be appropriate, given how they can make self-healing items redundant as a dedicated healer class is just a multi-purpose source of free infinite healing. Leads more into being more action oriented, vs more about planning encounters and the preparation and distribution of relevant healing items. There should still be demand for producing and consuming healing items.
+I don't think a pure traditional healer class would be appropriate, given how they can make self-healing items redundant as a dedicated healer class is just a multi-purpose source of free infinite healing. Leads more into being more action oriented, vs more about planning encounters and the preparation and distribution of relevant healing items (_Tactics over reflexes_). There should still be demand for producing and consuming healing items.
 
 Elements of this were incorporated into the Witch Doctor in the form of removing curses and applying enchantments, but without the class just  turning into a _"Come here to have your HP bar refilled"_ gimmick.
