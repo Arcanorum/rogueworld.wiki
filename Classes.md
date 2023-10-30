@@ -116,7 +116,9 @@ Cursing | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 |
 
 **Spell slots:** 3
 
-### Considered classes
+## Considered classes
+
+Classes that were thought of, but for whatever reason weren't deemed suitable to include in the playable class selection.
 
 ### Necromancer
 Decided not to go with this archetype, at least in the typical "lich-lord" minion master sense, as it goes against _The Tribe_ pillar of _Dependency_, in that they can become too useful by themselves.
