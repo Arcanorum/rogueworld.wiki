@@ -50,14 +50,14 @@ Often in these kinds of survival games, when the player reaches the point that t
 The regeneration of the game world (which includes wiping all built structures) when the objective is accomplished, is a means of putting players in that more exciting early-game state more frequently, and discouraging players from optimising the fun out of the game.
 
 **Pillars**
-- **Adaptation / Replayability**
-  - Give players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures)
+- **Replayability**
+  - Give players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures).
   - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
-- **Make do / Exploration**
-  - Make players have to do what they can with a given starting state, and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta strategy cannot be easily established/the game cannot be "solved".
+- **Exploration**
+  - Make players have to adapt their strategies around a given starting state that is less than ideal, and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta cannot be easily established/the game cannot be easily "solved".
   - Every map generation is unique, so nobody knows where the optimal places to build are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resources are.
   - Encourage players to explore the unknown world and gather more information to make better decisions based on.
-- **Impermanence / Embracing change**
+- **Embrace change**
   - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
   - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
 
