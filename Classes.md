@@ -35,7 +35,9 @@ With these problems in mind, it is best to keep the range of customisation optio
 
 For this, the bog standard [warrior](https://www.youtube.com/watch?v=fTiLb0yYxXU) archetype is ideal, with a clear way to be played, a low barrier for entry, and a low skill ceiling (encouraging players to branch out into more complex classes as they unlock them, and as they become more familiar with the game systems), with easy to obtain and self-explanatory equipment (swords).
 
-This starter class essentially becomes part of the tutorial for the game, restricting more complex mechanics behind additional classes, so they are introduced gradually to the player at their own pace. Not front-loading the tutorial of the game like this avoids the first few minutes of the game being a big info dump, and standardises the onboarding flow for all players.
+This starter class essentially becomes part of the tutorial for the game, restricting more complex mechanics behind additional classes, so they are introduced gradually to the player at their own pace.
+
+Not front-loading the tutorial of the game like this avoids the first few minutes of the game being a big info dump, and standardises the onboarding flow for all players.
 
 ## Warrior
 **Summary:** The most basic class, that serves to familiarise players to the core elements of the game, and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
