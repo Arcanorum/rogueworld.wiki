@@ -75,6 +75,6 @@ The regeneration of the game world (which includes wiping all built structures) 
   - Keep it simple, stupid.
   - Don't assume that everyone will be able to pick up every concept for a mechanic that we may think to add.
   - Provide optional depth and complexity for those that want it, but keep it op-in (highly specialised classes).
-- **Tactics over reflexes**
+- **Tactics over twitch**
   - Reward strategising with other players to deal with encounters, over individual micro ability.
   - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
