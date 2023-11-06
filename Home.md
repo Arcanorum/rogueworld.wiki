@@ -8,7 +8,7 @@ Here can be found everything related to the development of the game Rogueworld, 
 
 The design of the game is organised as a collection of individual pages found on the sidebar, each around a particular aspect of the game, such as a concept or a system/mechanic.
 
-The main one that anyone new to the project should familiarise themselves with is the overall [concept](https://github.com/Arcanorum/rogueworld/wiki/Concept), and then the specific [design pillars](https://github.com/Arcanorum/rogueworld/wiki/Design-pillars) that are foundational to the rest of the design process.
+The main one that anyone new to the project should familiarise themselves with is the overall [concept](https://github.com/Arcanorum/rogueworld/wiki/Concept) of what the game is about, and then the specific [design pillars](https://github.com/Arcanorum/rogueworld/wiki/Design-pillars) that are foundational to the rest of the design process.
 
 # Technical documentation
 
