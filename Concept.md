@@ -54,6 +54,6 @@ Rogueworld is a project with three main development objectives:
 # Player count
 - Up to about 10(?) in each world instance.
 - Still playable for a much smaller group of more experienced players.
-- Should align with The Tribe pillar:
-  - Not so many players in an world instance that individual members lose purpose among the masses. Each player should feel like a valuable and useful member of the group.
-  - Not so few players in a world instance that players have to be generalists and do too many things themselves. There should be enough room in a group for there to be enough players for each player to be able to specialise in some way, since there are enough players specialising in other things for their weaknesses to be covered by someone else.
+- Should align with The Tribe pillars:
+  - **Purpose**: Not so many players in an world instance that individual members lose purpose among the masses. Each player should feel like a valuable and useful member of the group.
+  - **Specialisation**: Not so few players in a world instance that players have to be generalists and do too many things themselves. There should be enough room in a group for there to be enough players for each player to be able to specialise in some way, since there are enough players specialising in other things for their weaknesses to be covered by someone else.
