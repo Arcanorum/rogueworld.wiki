@@ -26,3 +26,34 @@ Rogueworld is a project with three main development objectives:
 - Make the creation of online multiplayer browser games more accessible and understandable to those just starting out, through demonstrating the application of relevant software development techniques within the context of a working product of a non-trivial scope, and to serve as a potential portfolio piece for those capable of and interested in contributing to open-source software.
 - Fill an apparent gap in the browser gaming space for an RPG with an emphasis on teamwork and fostering positive player interactions and community building, that also facilitates a simple drop-in-and-play format with minimal barriers to entry.
 - A personal challenge of game design, software engineering, and project management.
+
+# Genre
+- Multiplayer RPG (that happens to be online), but not quite an MMORPG (less World of Warcraft, more Guild Wars).
+- The RPG genre is a good fit for these design pillars as it can easily facilitate:
+  - **Specialisation**: Class specific bonuses.
+  - **Dependency**: Drawbacks to each class, so reliance on others to cover your class's weaknesses.
+  - **Purpose**: Clearly defined roles within a team, based on class.
+  - **Replayability**: There is always a new adventure waiting, and a new way in which it can be played by trying a different character build enabled by character customisation.
+  - **Exploration**: There are a lot of character build permutations to experiment with and explore the effectiveness of. Players are presented with many opportunities to try new builds, as they have to create a new character for each world generation, and can be enticed through occasional random bonuses to different character customisation options to try new character builds they may have otherwise not considered.
+
+# Target audience
+- 16-30+. Old enough to have an attention span long enough to last around 1 hour for a full game, and also up to those old enough to have other things going on in life (jobs, hobbies, maybe kids) that a game like this would easily fit into a limited amount of free time.
+- Plus immediate friends and family. People someone would want to play with.
+- Ideally played for a full session in the afternoon, at home with other people (or at someone else's house).
+- Quite often these browser games are played by kids at school/college in a library or computer lab while on their lunch break, but given the more involved nature of this kind of RPG, this is **not** the intended time when it would be played.
+- The game is **not** about long-term progression of a single character/account, so doesn't suit being played over many short periods to gain a little bit of progress periodically.
+
+# Platform
+- Desktop browser (as per most "io" games).
+- Chrome, Firefox, Safari, Edge (with varying support for other browsers depending on how awkward they are to support).
+- No immediate mobile plans.
+  - RPGs often need to be designed in a way that is very specific to the needs of mobile, and it is easy to tell when an RPG that is playable on desktop was designed for mobile.
+  - Despite the fact that most browser games technically also work on mobile browsers, this isn't the intended experience.
+  - Focus is on making a good game on one platform for now.
+
+# Player count
+- Up to about 10(?) in each world instance.
+- Still playable for a much smaller group of more experienced players.
+- Should align with The Tribe pillar:
+  - Not so many players in an world instance that individual members lose purpose among the masses. Each player should feel like a valuable and useful member of the group.
+  - Not so few players in a world instance that players have to be generalists and do too many things themselves. There should be enough room in a group for there to be enough players for each player to be able to specialise in some way, since there are enough players specialising in other things for their weaknesses to be covered by someone else.
