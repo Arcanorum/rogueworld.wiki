@@ -47,9 +47,10 @@ Rogueworld is a project with three main development objectives:
 - Desktop browser (as per most "io" games).
 - Chrome, Firefox, Safari, Edge (with varying support for other browsers depending on how awkward they are to support).
 - No immediate mobile plans.
-  - RPGs often need to be designed in a way that is very specific to the needs of mobile, and it is easy to tell when an RPG that is playable on desktop was designed for mobile.
+  - RPGs often need to be designed in a way that is very specific to the needs of mobile, and it is easy to tell when a game that is playable on desktop was designed for mobile.
   - Despite the fact that most browser games technically also work on mobile browsers, this isn't the intended experience.
   - Focus is on making a good game on one platform for now.
+  - Mobile would be beneficial though, given how easy it would be for a group of people to get together in-person to play a session. Otherwise hauling desktops around would be impractical, with laptops being very situational (kind of need to know you are going to be playing this game somewhere to know to bring it).
 
 # Player count
 - Up to about 10(?) in each world instance.
