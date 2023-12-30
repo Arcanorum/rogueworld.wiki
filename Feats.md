@@ -1,0 +1,29 @@
+specialisation
+
+random selection per level, need to work together and ask which would be the best feat of a selection to choose for the team as a whole to
+
+- Logger I: Can gather pine wood (Warrior, Hunter, Druid)
+- Logger II: Can gather oak wood (Warrior, Hunter, Druid)
+- Miner I: Can gather copper (Warrior, Paladin, Hunter)
+- Miner II: Can gather iron (Warrior, Paladin, Hunter)
+- Miner III: Can gather mithril (Warrior, Paladin, Hunter)
+- Bladesmith I: Can craft copper swords (Warrior, Paladin, Hunter)
+- Bladesmith II: Can craft iron swords (Warrior, Paladin, Hunter)
+- Bladesmith III: Can craft mithril swords (Warrior, Paladin, Hunter)
+- Bowyer I: Can craft pine bows (Warrior, Hunter, Druid)
+- Bowyer II: Can craft oak bows (Warrior, Hunter, Druid)
+- Armourer I: Can craft basic shields (Warrior, Paladin, Hunter)
+- Armourer II: Can craft strong shields (Warrior, Paladin, Hunter)
+- Armourer III: Can craft reinforced shields (Warrior, Paladin, Hunter)
+- Fletcher I: Can craft basic arrows (Warrior, Hunter, Druid)
+- Fletcher II: Can craft strong arrows (Warrior, Hunter, Druid)
+- Fletcher III: Can craft reinforced arrows (Warrior, Hunter, Druid)
+- Farmer I: Can grow vegetables
+- Farmer II: Can grow potion ingredients
+- Butcher I: Can gather food from corpses
+- Skinner I: Can gather hides from corpses
+- Apothecary I: Can craft healing potions
+- Warder I: Can craft warding spells
+- Summoner I: Can craft summoning spells
+- Enchanter I: Can craft enchanting spells
+- Curser I: Can craft cursing spells
