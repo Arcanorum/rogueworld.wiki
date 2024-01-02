@@ -1,3 +1,5 @@
+similar to unlocks, abilities or technologies, can't do everything at first, people can do most basic things, but additional options need to be unlocked gradually
+
 specialisation
 
 random selection per level, need to work together and ask which would be the best feat of a selection to choose for the team as a whole to
