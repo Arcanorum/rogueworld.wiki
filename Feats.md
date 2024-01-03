@@ -24,8 +24,11 @@ Armourer III | Can craft reinforced shields | Warrior, Paladin, Hunter
 Fletcher I | Can craft basic arrows | Warrior, Hunter, Druid
 Fletcher II | Can craft strong arrows | Warrior, Hunter, Druid
 Fletcher III | Can craft reinforced arrows | Warrior, Hunter, Druid
+Artificer I | Can craft basic staves | Paladin, Druid, Witch Doctor, Occultist
+Artificer II | Can craft fine staves | Paladin, Druid, Witch Doctor, Occultist
+Artificer III | Can craft ornate staves | Paladin, Druid, Witch Doctor, Occultist
+Scribe I | Can craft books | Paladin, Druid, Witch Doctor, Occultist
 Farmer I | Can grow potion ingredients
-Skinner I | Can gather hides from corpses
 Apothecary I | Can craft healing potions
 Warder I | Can craft warding spells
 Summoner I | Can craft summoning spells
