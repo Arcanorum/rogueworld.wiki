@@ -4,7 +4,6 @@ Melee items.
 #### Dexterity
 Ranged items.
 
-#### Stealth
 Detection/damage avoidance.
 
 Traps & sneak attack items (_**Tactics over twitch**_).
