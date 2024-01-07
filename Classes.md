@@ -44,14 +44,14 @@ Not front-loading the tutorial of the game like this avoids the first few minute
 
 **Summary:** The most basic class (_**K.I.S.S.**_), that serves to familiarise players to the core elements of the game (_**Pick up and play**_), and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 80 | 85 | 90 | 95 | 100
-Dexterity | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Warding |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Summoning |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Enchanting |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Cursing | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
+Attribute | Scaling
+-- | --
+Strength | 5
+Dexterity | 2
+Warding |
+Summoning |
+Enchanting |
+Cursing | 1
 
 **Spell slots:** 1
 
@@ -60,14 +60,15 @@ Cursing | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 
 **Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters (_**Reciprocity**_), both passively by deploying beneficial wards, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to a fair range of supportive wards and enchantments, which helps to keep them alive given their poor ranged offence options (_**Specialisation**_). Makes for a good meat-shield to benefit ranged damage dealer allies. (_**Purpose**_)
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60 | 64 | 68 | 72 | 76 | 80
-Dexterity |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Warding | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Summoning |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Enchanting | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+Attribute | Scaling
+-- | --
+Strength | 4
+Dexterity |
+Warding | 2
+Summoning |
+Enchanting | 2
+Cursing |
+
 
 **Spell slots:** 2
 
@@ -76,14 +77,14 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Summary:** The main ranged damage dealer (_**Specialisation**_), providing additional damage from afar, especially useful for picking off weakened enemies to remove them from a fight before they can recover (_**Purpose**_), and can also fall back on a limited set of melee weapons in a pinch if caught in close-quarters. Particularly useful in deciding when to engage or disengage from an encounter through their use of stealth, able to conceal nearby allies from detection, or set them up for an ambush on enemies (_**Tactics over twitch**_).
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Dexterity | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 80 | 85 | 90 | 95 | 100
-Warding |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Summoning | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
-Enchanting |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+Attribute | Scaling
+-- | --
+Strength | 2
+Dexterity | 5
+Warding |
+Summoning | 1
+Enchanting |
+Cursing |
 
 **Spell slots:** 1
 
@@ -92,14 +93,14 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent wards to boost their spirits and allies alike (_**Tactics over twitch**_).
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Dexterity | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Warding | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 45 | 48 | 51 | 54 | 57 | 60
-Summoning | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 45 | 48 | 51 | 54 | 57 | 60
-Enchanting |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+Attribute | Scaling
+-- | --
+Strength |
+Dexterity | 2
+Warding | 3
+Summoning | 3
+Enchanting |
+Cursing |
 
 **Spell slots:** 2
 
@@ -108,14 +109,14 @@ Cursing |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 
 **Summary:** The closest thing to a pure support role, that focuses on conditions and status effects (_**Specialisation**_), excelling at manipulating any curses on themselves and their allies, inflicting curses on themselves to heal allies, converting curses on themselves and allies into enchantments (_**Reciprocity**_), consuming curses to heal themselves, and transferring curses to enemies. Also adept at other general support duties, such as enchanting (even without curses), and providing beneficial wards, but with the most limited offensive capabilities (_**Dependency**_).
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Dexterity |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Warding | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
-Summoning |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Enchanting | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 45 | 48 | 51 | 54 | 57 | 60
-Cursing | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60 | 64 | 68 | 72 | 76 | 80
+Attribute | Scaling
+-- | --
+Strength |
+Dexterity |
+Warding | 1
+Summoning |
+Enchanting | 3
+Cursing | 4
 
 **Spell slots:** 3
 
@@ -124,14 +125,14 @@ Cursing | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60
 
 **Summary:** The closest thing to a traditional mage, they have access to the widest range of magical abilities (_**Replayability**_), but lacking any particular speciality, being something of a highly flexible magical jack of all trades, well suited to covering duties that aren't already covered by some other role in a given team composition (_**Reciprocity**_). Given how many options they have available to them, they have the most scope for trying out creative combinations of magical effects that wouldn't otherwise be possible or viable for any other class (_**Exploration**_), and as such suits a player who already has a firm grasp of how each type of magic is applied in other classes, and who can bring this knowledge together to greater effect. Being over-reliant on their magic comes at the cost of a lack of consistent damage dealing ability through advanced weapons, and can risk becoming a worse version of some other specialist class if they focus on doing one thing and don't make effective use of their flexibility.
 
-Attribute - Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Strength |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Dexterity |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-Warding | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Summoning | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Enchanting | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
-Cursing | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 | 34 | 36 | 38 | 40
+Attribute | Scaling
+-- | --
+Strength |
+Dexterity |
+Warding | 2
+Summoning | 2
+Enchanting | 2
+Cursing | 2
 
 **Spell slots:** 3
 
@@ -148,6 +149,15 @@ Elements of this were incorporated into the Druid and Occultist, able to summon 
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
+Attribute | Scaling
+-- | --
+Strength |
+Dexterity |
+Warding |
+Summoning | 6
+Enchanting |
+Cursing | 2
+
 ### Assassin
 Decided not to go with this archetype, as it goes against The Tribe pillar of _**Dependency**_, in that it is an inherently solitary playstyle, that doesn't work well with the chaos of multiple people running around in a combat encounter.
 
@@ -156,6 +166,43 @@ Assassin classes usually emphasise careful individual planning and precise execu
 Elements of this were incorporated into the Hunter, such as providing group/area stealth to avoid damage, careful planning via traps for defensive encounters, and ranged damage support during combat.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
+
+Attribute | Scaling
+-- | --
+Strength | 3
+Dexterity | 4
+Warding |
+Summoning |
+Enchanting |
+Cursing | 1
+
+# Plaguebearer
+AoE area denial combining wards and curses, inverse of wards being supportive abilities, applies negative effects across an area.
+
+Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
+
+Attribute | Scaling
+-- | --
+Strength |
+Dexterity |
+Warding | 4
+Summoning |
+Enchanting |
+Cursing | 4
+
+# Shadow Knight
+Offensive generalist with no team support capacity.
+
+Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
+
+Attribute | Scaling
+-- | --
+Strength | 5
+Dexterity |
+Warding |
+Summoning |
+Enchanting | 1
+Cursing | 2
 
 ### Monk / Priest / Healer
 I don't think a pure traditional healer class would be appropriate, given how they can make self-healing items redundant as a dedicated healer class is just a multi-purpose source of free infinite healing. Leads more into being more action oriented, vs more about planning encounters and the preparation and distribution of relevant healing items (_**Tactics over twitch**_). There should still be demand for producing and consuming healing items.
