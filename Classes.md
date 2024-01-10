@@ -1,6 +1,8 @@
 # Classes
 
-The playable classes in the game are primarily a way of grouping attributes that a player can gain points in around a particular theme or character archetype.
+The playable classes in the game are primarily a way of grouping attributes that a player can gain points in around a particular theme or character archetype, allowing them a degree of personal expression and roleplaying.
+
+The main way items are used, with class-synergies for most item types, where optimal usage would require the team to distribute items among the members according to who would get the most value out of that item (**_Reciprocity_**).
 
 ### Attribute scaling
 
