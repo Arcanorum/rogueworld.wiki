@@ -178,7 +178,7 @@ Summoning |
 Enchanting |
 Cursing | 1
 
-# Plaguebearer
+### Plaguebearer
 AoE area denial combining wards and curses, inverse of wards being supportive abilities, applies negative effects across an area.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
@@ -192,7 +192,7 @@ Summoning |
 Enchanting |
 Cursing | 4
 
-# Shadow Knight
+### Shadow Knight
 Offensive generalist with no team support capacity.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
