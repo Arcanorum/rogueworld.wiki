@@ -20,13 +20,15 @@ A level 1 Witch Doctor may be able to wield a basic sword and use it almost as e
 
 More specialised classes with different attribute scaling arrangements may be added in the future based on demand.
 
-Additional options may be added for players seeking more depth in character customisability in the form of optional perks.
+Additional options become available to players seeking more depth in character customisation in the form of optional feats each level.
 
 Each character starts at level 1, with 8 attribute points in total assigned to various attributes.
 
-Every time they level up, they gain another 8 attribute points, assigned to those same attributes.
+Every time they level up, they gain another 8 attribute points, assigned to those same attributes, in the same ratio.
 
 Each level 20 character should have a total of 160 attribute points across all of their attributes (20 levels x 8 attribute points per level).
+
+The max level of 20 is just a rough baseline number to design around, which may change based on testing.
 
 ### Limit initial class options
 The new user experience for many RPGs can be very overwhelming for those not familiar with the genre, being bombarded by many options for character customisation (classes, races, perks, stats, appearance, etc.).
