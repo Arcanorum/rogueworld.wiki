@@ -31,7 +31,7 @@ Get players to explore more perspectives of their team than what they might used
   - Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
 **Mechanics**:
-- **Classes**: The combat archetype (Warrior, Mage, Archer, etc.) of each player, allowing them a degree of personal expression and roleplaying. The main way items are consumed. Item type perks for each class, so players will want to use whatever is most efficient to use for their class.
+- **[Classes](https://github.com/Arcanorum/rogueworld/wiki/Classes)**
 - **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
 - **Player count**: Embrace lower maximum player counts (10-20?) that can can inhabit a given world instance. More chances to encounter the same players multiple times, form more meaningful connections. Each player has more impact, and can feel more important to the team. Easier to design challenges around, rather than players just being to overwhelm challenges through sheer numbers. More Guild Wars 1 (multiplayer RPG, but not massive) than Guild Wars 2 (true MMO).
 
