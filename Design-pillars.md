@@ -33,7 +33,7 @@ Get players to explore more perspectives of their team than what they might used
 **Mechanics**:
 - **[Classes](https://github.com/Arcanorum/rogueworld/wiki/Classes)**
 - **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
-- **Player count**: Embrace lower maximum player counts (10-20?) that can can inhabit a given world instance. More chances to encounter the same players multiple times, form more meaningful connections. Each player has more impact, and can feel more important to the team. Easier to design challenges around, rather than players just being to overwhelm challenges through sheer numbers. More Guild Wars 1 (multiplayer RPG, but not massive) than Guild Wars 2 (true MMO).
+- **[Player count](https://github.com/Arcanorum/rogueworld/wiki/Concept#player-count)**
 
 ## The Great Unknown
 
@@ -78,3 +78,9 @@ The regeneration of the game world (which includes wiping all built structures) 
 - **Tactics over twitch**
   - Reward strategising with other players to deal with encounters, over individual micro ability.
   - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
+
+**Mechanics**:
+- [Limit initial class options](https://github.com/Arcanorum/rogueworld/wiki/Classes#limit-initial-class-options)
+- [Automatic character scaling](https://github.com/Arcanorum/rogueworld/wiki/Classes#attribute-scaling)
+- Open up feat options gradually, not made to pick them all at once during character creation
+- Localisation
