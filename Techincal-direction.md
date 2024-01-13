@@ -5,7 +5,7 @@ Can be thought of as an informal social contract and outline of the intended dev
 #### KISS, YAGNI
 - Don't create abstraction layers/custom libraries preemptively, thinking that they might come in handy in the future. Focus on the problem at hand and keep solutions scaled to what is actually needed right now.
 - It is OK to refactor as requirements evolve.
-
+- [Reject Complexity, Embrace Grug](https://grugbrain.dev/)
 #### Standards
 - Any part of the codebase should look the same as any other, and seem as if the same developer had done it, avoiding individual preferences.
 - Standards aren't meant to please everyone or get everyone to agree on everything. They are just to make sure everyone can work with each other in a consistent and effective way.
