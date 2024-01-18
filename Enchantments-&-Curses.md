@@ -19,7 +19,7 @@ An enchantment or curse is typically an effect that can be applied to an entity,
 
 An entity can only have one enchantment applied at a time.
 
-Applying a new enchantment of a higher level than an existing enchantment overwrites that enchantment, and causes any on-end effect to activate.
+Applying a new enchantment of a higher level than an existing enchantment overwrites that enchantment, and causes any on-remove effect to activate.
 
 If an enchantment is applied that is of a lower or equal level than an existing enchantment, the target gains the spell level multiplied by some factor as healing instead of receiving the enchantment.
 
