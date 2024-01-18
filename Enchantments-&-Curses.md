@@ -21,14 +21,19 @@ An entity can only have one enchantment applied at a time.
 
 Applying a new enchantment of a higher level than an existing enchantment overwrites that enchantment, and causes any on-remove effect to activate.
 
-If an enchantment is applied that is of a lower or equal level than an existing enchantment, the target gains the spell level multiplied by some factor as healing instead of receiving the enchantment.
+> This is intended to encourage the team to assign a few members to specialise in applying the highest level of enchantments, and for those enchantments to always take priority, instead of everyone using weak or mediocre enchantments of their own (**_Specialisation_**).
+
+If an enchantment is applied that is of a lower or equal level than an existing enchantment, the target gains the spell level multiplied by some factor as healing instead of receiving the incoming enchantment.
+
+> This is intended to allow players who don't know what they are doing and think that "enchantments = helpful" to still be of use, where they can still use their enchantments as a means of healing and being helpful, albeit without having their intended enchantments applied. Also discourages uncooperative players from trying to go around and deliberately overwrite better enchantments with their own weaker/lower level ones to be annoying, which won't work.
 
 For example, if a target has a level 5 enchantment, and a level 2 enchantment is then applied to them, the target keeps the existing level 5 enchantment, and is healed for 20 HP (incoming level 2 x 10 (or whatever the healing factor is)).
 
 Applying an enchantment to yourself always takes priority over any existing enchantment, regardless of the spell level of the existing enchantment. In this case, no HP is gained from any difference in levels.
 
-Governed by the [Enchanting attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#enchanting).
+> The player should still have agency over which specific enchantment they want to have on themself, if they have access to a different one that they want to be applied instead, even if it may be weaker than an existing enchantment.
 
+Governed by the [Enchanting attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#enchanting).
 
 ## Curses
 
@@ -36,7 +41,11 @@ An entity can only have one curse applied at a time.
 
 Applying a new curse of a higher level than an existing curse overwrites that curse, and causes any on-remove effect to activate.
 
+> This is intended to encourage the team to assign a few members to specialise in applying the highest level of curses, and for those curses to always take priority, instead of everyone using weak or mediocre curses of their own (**_Specialisation_**).
+
 If a curse is applied that is of a lower or equal level than an existing curse, the target takes the spell level multiplied by some factor as damage instead of receiving the enchantment.
+
+> This is intended to allow players who don't know what they are doing and think that "curses = harmful to the enemy" to still be of use, where they can still use their curses as a means of damaging and being harmful to the enemy, albeit without having their intended curses applied. Also discourages uncooperative players from trying to go around and deliberately overwrite better curses with their own weaker/lower level ones to be annoying, which won't work.
 
 For example, if a target has a level 5 curse, and a level 2 curse is then applied to them, the target keeps the existing level 5 curse, and is damaged for 20 HP (incoming level 2 x 10 (or whatever the damage factor is)).
 
