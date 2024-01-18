@@ -54,28 +54,6 @@ How much more effective this item becomes when used by a player with points in a
 
 ## Wards
 
-## Enchantments
-
-Can only have one enchantment applied at a time.
-
-Applying a new enchantment of a higher level than an existing enchantment overwrites that enchantment, and causes any on-end effect to activate.
-
-If an enchantment is applied that is of a lower or equal level than an existing enchantment, the target gains the spell level multiplied by some factor as healing instead of receiving the enchantment.
-
-For example, if a target has a level 5 enchantment, and a level 2 enchantment is then applied to them, the target keeps the existing level 5 enchantment, and is healed for 20 HP (incoming level 2 x 10 (or whatever the healing factor is)).
-
-Applying an enchantment to yourself always takes priority over any existing enchantment, regardless of the spell level of the existing enchantment. In this case, no HP is gained from any difference in levels.
-
-## Curses
-
-Can only have one curse applied at a time.
-
-Applying a new curse of a higher level than an existing curse overwrites that curse, and causes any on-end effect to activate.
-
-If a curse is applied that is of a lower or equal level than an existing curse, the target takes the spell level multiplied by some factor as damage instead of receiving the enchantment.
-
-For example, if a target has a level 5 curse, and a level 2 curse is then applied to them, the target keeps the existing level 5 curse, and is damaged for 20 HP (incoming level 2 x 10 (or whatever the damage factor is)).
-
 ## Minions
 
 ## Status effects
