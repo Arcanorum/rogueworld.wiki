@@ -1,3 +1,5 @@
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/613ccadb-0cda-411b-ade6-99fc95cc0620)
+
 ## Purpose
 
 Allow players to build towards some non-combat support role (i.e. an assigned "apothecary" type player), separate from the intended combat role dictated by their class, being able to craft specialised potions for specific use cases that they can equip their teammates with (**_Reciprocity_**, **_Specialisation_**), as well as providing each player with a bare minimum level of self-sustain that they can fall back on to regain HP.
