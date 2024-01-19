@@ -42,7 +42,7 @@ Potions are regular usable items just like swords and shields, not true "consuma
 
 They don't get destroyed when used, and therefore don't need replacing (unless your character dies).
 
-Allowing a potion to be used again is to encourage players to actually use them for their intended purpose, whenever that purpose presents itself, so players shouldn't feel like they need to [hoard](https://inkyrickshaw.com/comic/loot-hoarder/) as many of them as possible in case they [might](https://www.awkwardzombie.com/comic/unnerving-conserving) need them later.
+Allowing a potion to be used again is to encourage players to actually use them for their [intended purpose](https://inkyrickshaw.com/comic/loot-hoarder/), whenever that purpose presents itself, so players shouldn't feel like they need to hoard as many of them as possible in case they might [need them later](https://www.awkwardzombie.com/comic/unnerving-conserving).
 
 ## Feats
 
