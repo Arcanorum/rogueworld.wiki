@@ -1,14 +1,23 @@
-#### Strength
+## Strength
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/2f1f737b-b136-46d2-8a58-3bf95b697170' height='64px' style="image-rendering: pixelated;">
+
 Melee items.
 
-#### Dexterity
+## Dexterity
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/3fecd56c-0dde-4b99-b550-82f8308c334b' height='64px' style="image-rendering: pixelated;">
+
 Ranged items.
 
 Detection/damage avoidance.
 
 Traps & sneak attack items (_**Tactics over twitch**_).
 
-#### Warding
+## Warding
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/b89e3c36-b278-4711-a320-34e32b97b622' height='64px' style="image-rendering: pixelated;">
+
 Area based passive effects that can be either beneficial or detrimental.
 
 Usefulness scales with the amount of players in the area. Can get a lot more value out of a ward when more players are within range, as it is simply providing it's effect to more players (_**Tactics over twitch**_).
@@ -17,19 +26,28 @@ Wards that include some aspect of the enchanting attribute typically offer a off
 
 Wards that include some aspect of the cursing attribute typically cause an offensive or defensive debuff to enemies in the area.
 
-#### Summoning
+## Summoning
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/5abcda37-3582-403b-b659-31bebe489333' height='64px' style="image-rendering: pixelated;">
+
 Spawning minions and temporary environmental constructs.
 
 Minions should offer some extra opportunity to players, not take it away from them. Should allow teammates to work together easier, instead of making other players redundant.
 
-#### Enchanting
+## Enchanting
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/07940b54-72a8-451e-a142-afa8ccd07a0c' height='64px' style="image-rendering: pixelated;">
+
 Long duration single-target beneficial effects.
 
 Activates when some condition is met, or an action happens, on the affected entity.
 
 Can be thought of as a loose way to express whether a spell should be considered to have a "morally good" or "holy" alignment in its effects. For example, a summoning spell that also incorporates some element of the enchanting attribute may be like summoning a fairy or beneficial spirit.
 
-#### Cursing
+## Cursing
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/a651aa02-aa2f-40fa-a300-06c763f0e408' height='64px' style="image-rendering: pixelated;">
+
 Long duration single-target detrimental effects.
 
 Activates when some condition is met, or an action happens, on the affected entity.
