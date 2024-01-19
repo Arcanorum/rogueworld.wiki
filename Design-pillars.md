@@ -8,6 +8,8 @@
 
 > These pillars are organised around high-level concepts (an abstract idea that related pillars can be grouped under) and their respective low-level pillars (specific, concrete and actionable pillars that can be used to justify features).
 
+> Any text throughout this wiki that is formatted (**_Like this_**) means that it is referring to one of these pillars. For example, a design note followed by (**_Exploration_**) means that it is intended to support the "Exploration" pillar.
+
 ## The Tribe
 
 Address the lack of games in the multiplayer browser gaming space with a focus on meaningful co-op play. Almost everything seems to be arcade style PvP focused, with only minor or superficial teamwork elements.
