@@ -42,7 +42,7 @@ Potions are regular usable items just like swords and shields, not true "consuma
 
 Most potion feats relate to unlocking the respective crafting recipe for each potion type.
 
-## Potions
+## Types
 
 - Basic potion
   - Applies a weak HP regen effect.
