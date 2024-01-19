@@ -38,7 +38,11 @@ The equipped potion in the potion slot can be swapped out for another potion typ
 
 > This is to encourage players to scout for what situation they may encounter next (**_Exploration_**) and prepare appropriately for it by equipping the right potion type before charging in (**_Tactics over twitch_**), and so players are further discouraged from pausing mid-combat to go digging into inventory menus to find and equip another potion type, keeping them focused on the combat itself.
 
-Potions are regular usable items just like swords and shields, not true "consumables" in the traditional sense. When a potion is used, it applies its effect and [magically refills itself](https://youtu.be/a5mdir2ycgM?si=E2oAJkvBzvUrxqFg&t=42), ready to be used again (though they  do have an activation time, like casting a spell). They don't get destroyed when used, and therefore don't need replacing (unless your character dies).
+Potions are regular usable items just like swords and shields, not true "consumables" in the traditional sense. When a potion is used, it applies its effect and [magically refills itself](https://youtu.be/a5mdir2ycgM?si=E2oAJkvBzvUrxqFg&t=42), ready to be used again (though they  do have an activation time, like casting a spell).
+
+They don't get destroyed when used, and therefore don't need replacing (unless your character dies).
+
+Allowing a potion to be used again is to encourage players to actually use them for their intended purpose, whenever that purpose presents itself, so players shouldn't feel like they need to [hoard](https://inkyrickshaw.com/comic/loot-hoarder/) as many of them as possible in case they [might](https://www.awkwardzombie.com/comic/unnerving-conserving) need them later.
 
 ## Feats
 
