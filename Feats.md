@@ -24,7 +24,7 @@ When choosing a feat to unlock, the player is presented with a limited range of 
 
 ## Feat lines
 
-Certain feats require other pre-requisite feats to have been unlocked before they are added to the pool of available feat options the next time the character spends a feat point. (**_Specialisation_**)
+Certain feats require other prerequisite feats to have been unlocked before they are added to the pool of available feat options the next time the character spends a feat point. (**_Specialisation_**)
 
 For example, Bladesmith III requires Bladesmith II, which itself requires Bladesmith I.
 
