@@ -1,6 +1,6 @@
 ## Purpose
 
-An enchantment or curse is typically an effect that can be applied to an entity, where an enchantment is beneficial, and a curse is detrimental, and that may have:
+An enchantment or curse is typically an effect that can be applied to an entity, where an enchantment is beneficial/defensive, and a curse is detrimental/offensive, and that may have:
 
 - **A duration**: How long the effect will last before it is automatically removed.
   - An effect without a duration will last until it is removed by some other means.
