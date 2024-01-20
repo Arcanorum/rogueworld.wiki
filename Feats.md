@@ -30,36 +30,4 @@ For example, Bladesmith III requires Bladesmith II, which itself requires Blades
 
 ## Feats list
 
-TODO: move to spreadsheet
-
-Feats | Effect | Main beneficiaries
--- | -- | --
-Logger I | Can gather pine wood | Warrior, Hunter, Druid
-Logger II | Can gather oak wood | Warrior, Hunter, Druid
-Logger III | Can gather elder wood | Warrior, Hunter, Druid
-Miner I | Can gather copper | Warrior, Paladin, Hunter
-Miner II | Can gather iron | Warrior, Paladin, Hunter
-Miner III | Can gather mithril | Warrior, Paladin, Hunter
-Forager I | Can gather potion ingredients
-Bladesmith I | Can craft copper swords | Warrior, Paladin, Hunter
-Bladesmith II | Can craft iron swords | Warrior, Paladin, Hunter
-Bladesmith III | Can craft mithril swords | Warrior, Paladin, Hunter
-Bowyer I | Can craft pine bows | Warrior, Hunter, Druid
-Bowyer II | Can craft oak bows | Warrior, Hunter, Druid
-Bowyer III | Can craft elder bows | Warrior, Hunter, Druid
-Armourer I | Can craft basic shields | Warrior, Paladin, Hunter
-Armourer II | Can craft strong shields | Warrior, Paladin, Hunter
-Armourer III | Can craft reinforced shields | Warrior, Paladin, Hunter
-Fletcher I | Can craft basic arrows | Warrior, Hunter, Druid
-Fletcher II | Can craft strong arrows | Warrior, Hunter, Druid
-Fletcher III | Can craft reinforced arrows | Warrior, Hunter, Druid
-Artificer I | Can craft basic staves | Paladin, Druid, Witch Doctor, Occultist
-Artificer II | Can craft fine staves | Paladin, Druid, Witch Doctor, Occultist
-Artificer III | Can craft ornate staves | Paladin, Druid, Witch Doctor, Occultist
-Scribe I | Can craft books | Paladin, Druid, Witch Doctor, Occultist
-Apothecary I | Can craft resistance potions
-Apothecary II | Can craft boost potions
-Berserker I | Attack with swords faster
-Marksman I | Attack with bows faster
-Spellslinger I | Cast spells faster
-Chugger I | Consume potions faster
+https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=1909510516
