@@ -15,3 +15,6 @@ These are the main way that players can activate systems that then wait for cert
 ### Instant effects
 Allows interacting with game world objects in more intricate ways, usually as a single immediate effect. For example, placing down a ward, or removing curses on everything in range.
 
+# Spell slots
+
+TODO
