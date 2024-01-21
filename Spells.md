@@ -7,10 +7,12 @@ Spells encompass a variety of miscellaneous magical abilities that add depth and
 - Offers a lot of versatility for appropriately prepared players, with several options for how to deal with situations.
 - Rewards precision and awareness of the statuses of creatures. For example, not cursing a target that is already cursed, or overlapping the ranges of different ward types so that their effects stack.
 
+The list of spells and their requirements can be found at https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=766021736
+
 They can be roughly sorted into two groups:
 
 ### Conditional effects
-These are the main way that players can activate systems that then wait for certain activation criteria to be met before taking effect, primarily as an enchantment or curse. Enchantments and curses last for a long time but typically don't do anything right away or have any passive effect. These items may be single target (player or other), or area of effect (affecting everything within range).
+These are the main way that players can activate systems that then wait for certain activation criteria to be met before taking effect, primarily as an enchantment or curse. [Enchantments and curses](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses) last for a long time but typically don't do anything right away or have any passive effect. These items may be single target (player or other), or area of effect (affecting everything within range).
 
 ### Instant effects
 Allows interacting with game world objects in more intricate ways, usually as a single immediate effect. For example, placing down a ward, or removing curses on everything in range.
