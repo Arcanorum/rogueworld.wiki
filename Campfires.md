@@ -1,4 +1,4 @@
-<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/6e43e659-b1a8-431e-b2c0-7f0096f3cdb0' height='64px' style="image-rendering: pixelated;">
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/9bb2c9b3-46c7-4501-97ab-04bddbc6558b' height='128px' style="image-rendering: pixelated;">
 
 ## Purpose
 
