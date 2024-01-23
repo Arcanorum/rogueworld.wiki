@@ -44,6 +44,8 @@ Activates when some condition is met, or an action happens, on the affected enti
 
 Can be thought of as a loose way to express whether a spell should be considered to have a "morally good" or "holy" alignment in its effects. For example, a summoning spell that also incorporates some element of the enchanting attribute may be like summoning a fairy or beneficial spirit.
 
+Governs most [enchantments](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses#enchantments).
+
 ## Cursing
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/a651aa02-aa2f-40fa-a300-06c763f0e408' height='64px' style="image-rendering: pixelated;">
@@ -53,3 +55,5 @@ Long duration single-target detrimental effects.
 Activates when some condition is met, or an action happens, on the affected entity.
 
 Can be thought of as a loose way to express whether a spell should be considered to have a "morally evil" or "unholy" alignment in its effects. For example, a summoning spell that also incorporates some element of the cursing attribute may be like summoning a skeleton or demon.
+
+Governs most [curses](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses#curses).
