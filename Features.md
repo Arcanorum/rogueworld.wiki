@@ -39,3 +39,5 @@ How much more effective this item becomes when used by a player with points in a
 - Wards
 - Minions
 - Status effects
+- Creatures
+- Bosses
