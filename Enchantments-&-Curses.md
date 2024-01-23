@@ -33,7 +33,7 @@ Applying an enchantment to yourself always takes priority over any existing ench
 
 > The player should still have agency over which specific enchantment they want to have on themself, if they have access to a different one that they want to be applied instead, even if it may be weaker than an existing enchantment.
 
-Governed by the [Enchanting attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#enchanting).
+Mostly governed by the [Enchanting attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#enchanting).
 
 ## Curses
 
@@ -49,7 +49,7 @@ If a curse is applied that is of a lower or equal level than an existing curse, 
 
 For example, if a target has a level 5 curse, and a level 2 curse is then applied to them, the target keeps the existing level 5 curse, and is damaged for 20 HP (incoming level 2 x 10 (or whatever the damage factor is)).
 
-Governed by the [Cursing attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#cursing).
+Mostly governed by the [Cursing attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#cursing).
 
 ## _"Why only one of each?"_
 
