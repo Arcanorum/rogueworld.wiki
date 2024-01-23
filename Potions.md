@@ -30,7 +30,7 @@ If potions didn't also offer some basic healing they could potentially be a noob
 
 ![image](https://github.com/Arcanorum/rogueworld/assets/9785268/32d52dd1-8caa-4438-9312-f3bddc8c5626)
 
-The potion slot is an item slot in the UI that only accepts any potion type item.
+The potion slot is an item slot in the GUI that only accepts any potion type item.
 
 Since there is only one potion slot, only one potion type can be equipped and used at once.
 
