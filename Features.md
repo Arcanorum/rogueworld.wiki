@@ -1,3 +1,5 @@
+> This page is about core game features & systems. Not to be confused with character features/feats.
+
 ## Problem
 As part of the design process, when adding/modifying/removing a feature, there is a problem of the human-error aspect of design where a designer needs to keep a working memory of all existing features and a mental model of how they all interact (or don't) with each other, due to the complex nature of games and the myriad of often unintuitive and unpredictable ways that various systems and mechanics can interact with each other.
 
