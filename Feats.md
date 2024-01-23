@@ -12,15 +12,15 @@ Players only choosing what they themselves want may result in many members picki
 
 Every time the player levels up, they gain a "feat point" (FP).
 
-Feat points can be spent on available¹ feats to unlock² them. Each feat costs 1 feat point to unlock.
+Feat points can be spent on available¹ feats to unlock² them through the feats menu at any [campfire](https://github.com/Arcanorum/rogueworld/wiki/Campfires). Each feat costs 1 feat point to unlock.
 
-When choosing a feat to unlock, the player is presented with a limited range of options (3?) that are randomly picked from the feats that are currently available to them. This set of options is reset every time they unlock a feat (with some weighting towards other available feats in the same line to make continuing that line a bit easier)³. (**_Replayability_**)
+When choosing a feat to unlock, the player is presented with a limited range of options (3?) that are randomly picked from the feats that are currently available to them. This set of options is reset every time they unlock a feat.³ (**_Replayability_**)
 
 > ¹ Available: A feat for which all of the requirements to be able to unlock it have been met, but that has **not** yet actually been unlocked, so cannot yet be used by that player. The availability of a feat may be determined by a character's attribute points, class, and previously unlocked feats. When checking the attribute point requirements of a feat, it is important to check against the APs of the level the character would have been at when they gained that feat point, **not** their current level, or this may incentivize players to stock up their feat points (or just go AFK and come back when they are a higher level) and only spend them at a higher character level when they know the better feats they want have been made available, to skip earlier (and generally weaker) feat options that have lower AP requirements.
 
 > ² Unlocked: An feat that came up as an available option that the player then chose, and that they can now use. Once a feat is unlocked, it is no longer available and won't come up again in the pool of potential feats to pick from, so can't be picked multiple times.
 
-> ³ Like upgrades in Vampire Survivors.
+> ³ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors.
 
 ## Feat lines
 
