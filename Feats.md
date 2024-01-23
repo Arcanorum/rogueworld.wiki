@@ -2,7 +2,7 @@
 
 To further the goal of getting players to communicate and assign roles to specialise in, each player should regularly be presented with the option of picking something that mostly benefits themself, or mostly benefits the team, so they are constantly presented with opportunities for how to progress their character, and to test their ability to work with other players to make the team as a whole become greater than the sum of its parts. (**_Specialisation_**)
 
-Similar to various unlockables like skills/abilities/technologies etc. in other games, a player can't do everything at first. They can do various basic things, but additional options need to be unlocked gradually. Feats come in the form of being able to gather a new resource type, craft a new item type, cast a new spell, or various passive benefits such as being able to perform a specific action faster.
+Similar to various unlockables like skills/abilities/technologies etc. in other games, a player can't do everything at first. They can do various basic things, but additional options need to be unlocked gradually. To do this, a player can unlock additional features, or "feats", for their character, which come in the form of being able to gather a new resource type, craft a new item type, cast a new spell, or various passive benefits such as being able to perform a specific action faster.
 
 Players should need to work together and ask around for which would be the best feat of a selection to choose from for the team as a whole, and which feat lines to pursue as far as they can to unlock the highest tiers of certain types of items and spells, thereby making them available to the rest of the team through that player. (**_Dependency_**)
 
@@ -14,13 +14,15 @@ Every time the player levels up, they gain a "feat point" (FP).
 
 Feat points can be spent on available¹ feats to unlock² them through the feats menu at any [campfire](https://github.com/Arcanorum/rogueworld/wiki/Campfires). Each feat costs 1 feat point to unlock.
 
-When choosing a feat to unlock, the player is presented with a limited range of options (3?) that are randomly picked from the feats that are currently available to them. This set of options is reset every time they unlock a feat.³ (**_Replayability_**)
+When choosing a feat to unlock, the player is presented with a limited³ range of options (3 or 4?) that are randomly picked from the feats that are currently available to them. This set of options is reset every time they unlock a feat.⁴ 
 
 > ¹ Available: A feat for which all of the requirements to be able to unlock it have been met, but that has **not** yet actually been unlocked, so cannot yet be used by that player. The availability of a feat may be determined by a character's attribute points, class, and previously unlocked feats. When checking the attribute point requirements of a feat, it is important to check against the APs of the level the character would have been at when they gained that feat point, **not** their current level, or this may incentivize players to stock up their feat points (or just go AFK and come back when they are a higher level) and only spend them at a higher character level when they know the better feats they want have been made available, to skip earlier (and generally weaker) feat options that have lower AP requirements.
 
 > ² Unlocked: An feat that came up as an available option that the player then chose, and that they can now use. Once a feat is unlocked, it is no longer available and won't come up again in the pool of potential feats to pick from, so can't be picked multiple times.
 
-> ³ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors.
+> ³ To avoid [bombarding](https://youtu.be/FSTlL2v62kE?si=xfxu-YecHGvgWwbP) the player (especially new ones) with every possible option that is available to their character at that point and expecting them to read through every option to figure out which would be the best one for them. Reduces decision fatigue while still allowing enough autonomy and freedom of customisation. (**_Pick up and play_**)
+
+> ₄ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors. (**_Replayability_**)
 
 ## Feat lines
 
