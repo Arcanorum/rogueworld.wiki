@@ -27,8 +27,17 @@ The feature interaction matrix is not intended to serve as authoritative documen
 - Items
   - Resources: These are items with little to no purpose of their own, and whose primary purpose is to be crafted into other items.
 These kinds of items act as increments of a goal for players working towards gaining other items.
-- Item attribute scaling
+  - Primary items
+    - Swords
+    - Bows
+    - Staffs
+  - Secondary items
+    - Shields
+    - Arrows
+    - Books
+  - Item attribute scaling
 How much more effective this item becomes when used by a player with points in a certain attribute (or set of attributes).
+    - Bonuses with AP requirements
 - Inventory
 - Crafting
   - Recipes
@@ -38,6 +47,10 @@ How much more effective this item becomes when used by a player with points in a
   - Skins
 - Wards
 - Minions
+- Combat
 - Status effects
+- Stats
+  - Hitpoints
+  - Movement speed
 - Creatures
 - Bosses
