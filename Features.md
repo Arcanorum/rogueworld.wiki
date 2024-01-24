@@ -15,7 +15,7 @@ Using this, we can chart these features against each other to create a system wh
 
 Major features/systems will still likely have their own page on this wiki with details about their purpose and how they are intended work. 
 
-The feature interaction matrix is not intended to serve as authoritative documentation on all aspects of the game, but more as a design tool to help prevent silly mistakes, and to assist in the creation of each wiki page.
+The feature interaction matrix is not intended to serve as authoritative documentation on all aspects of the game, but more as a design tool to help prevent silly mistakes, and to assist in the creation and maintenance of each wiki page.
 
 [https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE](https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE)
 
