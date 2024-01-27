@@ -39,6 +39,8 @@ Get players to explore more perspectives of their team than what they might used
 
 ## The Great Unknown
 
+### TODO: rewrite this, not crazy about base building anymore
+
 Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
