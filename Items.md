@@ -1,3 +1,5 @@
+### TODO: some bits need finishing/cleaning up
+
 ## Purpose
 
 Items are one of the most fundamental gameplay units, allowing the player to interact with the game world in different ways according to the items they are using.
