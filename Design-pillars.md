@@ -32,11 +32,6 @@ Get players to explore more perspectives of their team than what they might used
 - **Purpose**
   - Your purpose in the game world, and to other players. _"We need you to upgrade our swords"_, _"Can someone enchant this for me pls?"_
 
-**Mechanics**:
-- **[Classes](https://github.com/Arcanorum/rogueworld/wiki/Classes)**
-- **[Jobs](https://github.com/Arcanorum/rogueworld/wiki/Jobs)**
-- **[Player count](https://github.com/Arcanorum/rogueworld/wiki/Concept#player-count)**
-
 ## The Great Unknown
 
 Expanding the roguelike concept to the game world itself.
@@ -63,9 +58,6 @@ The regeneration of the game world (which includes wiping all built structures) 
   - Less emphasis on being a long-term progression character-building sim, due to the impermanence of the characters and world instance itself.
   - Characters should have some feeling of being organically progressed, built to fit the team's immediate needs as they evolve, instead of being carefully planned and optimised to maximise efficiency.
 
-**Mechanics**:
-- **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
-
 ## Accessibility
 
 **Pillars**
@@ -80,9 +72,3 @@ The regeneration of the game world (which includes wiping all built structures) 
 - **Tactics over twitch**
   - Reward strategising with other players to deal with encounters, over individual micro ability.
   - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
-
-**Mechanics**:
-- [Limit initial class options](https://github.com/Arcanorum/rogueworld/wiki/Classes#limit-initial-class-options)
-- [Automatic character scaling](https://github.com/Arcanorum/rogueworld/wiki/Classes#attribute-scaling)
-- Open up feat options gradually, not made to pick them all at once during character creation
-- Localisation
