@@ -1,4 +1,4 @@
-# Purpose
+## Purpose
 
 Spells encompass a variety of miscellaneous magical abilities that add depth and complexity to the core simple combat system of using weapons to deal damage to enemies while minimising the damage taken from them.
 
@@ -13,13 +13,13 @@ The list of spells and their requirements can be found at https://docs.google.co
 
 Spells can be roughly sorted into two groups:
 
-### Conditional effects
+#### Conditional effects
 These are the main way that players can activate systems that then wait for certain activation criteria to be met before taking effect, primarily as an enchantment or curse. [Enchantments and curses](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses) last for a long time but typically don't do anything right away or have any passive effect. These items may be single target (player or other), or area of effect (affecting everything within range).
 
-### Instant effects
+#### Instant effects
 Allows interacting with game world objects in more intricate ways, usually as a single immediate effect. For example, placing down a ward, or removing curses on everything in range.
 
-# Spell slots
+## Spell slots
 
 A spell slot represents a spell that the player can activate by pressing the button/key for that spell on the GUI/keyboard.
 
