@@ -1,4 +1,4 @@
-# Pitch
+## Pitch
 Rogueworld is a subversive take on the roguelike genre, one that takes the ending/death of the game world and the player's own character and turns it from the failure state into the primary goal, while also expanding on the survival aspect by limiting the player in various ways and requiring them to work with other players to cover each other's weaknesses.
 
 - Players are spawned into a series of procedurally generated game worlds.
@@ -13,7 +13,7 @@ Rogueworld is a subversive take on the roguelike genre, one that takes the endin
 
 Effective teamwork is essential to the players' shared end goal, with the boss generated with each game world intended to be too powerful to face alone.
 
-# Inspirations
+## Inspirations
 Realm of the Mad God
 - Drop in and play, light RPG elements with basic character customisation, emphasis on replayability by unlocking new classes to try.
 - Pseudo-round based, with the "realms" that are wiped upon defeating the end boss.
@@ -21,13 +21,13 @@ Realm of the Mad God
 Minecraft
 - Primitive resource gathering building, intense early-game, freedom to explore an unknown world.
 
-# Goal
+## Goal
 Rogueworld is a project with three main development objectives:
 - Make the creation of online multiplayer browser games more accessible and understandable to those just starting out, through demonstrating the application of relevant software development techniques within the context of a working product of a non-trivial scope, and to serve as a potential portfolio piece for those capable of and interested in contributing to open-source software.
 - Fill an apparent gap in the browser gaming space for an RPG with an emphasis on teamwork and fostering positive player interactions and community building, that also facilitates a simple drop-in-and-play format with minimal barriers to entry.
 - A personal challenge of game design, software engineering, and project management.
 
-# Genre
+## Genre
 - Multiplayer RPG (that happens to be online), but not quite an MMORPG (less World of Warcraft, more Guild Wars).
 - The RPG genre is a good fit for these design pillars as it can easily facilitate:
   - **Specialisation**: Class specific bonuses.
@@ -36,14 +36,14 @@ Rogueworld is a project with three main development objectives:
   - **Replayability**: There is always a new adventure waiting, and a new way in which it can be played by trying a different character build enabled by character customisation.
   - **Exploration**: There are a lot of character build permutations to experiment with and explore the effectiveness of. Players are presented with many opportunities to try new builds, as they have to create a new character for each world generation, and can be enticed through occasional random bonuses to different character customisation options to try new character builds they may have otherwise not considered.
 
-# Target audience
+## Target audience
 - 16-30+. Old enough to have an attention span long enough to last around 1 hour for a full game, and also up to those old enough to have other things going on in life (jobs, hobbies, maybe kids) that a game like this would easily fit into a limited amount of free time.
 - Plus immediate friends and family. People someone would want to play with.
 - Ideally played for a full session in the afternoon, at home with other people (or at someone else's house).
 - Quite often these browser games are played by kids at school/college in a library or computer lab while on their lunch break, but given the more involved nature of this kind of RPG, this is **not** the intended time when it would be played.
 - The game is **not** about long-term progression of a single character/account, so doesn't suit being played over many short periods to gain a little bit of progress periodically.
 
-# Platform
+## Platform
 - Desktop browser (as per most "io" games).
 - Chrome, Firefox, Safari, Edge (with varying support for other browsers depending on how awkward they are to support).
 - No immediate mobile plans.
@@ -52,7 +52,7 @@ Rogueworld is a project with three main development objectives:
   - Focus is on making a good game on one platform for now.
   - Mobile would be beneficial though, given how easy it would be for a group of people to get together in-person to play a session. Otherwise hauling desktops around would be impractical, with laptops being very situational (kind of need to know you are going to be playing this game somewhere to know to bring it).
 
-# Player count
+## Player count
 - Up to about 10(?) in each world instance.
 - Still playable for a much smaller group of more experienced players.
 - Should align with The Tribe pillars:
