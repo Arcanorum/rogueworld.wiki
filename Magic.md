@@ -1,8 +1,6 @@
-# Magic
+## Design guidelines
 
 This page outlines the design philosophy around the use of magic and magical abilities in Rogueworld, both in terms of setting and mechanics.
-
-## Design guidelines
 
 ### Magic users should not be godlike
 
