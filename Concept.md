@@ -19,7 +19,7 @@ Realm of the Mad God
 - Pseudo-round based, with the "realms" that are wiped upon defeating the end boss.
 
 Minecraft
-- Primitive base building, intense early-game, freedom to explore an unknown world.
+- Primitive resource gathering building, intense early-game, freedom to explore an unknown world.
 
 # Goal
 Rogueworld is a project with three main development objectives:
