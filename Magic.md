@@ -1,8 +1,11 @@
 # Magic
+
 This page outlines the design philosophy around the use of magic and magical abilities in Rogueworld, both in terms of setting and mechanics.
 
-## Pillars
+## Design guidelines
+
 ### Magic users should not be godlike
+
 Due to their nebulous nature and the flexibility of the concept of magic, in many RPGs magic users can have a vast array of abilities, covering functions around:
 - Offence (direct damage dealing (fire balls, lightning bolts), conditions (burn, freeze, stun/shock)).
 - Defence (damage mitigation (various enchantments/wards/charms)).
@@ -18,15 +21,11 @@ To prevent pure magic users from making other classes redundant, which would wor
 - Weakened in other areas, such as reduced survivability (lower hitpoints & defence, fewer armour options) and mobility (lower movement speed, longer dodge cooldowns, rooted while casting).
 - Drawbacks placed on their abilities, such as longer cooldowns, and more situational effects (elemental resistances/weaknesses, making many spells more or less effective depending on enemy type).
 
-
-
-
 ### Magic should enhance the tribe
+
 Magic should be used to give each class more options for how to interact with other players, supporting [The Tribe](https://github.com/Arcanorum/rogueworld/wiki/Concept#the-tribe) pillar of _Purpose_, instead of magic just allowing each class to be more self-sufficient, which goes against The Tribe pillar of _Dependency_.
 
 Magic should be something that many other classes can incorporate into their own play, to give them additional options that suit and enhance their archetype fantasy, and allow them to still be relevant, even in the presence of a specialist magic user, while still allowing primarily magic users to have a special place within the tribe.
-
-
 
 There should be reasons to not just have an entire team of wizards.
 
