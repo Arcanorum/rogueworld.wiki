@@ -39,8 +39,6 @@ Get players to explore more perspectives of their team than what they might used
 
 ## The Great Unknown
 
-### TODO: rewrite this, not crazy about base building anymore
-
 Expanding the roguelike concept to the game world itself.
 A procedurally generated world, where each generation has a clearly defined end-goal, and different set of challenges.
 Players aim to complete each world generation to trigger a new generation, as a form of personal progression.
@@ -55,15 +53,15 @@ The regeneration of the game world (which includes wiping all built structures) 
 
 **Pillars**
 - **Replayability**
-  - Give players a blank canvas to establish a relatively simple base on (every world generation starts off with no structures).
-  - What they build should be influenced by a set of constraints to work around (terrain, available resources, environmental threats).
+  - Give players a blank canvas to establish themselves on, potentially with varied structures on every world generation to find and make use of.
+  - What they build their characters towards should be influenced by a set of constraints to work around (current team composition, available resources, environmental threats).
 - **Exploration**
   - Make players have to adapt their strategies around a given starting state that is less than ideal, and make decisions based on incomplete information, as every world generation (and the specific challenges therein) is different, so a reliable meta cannot be easily established/the game cannot be easily "solved".
-  - Every map generation is unique, so nobody knows where the optimal places to build are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resources are.
+  - Every map generation is unique, so nobody knows where the optimal places to do anything are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resources are.
   - Encourage players to explore the unknown world and gather more information to make better decisions based on.
 - **Embrace change**
-  - Less emphasis on being a long-term persistent town-building sim, due to the impermanence of the world instance itself.
-  - Bases should feel organic and ramshackle, built to fit the players' immediate needs, instead of being carefully planned and optimised to maximise efficiency.
+  - Less emphasis on being a long-term progression character-building sim, due to the impermanence of the characters and world instance itself.
+  - Characters should have some feeling of being organically progressed, built to fit the team's immediate needs as they evolve, instead of being carefully planned and optimised to maximise efficiency.
 
 **Mechanics**:
 - **Procedural generation**: Use of [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) with a varying set of modules to allow for specific biome themed map generations, that focus on particular environmental challenges and enemies.
