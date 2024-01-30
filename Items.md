@@ -10,6 +10,8 @@ Each item falls into an item type/category, which determines its general functio
 
 ## Hotbar
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/9d136de4-066d-40a2-abf5-f0f468e80c1a)
+
 On the player's GUI there are 4 slots that players can assign either "primary" or "secondary" type items in their inventory to.
 
 Assigning an item to a hotbar slot moves it from being an item in the inventory to being an item in the hotbar. Essentially the inventory and the hotbar are two separate data structures that can transact with each other in terms of items.
@@ -20,7 +22,7 @@ For example, if a player already has a book equipped, and they press a shield in
 
 A hotbar slot without an item in it is disabled and does nothing when pressed.
 
-Having 4 slots allows two "sets" of items that can be switched between easily mid-combat without having to go digging through inventory menus, as most classes typically have a primary and secondary focus, each with their own ideal item combinations to use.
+Having 4 slots allows two "sets" of items that can be switched between easily mid-combat without having to go digging through inventory menus, as most classes typically have a major and minor focus, each with their own ideal item combinations to use.
 
 Example classes and their hotbar configurations:
 
