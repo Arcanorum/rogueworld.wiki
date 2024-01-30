@@ -10,6 +10,8 @@ Players only choosing what they themselves want may result in many members picki
 
 ## Feat points
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/0c3eacc2-f2b0-4f32-9016-41f0bf61183e)
+
 Every time the player levels up, they gain a "feat point" (FP).
 
 Feat points can be spent on available¹ feats to unlock² them through the feats menu at any [campfire](https://github.com/Arcanorum/rogueworld/wiki/Campfires). Each feat costs 1 feat point to unlock.
