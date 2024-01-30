@@ -20,7 +20,7 @@ When choosing a feat to unlock, the player is presented with a limited³ range o
 
 > ² Unlocked: An feat that came up as an available option that the player then chose, and that they can now use. Once a feat is unlocked, it is no longer available and won't come up again in the pool of potential feats to pick from, so can't be picked multiple times.
 
-> ³ To avoid [bombarding](https://youtu.be/FSTlL2v62kE?si=xfxu-YecHGvgWwbP) the player (especially new ones) with every possible option that is available to their character at that point and expecting them to read through every option to figure out which would be the best one for them. Reduces decision fatigue while still allowing enough autonomy and freedom of customisation. (**_Pick up and play_**)
+> ³ To avoid [bombarding](https://youtu.be/FSTlL2v62kE?si=xfxu-YecHGvgWwbP) the player (especially new ones) with every possible option that is available to their character at that point and expecting them to read through every option to figure out which would be the best one for them. Reduces decision fatigue while still allowing enough autonomy and freedom of customisation. (**_K.I.S.S._**)
 
 > ₄ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors. (**_Replayability_**)
 
