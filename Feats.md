@@ -22,7 +22,7 @@ When choosing a feat to unlock, the player is presented with a limited³ range o
 
 > ³ To avoid [bombarding](https://youtu.be/FSTlL2v62kE?si=xfxu-YecHGvgWwbP) the player (especially new ones) with every possible option that is available to their character at that point and expecting them to read through every option to figure out which would be the best one for them. Reduces decision fatigue while still allowing enough autonomy and freedom of customisation. (**_K.I.S.S._**)
 
-> ₄ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors. (**_Replayability_**)
+> ₄ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors. (**__Specialisation, Replayability_**)
 
 ## Feat lines
 
