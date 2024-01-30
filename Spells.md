@@ -21,6 +21,8 @@ Allows interacting with game world objects in more intricate ways, usually as a 
 
 ## Spell slots
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/1e2c213b-af3f-47d0-bd14-d1a71d272863)
+
 A spell slot represents a spell that the player can activate by pressing the button/key for that spell on the GUI/keyboard.
 
 A player has a limited amount of spell slots (as determined by their class), and therefore their range of spell options to use at any time is limited.
