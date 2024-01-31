@@ -55,7 +55,7 @@ Mostly governed by the [Cursing attribute](https://github.com/Arcanorum/roguewor
 
 These kinds of complex abilities can have a wide range of passive and active effects.
 
-When allowing multiple of them to be stacked on the same entity at the same time, they can potentially interact with each other in certain combinations that may be detrimental to the game (from simply being overpowered leading to them becoming meta, to being buggy and potentially abusable).
+When allowing multiple of them to be stacked on the same entity at the same time, they can potentially interact with each other in certain combinations that may be detrimental to the game (from simply being [overpowered](https://wiki.guildwars.com/wiki/55_Monk) leading to them becoming meta, to being buggy and potentially abusable).
 
 Due to development constraints (i.e. not being a large team of full-time experienced RPG designers), the project doesn't want to have to deal with the design and implementation complications associated with allowing stacking effects and having to balance and bug-fix around them constantly as new weird interactions are discovered.
 
