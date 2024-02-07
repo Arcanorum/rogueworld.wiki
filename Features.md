@@ -27,8 +27,6 @@ The feature interaction matrix is not intended to serve as authoritative documen
 - Inventory
 - Crafting
   - Recipes
-- Races
-  - Racial traits
 - Accounts
   - Skins
 - Wards
