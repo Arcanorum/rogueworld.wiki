@@ -15,7 +15,7 @@ The beginner class that all players have access to from the start.
 - +1 Dexterity AP scaling point
 > Mostly just to limit the range of spell options (since there are very few spells that have dexterity as an AP requirement) that are available to new players (who all start off as humans) to avoid overwhelming them. This bonus is particularly useful to new players as the first classes they get access to are the Warrior and Hunter, which both simply get one of their main focuses (ranged DPS) boosted by this bonus, while not adding additional complexity for them to manage at this early stage.
 
-#### Dwarf
+### Dwarf
 
 Another beginner class , and the first to introduce a magic attribute related boost. This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this class)
 
