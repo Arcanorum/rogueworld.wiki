@@ -39,9 +39,13 @@ TODO
 
 ### Ward
 
+passive buff area of effect around a fixed location.
+
 TODO
 
 ### Minion
+
+spawns an allied creature that follows the target around (usually the caster, but can be made to follow other allies). specific effect depends on the creature type.
 
 TODO
 
