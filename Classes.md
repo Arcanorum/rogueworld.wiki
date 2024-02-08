@@ -1,4 +1,4 @@
-# Classes
+## Purpose
 
 The playable classes in the game are primarily a way of grouping attributes that a player can gain points in around a particular theme or character archetype, allowing them a degree of personal expression and roleplaying.
 
