@@ -27,6 +27,28 @@ A spell slot represents a spell that the player can activate by pressing the but
 
 A player has a limited amount of spell slots (as determined by their class), and therefore their range of spell options to use at any time is limited.
 
-How much of a focus a class has on casting spells is heavily influenced by its attribute point scaling, and by how many spell slots that class has. More magical classes have more spell slots, which allows them to have more more spells available to cast at once.
+How much of a focus a class has on casting spells is heavily influenced by its attribute point distribution, and by how many spell slots that class has. More magical classes have more spell slots, which allows them to have more more spells available to cast at once.
 
 When another spell is selected to be unlocked from the feats menu, it must be slotted into one of the player's spell slots, and will replace whatever spell is already there.
+
+## Spell types
+
+### Basic
+
+TODO
+
+### Ward
+
+TODO
+
+### Minion
+
+TODO
+
+### Enchantment
+
+See [Enchantments](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses#enchantments).
+
+### Curse
+
+See [Curses](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses#curses).
