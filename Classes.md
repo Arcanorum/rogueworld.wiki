@@ -4,31 +4,21 @@ The playable classes in the game are primarily a way of grouping attributes that
 
 The main way items are used, with class-synergies for most item types, where optimal usage would require the team to distribute items among the members according to who would get the most value out of that item (**_Reciprocity_**).
 
-### Attribute scaling
+### Attribute points
 
-_"Attribute scaling"_ refers to how many points in each attribute a character gains per character level.
-
-Attribute points (APs) are applied to a character automatically based on this scaling. They don't need to be (and can't be) manually spent/assigned to a user's choice of attributes.
+Attribute points (APs) are applied to a character all at once based on their pre-defined distribution. They don't need to be (and can't be) manually spent/assigned to a user's choice of attributes.
 
 This is done to simplify the class attribute system for unfamiliar players and reduce the amount of decisions they need to make (**_K.I.S.S._**), instead of giving them some unspent/unassigned attribute points every level and leaving it up to them to pick which attributes to spend the points on, which they may not understand and get wrong if they aren't familiar with RPGs (**_Pick up and play_**). While this lacks the flexibility and depth that more invested RPG players may expect, it massively reduces the scope to design and balance around when it comes to ensuring that each class is viable, which helps keep development more manageable.
 
-This system is also intended to allow low level characters to be more similar and flexible in their roles in the team early on, as there isn't as much need for role specialisation early on due to most players still being involved in gathering resources, exploring the map, and getting themselves established.
+The ability for anyone to use generic items roughly as well as each other regardless of class allows them to just use whatever they have available to them at the time, while the team is still gearing up and gradually acquiring class-specific items, that they can then start to redistribute among each other to better take advantage of their respective class attributes. As characters gain more levels, players are increasingly shepherded into conforming to the specialised role of their class, based on their attribute point distribution (**_Specialisation_**).
 
-The ability for anyone to use generic items roughly as well as each other regardless of class allows them to just use whatever they have available to them at the time, while the team is still gearing up and gradually acquiring class-specific items, that they can then start to redistribute among each other to better take advantage of their respective class attributes. As characters gain more levels, players are increasingly shepherded into conforming to the specialised role of their class, based on their accumulated attribute points (**_Specialisation_**).
+A level 1 Witch Doctor may be able to wield a basic sword and use it almost as effectively as a level 1 Warrior, but if the power of the sword scales with the Strength attribute, as the Witch Doctor and the Warrior gain levels, the sword becomes relatively more effective when used by a Warrior, as they have APs in Strength and the Witch Doctor doesn't, so they should give the sword (or whatever other items they have that another class would benefit more from) to them instead (and vice versa) (**_Reciprocity_**).
 
-A level 1 Witch Doctor may be able to wield a basic sword and use it almost as effectively as a level 1 Warrior, but if the power of the sword scales with the Strength attribute, as the Witch Doctor and the Warrior gain levels, the sword becomes relatively more effective when used by a Warrior, as they gain APs in Strength and the Witch Doctor doesn't, so they should give the sword (or whatever other items they have that another class would benefit more from) to them instead (and vice versa) (**_Reciprocity_**).
+More specialised classes with different attribute point arrangements may be added in the future based on demand.
 
-More specialised classes with different attribute scaling arrangements may be added in the future based on demand.
+Additional options become available to players seeking more depth in character customisation in the form of optional feats each level, and race selection.
 
-Additional options become available to players seeking more depth in character customisation in the form of optional feats each level.
-
-Each character starts at level 1, with 8 attribute points in total assigned to various attributes.
-
-Every time they level up, they gain another 8 attribute points, assigned to those same attributes, in the same ratio.
-
-Each level 20 character should have a total of 160 attribute points across all of their attributes (20 levels x 8 attribute points per level).
-
-The max level of 20 is just a rough baseline number to design around, which may change based on testing.
+Each class provides 8 attribute points in total to a character.
 
 ### Limit initial class options
 The new user experience for many RPGs can be very overwhelming for those not familiar with the genre, being bombarded by many options for character customisation (classes, races, perks, stats, appearance, etc.).
@@ -48,7 +38,7 @@ Not front-loading the tutorial of the game like this avoids the first few minute
 
 **Summary:** The most basic class (_**K.I.S.S.**_), that serves to familiarise players to the core elements of the game (_**Pick up and play**_), and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength | 5
 Dexterity | 2
@@ -66,7 +56,7 @@ Cursing | 1
 
 **Unlocked at:** Level 15 Warrior
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength | 2
 Dexterity | 5
@@ -84,7 +74,7 @@ Cursing |
 
 **Unlocked at:** Level 15 Hunter
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength | 4
 Dexterity |
@@ -102,7 +92,7 @@ Cursing |
 
 **Unlocked at:** Level 15 Paladin
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength |
 Dexterity | 2
@@ -120,7 +110,7 @@ Cursing |
 
 **Unlocked at:** Level 15 Druid
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength |
 Dexterity |
@@ -138,7 +128,7 @@ Cursing | 4
 
 **Unlocked at:** Level 15 Witch Doctor
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength |
 Dexterity |
@@ -162,7 +152,7 @@ Elements of this were incorporated into the Druid and Occultist, able to summon 
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength |
 Dexterity |
@@ -180,7 +170,7 @@ Elements of this were incorporated into the Hunter, such as careful planning via
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength | 3
 Dexterity | 4
@@ -194,7 +184,7 @@ AoE area denial combining wards and curses, inverse of wards being supportive ab
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength |
 Dexterity |
@@ -208,7 +198,7 @@ Offensive generalist with no team support capacity.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Scaling
+Attribute | Points
 -- | --
 Strength | 5
 Dexterity |
