@@ -34,6 +34,10 @@ Spawning minions and temporary environmental constructs.
 
 Minions should offer some extra opportunity to players, not take it away from them. Should allow teammates to work together easier, instead of making other players redundant.
 
+Summoning spells can be cast on allies, to make the summoned minion follow and protect that ally as if they had summoned it themselves, essentially turning minions from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
+
+If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
+
 ## Enchanting
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/07940b54-72a8-451e-a142-afa8ccd07a0c' height='64px' style="image-rendering: pixelated;">
