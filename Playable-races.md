@@ -10,37 +10,38 @@ The beginner class that all players have access to from the start.
 
 **Feats**:
 - Logging I
-- +1 Dexterity AP scaling point
+- +1 Dexterity AP
 > Mostly just to limit the range of spell options (since there are very few spells that have dexterity as an AP requirement) that are available to new players (who all start off as humans) to avoid overwhelming them. This bonus is particularly useful to new players as the first classes they get access to are the Warrior and Hunter, which both simply get one of their main focuses (ranged DPS) boosted by this bonus, while not adding additional complexity for them to manage at this early stage.
 
 ## Dwarf
 
 Another beginner class , and the first to introduce a magic attribute related boost. This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this class)
 
+**Feats**:
 - Mining I
-- +1 Warding AP scaling point
+- +1 Warding AP
 
 
 ## Orc
 
 TODO
 
-Feats:
+**Feats**:
 - Berserker
-- +1 Cursing AP scaling point
+- +1 Cursing AP
 
 ## Serpis
 
 TODO
 
-Feats:
+**Feats**:
 - ???
-- +1 Summoning AP scaling point
+- +1 Summoning AP
 
 ## Elf
 
 TODO
 
-Feats:
+**Feats**:
 - Foraging I
-- +1 Enchanting AP scaling point
+- +1 Enchanting AP
