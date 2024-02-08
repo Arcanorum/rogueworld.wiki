@@ -39,7 +39,7 @@ TODO
 
 ### Ward
 
-passive buff area of effect around a fixed location.
+passive buff (or occasionally debuff) area of effect around a fixed location.
 
 TODO
 
