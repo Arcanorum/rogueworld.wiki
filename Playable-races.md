@@ -17,31 +17,38 @@ The beginner class that all players have access to from the start.
 
 Another beginner class , and the first to introduce a magic attribute related boost. This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this class)
 
+**Unlocked at:** Level 15 Human
+
 **Feats**:
 - Mining I
 - +1 Warding AP
-
 
 ## Orc
 
 TODO
 
+**Unlocked at:** Level 15 Dwarf
+
 **Feats**:
 - Berserker
 - +1 Cursing AP
-
-## Serpis
-
-TODO
-
-**Feats**:
-- ???
-- +1 Summoning AP
 
 ## Elf
 
 TODO
 
+**Unlocked at:** Level 15 Orc
+
 **Feats**:
 - Foraging I
 - +1 Enchanting AP
+
+## Serpis
+
+TODO
+
+**Unlocked at:** Level 15 Elf
+
+**Feats**:
+- ???
+- +1 Summoning AP
