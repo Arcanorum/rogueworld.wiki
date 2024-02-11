@@ -2,6 +2,8 @@
 
 ### Welcome to the Rogueworld development wiki!
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/583b7c46-36ea-4c94-9ee3-7dd514df6847)
+
 Here can be found everything related to the development of the game Rogueworld, in particular design documentation.
 
 # Game design
