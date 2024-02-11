@@ -7,7 +7,7 @@ Spells encompass a variety of miscellaneous magical abilities that add depth and
 - Situational effects, some spells may seem very weak or pointless when used incorrectly, but when the player knows how it is meant to be used they are potentially very powerful.
 - Offers a lot of versatility for appropriately prepared players, with several options for how to deal with situations.
 - Rewards precision and awareness of the statuses of creatures. For example, not cursing a target that is already cursed, or overlapping the ranges of different ward types so that their effects stack.
-- More spell options gradually open up to the player as their character level increases and they unlock more magic focused classes.
+- More spell options gradually open up to the player as their character level increases, and as they unlock more magic focused classes.
 
 The list of spells and their requirements can be found at https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=766021736
 
@@ -39,15 +39,21 @@ TODO
 
 ### Ward
 
-passive buff (or occasionally debuff) area of effect around a fixed location.
+Creates a fixed-position passive area of effect around the caster's current location.
 
-TODO
+Wards are typically some kind of passive buff for allies within range (usually those that include Enchanting as part of the AP requirements), though some are offensive in nature and cause some kind of debuff on enemies within range (usually those that include Cursing as part of the AP requirements).
 
-### Minion
+Given that they have an area of effect, multiple wards can be deployed near each other to create areas where their ranges overlap and where the effects of each can be stacked together.
 
-spawns an allied creature that follows the target around (usually the caster, but can be made to follow other allies). specific effect depends on the creature type.
+Mostly governed by the [Warding attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#warding).
 
-TODO
+### Summon
+
+Spawns an allied creature that follows the target around (usually the caster, but can be cast on allies to bind the summon to them instead). The specific abilities  of the creature and what effects it has depends on the creature type.
+
+Summons that include Enchanting as part of the AP requirements are typically supportive, and those that include Cursing as part of the AP requirements are typically offensive.
+
+Mostly governed by the [Summoning attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#summoning).
 
 ### Enchantment
 
