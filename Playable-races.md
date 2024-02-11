@@ -6,6 +6,8 @@ Races are simply a way to augment the existing core class-based system by allowi
 
 ## Human
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/7ee55c06-bae1-41ca-948e-8f51f0f485c2)
+
 The beginner class that all players have access to from the start.
 
 **Feats**:
@@ -14,6 +16,8 @@ The beginner class that all players have access to from the start.
 > Mostly just to limit the range of spell options (since there are very few spells that have dexterity as an AP requirement) that are available to new players (who all start off as humans) to avoid overwhelming them. This bonus is particularly useful to new players as the first classes they get access to are the Warrior and Hunter, which both simply get one of their main focuses (ranged DPS) boosted by this bonus, while not adding additional complexity for them to manage at this early stage.
 
 ## Dwarf
+
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/1963c092-feb2-4f12-a3d0-c223d94180ae)
 
 Another beginner class , and the first to introduce a magic attribute related boost. This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this class)
 
@@ -25,6 +29,8 @@ Another beginner class , and the first to introduce a magic attribute related bo
 
 ## Orc
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/e3ddd5aa-887d-4cc8-8f2b-021a89388bb6)
+
 TODO
 
 **Unlocked at:** Level 15 Dwarf
@@ -35,6 +41,8 @@ TODO
 
 ## Elf
 
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/8baee948-3748-4930-a82f-1df2781e7649)
+
 TODO
 
 **Unlocked at:** Level 15 Orc
@@ -44,6 +52,8 @@ TODO
 - +1 Enchanting AP
 
 ## Serpis
+
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/43ea2878-affb-4238-bcea-daf5072295a7)
 
 TODO
 
