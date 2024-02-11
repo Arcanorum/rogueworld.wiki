@@ -8,10 +8,11 @@ Races are simply a way to augment the existing core class-based system by allowi
 
 ![image](https://github.com/Arcanorum/rogueworld/assets/9785268/7ee55c06-bae1-41ca-948e-8f51f0f485c2)
 
-The beginner class that all players have access to from the start.
+The beginner race that all players have access to from the start.
 
 **Feats**:
 - Logging I
+> Gives immediate ability to gather from the most abundant resource node (pine trees), and means that the tribe only then needs someone to have a mining feat for metal to then be able to access everything they need to be able to craft entry tier items (pine/iron) of all basic types (sword, shield, bow, arrows, staff).
 - +1 Dexterity AP
 > Mostly just to limit the range of spell options (since there are very few spells that have dexterity as an AP requirement) that are available to new players (who all start off as humans) to avoid overwhelming them. This bonus is particularly useful to new players as the first classes they get access to are the Warrior and Hunter, which both simply get one of their main focuses (ranged DPS) boosted by this bonus, while not adding additional complexity for them to manage at this early stage.
 
@@ -19,13 +20,14 @@ The beginner class that all players have access to from the start.
 
 ![image](https://github.com/Arcanorum/rogueworld/assets/9785268/1963c092-feb2-4f12-a3d0-c223d94180ae)
 
-Another beginner class , and the first to introduce a magic attribute related boost. This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this class)
+Another beginner race, and the first to introduce a magic attribute related boost.
 
 **Unlocked at:** Level 15 Human
 
 **Feats**:
 - Mining I
 - +1 Warding AP
+> This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this race), which helps reduce the amount of new stuff they can be exposed to when playing this race when compared to human, and keeps those new things relatively simple as wards spells tend to be quite simple to use and have easy to understand effects.
 
 ## Orc
 
