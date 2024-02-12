@@ -30,11 +30,13 @@ Wards that include some aspect of the cursing attribute typically cause an offen
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/5abcda37-3582-403b-b659-31bebe489333' height='64px' style="image-rendering: pixelated;">
 
-Spawning minions and temporary environmental constructs.
+Spawning minions and temporary environmental constructs. The term "summon" refers to the thing that is spawned.
 
-Minions should offer some extra opportunity to players, not take it away from them. Should allow teammates to work together easier, instead of making other players redundant.
+Summons should offer some extra opportunity to players, not take it away from them. Should allow teammates to work together easier, instead of making other players redundant.
 
-Summoning spells can be cast on allies, to make the summoned minion follow and protect that ally as if they had summoned it themselves, essentially turning minions from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
+Summoning spells can be cast on allies, to make the summoned entity follow and protect that ally as if they had summoned it themselves, essentially turning summons from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
+
+For example, the classes that have some melee focus of warrior and paladin (and hunter to an extent) are likely to be at the front and attracting the most attention from enemies and taking the most incoming attacks, but the classes with a focus on ranged attacks that also have access to summoning spells of hunter, druid and occultist can spawn summons and bind them to the melee class characters so they will stay near them to give them assistance, especially if these summons would otherwise be underutilised by hanging back doing nothing at the safe range the summoner may be at.
 
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
 
