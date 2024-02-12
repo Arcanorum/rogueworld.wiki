@@ -26,6 +26,8 @@ Wards that include some aspect of the enchanting attribute typically offer a off
 
 Wards that include some aspect of the cursing attribute typically cause an offensive or defensive debuff to enemies in the area.
 
+Governs most [wards](https://github.com/Arcanorum/rogueworld/wiki/Spells#ward).
+
 ## Summoning
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/5abcda37-3582-403b-b659-31bebe489333' height='64px' style="image-rendering: pixelated;">
@@ -39,6 +41,8 @@ Summoning spells can be cast on allies, to make the summoned entity follow and p
 For example, the classes that have some melee focus of warrior and paladin (and hunter to an extent) are likely to be at the front and attracting the most attention from enemies and taking the most incoming attacks, but the classes with a focus on ranged attacks that also have access to summoning spells of hunter, druid and occultist can spawn summons and bind them to the melee class characters so they will stay near them to give them assistance, especially if these summons would otherwise be underutilised by hanging back doing nothing at the safe range the summoner may be at.
 
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
+
+Governs most [summons](https://github.com/Arcanorum/rogueworld/wiki/Spells#summon).
 
 ## Enchanting
 
