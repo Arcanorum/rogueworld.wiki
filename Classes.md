@@ -54,7 +54,7 @@ Cursing | 1
 
 **Summary:** The main ranged damage dealer (_**Specialisation**_), providing additional damage from afar, especially useful for picking off weakened enemies to remove them from a fight before they can recover (_**Purpose**_), and can also fall back on a limited set of melee weapons in a pinch if caught in close-quarters. Particularly useful in deciding when to engage through their use of long range weapons, different arrow types that are more effective against specific enemy creature types, basic summonable decoy minions to distract enemies (_**Tactics over twitch**_).
 
-**Unlocked at:** Level 15 Warrior
+**Unlocks when a game is finished with Warrior.**
 
 Attribute | Points
 -- | --
@@ -72,7 +72,7 @@ Cursing |
 
 **Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters (_**Reciprocity**_), both passively by deploying beneficial wards, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to a fair range of supportive wards and enchantments, which helps to keep them alive given their poor ranged offence options (_**Specialisation**_). Makes for a good meat-shield to benefit ranged damage dealer allies. (_**Purpose**_)
 
-**Unlocked at:** Level 15 Hunter
+**Unlocks when a game is finished with Hunter.**
 
 Attribute | Points
 -- | --
@@ -90,7 +90,7 @@ Cursing |
 
 **Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent wards to boost their spirits and allies alike (_**Tactics over twitch**_).
 
-**Unlocked at:** Level 15 Paladin
+**Unlocks when a game is finished with Paladin.**
 
 Attribute | Points
 -- | --
@@ -108,7 +108,7 @@ Cursing |
 
 **Summary:** The closest thing to a pure support role, that focuses on conditions and status effects (_**Specialisation**_), excelling at manipulating any curses on themselves and their allies, inflicting curses on themselves to heal allies, converting curses on themselves and allies into enchantments (_**Reciprocity**_), consuming curses to heal themselves, and transferring curses to enemies. Also adept at other general support duties, such as enchanting (even without curses), and providing beneficial wards, but with the most limited offensive capabilities (_**Dependency**_).
 
-**Unlocked at:** Level 15 Druid
+**Unlocks when a game is finished with Druid.**
 
 Attribute | Points
 -- | --
@@ -126,7 +126,7 @@ Cursing | 4
 
 **Summary:** The closest thing to a traditional mage, they have access to the widest range of magical abilities (_**Replayability**_), but lacking any particular speciality, being something of a highly flexible magical jack of all trades, well suited to covering duties that aren't already covered by some other role in a given team composition (_**Reciprocity**_). Given how many options they have available to them, they have the most scope for trying out creative combinations of magical effects that wouldn't otherwise be possible or viable for any other class (_**Exploration**_), and as such suits a player who already has a firm grasp of how each type of magic is applied in other classes, and who can bring this knowledge together to greater effect. Being over-reliant on their magic comes at the cost of a lack of consistent damage dealing ability through advanced weapons, and can risk becoming a worse version of some other specialist class if they focus on doing one thing and don't make effective use of their flexibility.
 
-**Unlocked at:** Level 15 Witch Doctor
+**Unlocks when a game is finished with Witch Doctor.**
 
 Attribute | Points
 -- | --
