@@ -37,7 +37,7 @@ Rogueworld is a project with three main development objectives:
   - **Exploration**: There are a lot of character build permutations to experiment with and explore the effectiveness of. Players are presented with many opportunities to try new builds, as they have to create a new character for each world generation, and can be enticed through occasional random bonuses to different character customisation options to try new character builds they may have otherwise not considered.
 
 ## Target audience
-- 16-30+. Old enough to have an attention span long enough to last around 1 hour for a full game, and also up to those old enough to have other things going on in life (jobs, hobbies, maybe kids) that a game like this would easily fit into a limited amount of free time.
+- 16-30+. Old enough to have an attention span long enough to last around 1 hour for a full game, and also up to those old enough to have other things going on in life (jobs, hobbies, maybe kids), where a game like this would easily fit into a limited amount of free time.
 - Plus immediate friends and family. People someone would want to play with.
 - Ideally played for a full session in the afternoon, at home with other people (or at someone else's house).
 - Quite often these browser games are played by kids at school/college in a library or computer lab while on their lunch break, but given the more involved nature of this kind of RPG, this is **not** the intended time when it would be played.
