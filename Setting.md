@@ -19,6 +19,8 @@ Players enter the game world as one of the regular inhabitants of a settlement w
 
 Quirky and a bit silly. Doesn't take itself too seriously. Is aware that it is a low budget pixel art video game, like a game equivalent of a B-movie.
 
+In a way a subversion and satire of the cliche "prophesied chosen-one" trope, featuring a cyclical story where epic heroes who defeat some great villain become venerated and worshipped to the point of becoming consumed by their own egos and arrogance, and end up becoming the next antagonist in a long line of fallen heroes, with this chain being disrupted by the team of players who are nothing special within the context of this world, and where their collaborative nature is in opposition to the concept of there being a single main character whom everything revolves around.
+
 The kind of thing someone can show to a bunch of friends at a casual house party, and for them to be able to jump in and have some fun quickly, without having to worry about needing to get immersed in a deep and rich world and story before they can start to enjoy the experience.
 
 #### Inspirations:
