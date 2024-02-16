@@ -22,7 +22,7 @@ The beginner race that all players have access to from the start.
 
 Another beginner race, and the first to introduce a magic attribute related boost.
 
-**Unlocked at:** Level 15 Human
+**Unlocks when a game is finished as a Human.**
 
 **Feats**:
 - Mining I
@@ -35,7 +35,7 @@ Another beginner race, and the first to introduce a magic attribute related boos
 
 TODO
 
-**Unlocked at:** Level 15 Dwarf
+**Unlocks when a game is finished as a Dwarf.**
 
 **Feats**:
 - Berserker
@@ -47,7 +47,7 @@ TODO
 
 TODO
 
-**Unlocked at:** Level 15 Orc
+**Unlocks when a game is finished as a Orc.**
 
 **Feats**:
 - Foraging I
@@ -59,7 +59,7 @@ TODO
 
 TODO
 
-**Unlocked at:** Level 15 Elf
+**Unlocks when a game is finished as a Elf.**
 
 **Feats**:
 - ???
