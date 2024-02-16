@@ -19,11 +19,11 @@ Players enter the game world as one of the regular inhabitants of a settlement w
 
 Quirky and a bit silly. Doesn't take itself too seriously. Is aware that it is a low budget pixel art video game, like a game equivalent of a B-movie.
 
-In a way a subversion and satire of the cliche "prophesied chosen-one" trope, featuring a cyclical story where epic heroes who defeat some great villain become venerated and worshipped to the point of becoming consumed by their own egos and arrogance, and end up becoming the next antagonist in a long line of fallen heroes, with this chain being disrupted by the team of players who are nothing special within the context of this world, and where their collaborative nature is in opposition to the concept of there being a single main character whom everything revolves around.
+In a way a subversion and satire of the cliche "prophesied chosen-one" trope, featuring a cyclical story where an epic hero who defeats some great villain becomes venerated and worshipped to the point of becoming consumed by their own ego and arrogance, and ends up becoming the next antagonist in a long line of fallen heroes, only to be defeated in turn by the next "chosen-one" according to some (perhaps wildly inaccurate and misinterpreted) prophecy, with this chain being disrupted by the team of players who are nothing special within the context of this world, and where their collaborative nature is in opposition to the concept of there being a single main character whom everything revolves around.
 
 The kind of thing someone can show to a bunch of friends at a casual house party, and for them to be able to jump in and have some fun quickly, without having to worry about needing to get immersed in a deep and rich world and story before they can start to enjoy the experience.
 
 #### Inspirations:
-- Early D&D or similar throwback RPGs like Dungeon Crawl Classics. Enough of a real world tone for players to contrast against the bizarre and ridiculous elements.
+- Early D&D or similar throwback RPGs like [DCC](https://www.youtube.com/watch?v=OQpdAop4oS8&t=159s). Enough of a real world tone for players to contrast against the bizarre and ridiculous elements.
 - Early RuneScape, with it's humour that is self-aware that the game is just an otherwise fairly mundane and generic fantasy RPG clicking simulator, littered with pop culture references.
 - Various [fantasy comedy](https://en.wikipedia.org/wiki/Fantasy_comedy) literary sources.
