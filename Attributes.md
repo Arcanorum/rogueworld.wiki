@@ -20,7 +20,7 @@ Traps & sneak attack items (_**Tactics over twitch**_).
 
 Area based passive effects that can be either beneficial or detrimental.
 
-Usefulness scales with the amount of players in the area. Can get a lot more value out of a ward when more players are within range, as it is simply providing it's effect to more players (_**Tactics over twitch**_).
+Usefulness scales with the amount of players in the area. Can get a lot more value out of a ward when more players are within range, as it is simply providing it's effect to more players. (_**Tactics over twitch**_)
 
 Wards that include some aspect of the enchanting attribute typically offer a offensive or defensive buff to allies in the area.
 
@@ -39,6 +39,8 @@ Summons should offer some extra opportunity to players, not take it away from th
 Summoning spells can be cast on allies, to make the summoned entity follow and protect that ally as if they had summoned it themselves, essentially turning summons from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
 
 For example, the classes that have some melee focus of warrior and paladin (and hunter to an extent) are likely to be at the front and attracting the most attention from enemies and taking the most incoming attacks, but the classes with a focus on ranged attacks that also have access to summoning spells of hunter, druid and occultist can spawn summons and bind them to the melee class characters so they will stay near them to give them assistance, especially if these summons would otherwise be underutilised by hanging back doing nothing at the safe range the summoner may be at.
+
+Summons have their own autonomy as defined by their AI scripts, which is intended to allow the summoner to have an impact outside of their own direct actions, so they don't requiring a lot of extra cognitive effort to manage, making them easier to get started with and a good option for new players (available even to the second class available, the Hunter). (_**Pick up and play**_)
 
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
 
