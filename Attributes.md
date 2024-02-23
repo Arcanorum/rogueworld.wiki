@@ -32,15 +32,19 @@ Governs most [auras](https://github.com/Arcanorum/rogueworld/wiki/Spells#aura).
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/5abcda37-3582-403b-b659-31bebe489333' height='64px' style="image-rendering: pixelated;">
 
-Spawning minions and temporary environmental constructs. The term "summon" refers to the thing that is spawned.
+Spawning additional entities into the game world. The term "summon" refers to the thing that is spawned.
+
+Summons that are able to either move around and/or have their own mechanics and AI script are sometimes called "minions". i.e. Imp, Spirit Wolf
+
+Summons that are stationary and act as a temporary environmental benefit or hazard are sometimes called "constructs". i.e. Thorns, Healing Spring
 
 Summons should offer some extra opportunity to players, not take it away from them. Should allow teammates to work together easier, instead of making other players redundant.
 
-Summoning spells can be cast on allies, to make the summoned entity follow and protect that ally as if they had summoned it themselves, essentially turning summons from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
+Summoning spells that are targetable can be cast on allies, to make the summoned entity follow and protect that ally as if they had summoned it themselves, essentially turning summons from just being something that you can use just to make yourself more powerful, into something that can be extended to the whole team.
 
 For example, the classes that have some melee focus of warrior and paladin (and hunter to an extent) are likely to be at the front and attracting the most attention from enemies and taking the most incoming attacks, but the classes with a focus on ranged attacks that also have access to summoning spells of hunter, druid and occultist can spawn summons and bind them to the melee class characters so they will stay near them to give them assistance, especially if these summons would otherwise be underutilised by hanging back doing nothing at the safe range the summoner may be at.
 
-Summons have their own autonomy as defined by their AI scripts, which is intended to allow the summoner to have an impact outside of their own direct actions, so they don't requiring a lot of extra cognitive effort to manage, making them easier to get started with and a good option for new players (available even to the second class available, the Hunter). (_**Pick up and play**_)
+Summons have their own autonomy as defined by their AI scripts, which is intended to allow the summoner to have an impact outside of their own direct actions, so they don't requiring a lot of extra cognitive effort to micromanage, making them easier to get started with and a good option for new players (available even to the second class available, the Hunter). (_**Pick up and play**_)
 
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
 
