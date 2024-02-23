@@ -35,17 +35,23 @@ When another spell is selected to be unlocked from the feats menu, it must be sl
 
 ### Basic
 
-TODO
+Unclassified and miscellaneous spells that have an instant effect when cast and nothing else.
 
-### Ward
+Often either have a relatively simple effect, or something so specific that it doesn't fit into the remit of another spell type.
+
+Basic spells are often common-pool spells that are available to most characters regardless of APs.
+
+### Aura
 
 Creates a fixed-position passive area of effect around the caster's current location.
 
-Wards are typically some kind of passive buff for allies within range (usually those that include Enchanting as part of the AP requirements), though some are offensive in nature and cause some kind of debuff on enemies within range (usually those that include Cursing as part of the AP requirements).
+Auras are typically some kind of passive buff for allies within range (often those that include Enchanting as part of the AP requirements), though some are offensive in nature and cause some kind of debuff on enemies within range (often those that include Cursing as part of the AP requirements).
 
-Given that they have an area of effect, multiple wards can be deployed near each other to create areas where their ranges overlap and where the effects of each can be stacked together.
+Given that they have an area of effect, multiple auras of different types can be deployed near each other to create areas where their ranges overlap and where the effects of each can be stacked together.
 
-Mostly governed by the [Warding attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#warding).
+Overlapping ranges of the same aura type does not stack the same effect multiple times or increase it's magnitude. This is intended to encourage players to decide among themselves on a variety of aura types to pick and have available within the team, to reduce duplication of aura types and to maximise the amount of different aura types that can be overlapped for stacked effects. (_**Specialisation**_)
+
+Mostly governed by the [Aurology attribute](https://github.com/Arcanorum/rogueworld/wiki/Attributes#aurology).
 
 ### Summon
 
