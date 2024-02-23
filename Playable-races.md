@@ -2,7 +2,13 @@
 
 To add additional depth to the game for replayability and to provide more options for character customisation and experimentation, the player can select one of the playable races for their character when joining a world.
 
-Races are simply a way to augment the existing core class-based system by allowing the user to start their character with a pre-defined set of feats already applied to the character, while additionally adding a bit of extra personal expression some role-playing opportunity.
+Races are simply a way to augment the existing core class-based system by allowing the user to start their character with a pre-defined set of feats already applied to the character, while additionally adding a bit of extra personal expression and some role-playing opportunity.
+
+To add depth to the core AP requirement system (i.e. for spells) without introducing any additional systems or increasing complexity.
+
+By offering an additional point in a single attribute for each race, this changes what spells & items are available to each class played with that race, which adds a range of extra options to consider when planning a character.
+
+> For example, a Human character with the class of either Warrior, Hunter, or Druid doesn't have any points in Enchanting, so doesn't get access to any spells that require 1 AP in Enchanting (or higher). But an Elf character gains +1 AP in Enchanting, so those same classes now have access to any spells that require 1 AP in Enchanting, in addition to any other classes that already have any amount of points in Enchanting also being increased by 1, potentially giving them access to even more options.
 
 ## Human
 
@@ -47,7 +53,7 @@ TODO
 
 TODO
 
-**Unlocks when a game is finished as a Orc.**
+**Unlocks when a game is finished as an Orc.**
 
 **Feats**:
 - Foraging I
@@ -59,7 +65,7 @@ TODO
 
 TODO
 
-**Unlocks when a game is finished as a Elf.**
+**Unlocks when a game is finished as an Elf.**
 
 **Feats**:
 - ???
