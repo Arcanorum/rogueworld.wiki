@@ -26,8 +26,8 @@ Another beginner race, and the first to introduce a magic attribute related boos
 
 **Feats**:
 - Mining I
-- +1 Warding AP
-> This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of warding spells with this race), which helps reduce the amount of new stuff they can be exposed to when playing this race when compared to human, and keeps those new things relatively simple as wards spells tend to be quite simple to use and have easy to understand effects.
+- +1 Aurology AP
+> This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of aura spells with this race), which helps reduce the amount of new stuff they can be exposed to when playing this race when compared to human, and keeps those new things relatively simple as aura spells tend to be quite simple to use due to being passive and have easy to understand effects.
 
 ## Orc
 
