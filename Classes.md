@@ -42,7 +42,7 @@ Attribute | Points
 -- | --
 Strength | 5
 Dexterity | 2
-Warding |
+Aurology |
 Summoning |
 Enchanting |
 Cursing | 1
@@ -60,7 +60,7 @@ Attribute | Points
 -- | --
 Strength | 2
 Dexterity | 5
-Warding |
+Aurology |
 Summoning | 1
 Enchanting |
 Cursing |
@@ -70,7 +70,7 @@ Cursing |
 ## Paladin
 ![paladin](https://github.com/Arcanorum/rogueworld/assets/9785268/5679147b-004c-4db2-af0b-51fea31bb565)
 
-**Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters (_**Reciprocity**_), both passively by deploying beneficial wards, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to a fair range of supportive wards and enchantments, which helps to keep them alive given their poor ranged offence options (_**Specialisation**_). Makes for a good meat-shield to benefit ranged damage dealer allies. (_**Purpose**_)
+**Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters (_**Reciprocity**_), both passively by deploying beneficial auras, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to a fair range of supportive auras and enchantments, which helps to keep them alive given their poor ranged offence options (_**Specialisation**_). Makes for a good meat-shield to benefit ranged damage dealer allies. (_**Purpose**_)
 
 **Unlocks when a game is finished with Hunter.**
 
@@ -78,7 +78,7 @@ Attribute | Points
 -- | --
 Strength | 4
 Dexterity |
-Warding | 2
+Aurology | 2
 Summoning |
 Enchanting | 2
 Cursing |
@@ -88,7 +88,7 @@ Cursing |
 ## Druid
 ![druid](https://github.com/Arcanorum/rogueworld/assets/9785268/cff2a20d-fcd2-47bc-b334-d395f9eb39c3)
 
-**Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent wards to boost their spirits and allies alike (_**Tactics over twitch**_).
+**Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent auras to boost their spirits and allies alike (_**Tactics over twitch**_).
 
 **Unlocks when a game is finished with Paladin.**
 
@@ -96,7 +96,7 @@ Attribute | Points
 -- | --
 Strength |
 Dexterity | 2
-Warding | 3
+Aurology | 3
 Summoning | 3
 Enchanting |
 Cursing |
@@ -106,7 +106,7 @@ Cursing |
 ## Witch Doctor
 ![witch-doctor](https://github.com/Arcanorum/rogueworld/assets/9785268/a78b4bbe-cf0e-43e3-bd72-9a6fe96dae53)
 
-**Summary:** The closest thing to a pure support role, that focuses on conditions and status effects (_**Specialisation**_), excelling at manipulating any curses on themselves and their allies, inflicting curses on themselves to heal allies, converting curses on themselves and allies into enchantments (_**Reciprocity**_), consuming curses to heal themselves, and transferring curses to enemies. Also adept at other general support duties, such as enchanting (even without curses), and providing beneficial wards, but with the most limited offensive capabilities (_**Dependency**_).
+**Summary:** The closest thing to a pure support role, that focuses on conditions and status effects (_**Specialisation**_), excelling at manipulating any curses on themselves and their allies, inflicting curses on themselves to heal allies, converting curses on themselves and allies into enchantments (_**Reciprocity**_), consuming curses to heal themselves, and transferring curses to enemies. Also adept at other general support duties, such as enchanting (even without curses), and providing beneficial auras, but with the most limited offensive capabilities (_**Dependency**_).
 
 **Unlocks when a game is finished with Druid.**
 
@@ -114,7 +114,7 @@ Attribute | Points
 -- | --
 Strength |
 Dexterity |
-Warding | 1
+Aurology | 1
 Summoning |
 Enchanting | 3
 Cursing | 4
@@ -132,7 +132,7 @@ Attribute | Points
 -- | --
 Strength |
 Dexterity |
-Warding | 2
+Aurology | 2
 Summoning | 2
 Enchanting | 2
 Cursing | 2
@@ -156,7 +156,7 @@ Attribute | Points
 -- | --
 Strength |
 Dexterity |
-Warding |
+Aurology |
 Summoning | 6
 Enchanting |
 Cursing | 2
@@ -174,13 +174,13 @@ Attribute | Points
 -- | --
 Strength | 3
 Dexterity | 4
-Warding |
+WarAurologyding |
 Summoning |
 Enchanting |
 Cursing | 1
 
 ### Plaguebearer
-AoE area denial combining wards and curses, inverse of wards being supportive abilities, applies negative effects across an area.
+AoE area denial combining auras and curses, applies negative effects across an area.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
@@ -188,7 +188,7 @@ Attribute | Points
 -- | --
 Strength |
 Dexterity |
-Warding | 4
+Aurology | 4
 Summoning |
 Enchanting |
 Cursing | 4
@@ -202,7 +202,7 @@ Attribute | Points
 -- | --
 Strength | 5
 Dexterity |
-Warding |
+Aurology |
 Summoning |
 Enchanting | 1
 Cursing | 2
