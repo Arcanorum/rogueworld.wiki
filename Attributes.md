@@ -14,19 +14,19 @@ Detection/damage avoidance.
 
 Traps & sneak attack items (_**Tactics over twitch**_).
 
-## Warding
+## Aurology
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/b89e3c36-b278-4711-a320-34e32b97b622' height='64px' style="image-rendering: pixelated;">
 
 Area based passive effects that can be either beneficial or detrimental.
 
-Usefulness scales with the amount of players in the area. Can get a lot more value out of a ward when more players are within range, as it is simply providing it's effect to more players. (_**Tactics over twitch**_)
+Usefulness scales with the amount of players in the area. Can get a lot more value out of an aura when more players are within range, as it is simply providing it's effect to more players. (_**Tactics over twitch**_)
 
-Wards that include some aspect of the enchanting attribute typically offer a offensive or defensive buff to allies in the area.
+Auras that include some aspect of the Enchanting attribute typically offer a offensive or defensive buff to allies in the area (sometimes called "wards").
 
-Wards that include some aspect of the cursing attribute typically cause an offensive or defensive debuff to enemies in the area.
+Auras that include some aspect of the Cursing attribute typically cause an offensive or defensive debuff to enemies in the area (sometimes called "pits").
 
-Governs most [wards](https://github.com/Arcanorum/rogueworld/wiki/Spells#ward).
+Governs most [auras](https://github.com/Arcanorum/rogueworld/wiki/Spells#aura).
 
 ## Summoning
 
