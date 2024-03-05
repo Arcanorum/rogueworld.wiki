@@ -1,3 +1,19 @@
+## Purpose
+
+TODO
+
+#### Excess AP bonus
+
+When looking the AP requirements of a spell, it is common for a character to have more than that requirement in APs.
+
+TODO: figure this out, makes early spells potentially better than upgraded versions :S
+
+> Spell A may have a requirement of 1 AP in Summoning, and a character may have 3 APs in Summoning, so the 2 extra points are of no use to this spell. Those 2 extra points may make other spells available to be unlocked, but that is not relevant to this subject.
+
+For spells, each additional point in this attribute beyond what the requirement in this attribute is for a spell are turned into a bonus that is applied to that spell.
+
+
+
 ## Strength
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/2f1f737b-b136-46d2-8a58-3bf95b697170' height='64px' style="image-rendering: pixelated;">
@@ -49,17 +65,6 @@ Summons have their own autonomy as defined by their AI scripts, which is intende
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
 
 Governs most [summons](https://github.com/Arcanorum/rogueworld/wiki/Spells#summon).
-
-#### Excess AP bonus
-
-When looking the AP requirements of a spell, it is common for a character to have more than that requirement in APs.
-
-TODO: figure this out, makes early spells potentially better than upgraded versions :S
-
-> Spell A may have a requirement of 1 AP in Summoning, and a character may have 3 APs in Summoning, so the 2 extra points are of no use to this spell. Those 2 extra points may make other spells available to be unlocked, but that is not relevant to this subject.
-
-For spells, each additional point in this attribute beyond what the requirement in this attribute is for a spell are turned into a bonus that is applied to that spell.
-
 
 ## Enchanting
 
