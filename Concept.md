@@ -4,7 +4,7 @@ Rogueworld is a subversive take on the roguelike genre, one that takes the endin
 - Players are spawned into a series of procedurally generated game worlds.
 - They must hunt down and defeat some end boss that exists somewhere out in the world.
   - _e.g. The Ender Dragon in Minecraft, but featuring  a wider roster of potential bosses._
-- When the boss is defeated, that world will then be considered completed/"saved", and a new world generation will be triggered, with players being prompted to enter this next iteration, leaving their current character behind.
+- When the boss is defeated, that world will then be considered completed/saved/rescued, and a new world generation will be triggered, with players being prompted to enter this next iteration, leaving their current character behind.
 - Players' characters don't transfer between worlds, but a player may recreate a previous character build, or try something different entirely.
   - _e.g. Experimenting with different champions/builds in each match of a MOBA, as you level up and acquire gear & abilities, but still start from scratch every match._
 - When dying on a world, the player's current character is erased. Their character cannot be respawned.
