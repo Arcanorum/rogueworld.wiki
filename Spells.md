@@ -11,6 +11,8 @@ Spells encompass a variety of miscellaneous magical abilities that add depth and
 
 The list of spells and their requirements can be found at https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=766021736
 
+## Types
+
 Spells can be roughly sorted into two groups:
 
 #### Conditional effects
@@ -18,6 +20,26 @@ These are the main way that players can activate systems that then wait for cert
 
 #### Instant effects
 Allows interacting with game world objects in more intricate ways, usually as a single immediate effect. For example, placing down an aura, or removing curses on everything in range.
+
+## Properties
+
+#### Activation time
+
+affected by mastery bonus 
+
+#### AP requirements
+
+can go up and down, when not enough the spell cannot be activated
+
+#### Variables
+
+Variables within the config of a spell represent the magnitude, power, frequency, or some other quantifiable aspect of a spell that needs to be configurable.
+
+Variables come in the form of **{_symbol_}**, where _symbol_ is usually **X**, **Y**, **Z**, **U**, **V**, or **W** (in that order, depending on how many are used), and are usually incorporated in the description string of a spell, where the symbol is replaced with the actual value of the variable when shown to the user.
+
+For example, for a spell where **X** is 10 and **Y** is 5, the description _"Deals **{X}** damage every **{Y}** seconds."_ would present as _"Deals 10 damage every 5 seconds."_
+
+These variables are made available to the functionality module (code function) of a spell to use in its logic.
 
 ## Spell slots
 
