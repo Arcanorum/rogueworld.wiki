@@ -25,7 +25,7 @@ Allows interacting with game world objects in more intricate ways, usually as a 
 
 #### Activation time
 
-affected by mastery bonus 
+Can be reduced through the [mastery bonus](https://github.com/Arcanorum/rogueworld/wiki/Mastery-bonus) system.
 
 #### AP requirements
 
