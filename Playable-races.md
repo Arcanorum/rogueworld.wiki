@@ -56,7 +56,7 @@ TODO
 **Unlocks when a game is finished as an Orc.**
 
 **Feats**:
-- Foraging I
+- Marksman
 - +1 Enchanting AP
 
 ## Serpis
