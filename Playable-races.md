@@ -17,7 +17,7 @@ By offering an additional point in a single attribute for each race, this change
 The beginner race that all players have access to from the start.
 
 **Feats**:
-- Logging I
+- Logging
 > Gives immediate ability to gather from the most abundant resource node (pine trees), and means that the team only then needs someone to have a mining feat for metal to then be able to access everything they need to be able to craft entry tier items (pine/iron) of all basic types (sword, shield, bow, arrows, staff).
 - +1 Dexterity AP
 > Mostly just to limit the range of spell options (since there are very few spells that have dexterity as an AP requirement) that are available to new players (who all start off as humans) to avoid overwhelming them. This bonus is particularly useful to new players as the first classes they get access to are the Warrior and Hunter, which both simply get one of their main focuses (ranged DPS) boosted by this bonus, while not adding additional complexity for them to manage at this early stage.
@@ -31,7 +31,7 @@ Another beginner race, and the first to introduce a magic attribute related boos
 **Unlocks when a game is finished as a Human.**
 
 **Feats**:
-- Mining I
+- Mining
 - +1 Aurology AP
 > This opens up more options to minimal other classes (only Warrior and Hunter get access to any kind of aura spells with this race), which helps reduce the amount of new stuff they can be exposed to when playing this race when compared to human, and keeps those new things relatively simple as aura spells tend to be quite simple to use due to being passive and have easy to understand effects.
 
@@ -56,7 +56,7 @@ TODO
 **Unlocks when a game is finished as an Orc.**
 
 **Feats**:
-- Marksman
+- Forager
 - +1 Enchanting AP
 
 ## Serpis
