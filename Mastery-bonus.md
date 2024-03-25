@@ -12,7 +12,7 @@ Having more than the required APs for a spell/item should still offer some benef
 
 For spells and items, each additional point in an attribute beyond what the requirement in that attribute is for a spell/item are turned into a bonus that is applied to that spell/item, in the form of a reduction in activation time, where a greater difference between the required APs and APs a character has results in a greater reduction.
 
-> For example, if the bonus per point difference is 10%, then for a spell/item with an AP requirement of 2 (in any attribute, or combination of), if the character has 5 points in that attribute, then the difference is 3, so they would gain a 30% reduction (3 x 10%), or that spell/item activates in 70% of the normal time.
+> For example, if the bonus per point difference is 10% (0.1), then for a spell/item with an AP requirement of 2 (in any attribute, or combination of), if the character has 5 points in that attribute, then the difference is 3, so they would gain a 27% reduction (see formula section for why it isn't 30%), or that spell/item activates in 73% of the normal time.
 
 > This bonus value (e.g. 10%) can be configured per spell/item, to combat instances where the reduction in activation rate for certain spells/items needs to be able to be adjusted/limited for balance reasons.
 
@@ -20,8 +20,35 @@ For spells and items, each additional point in an attribute beyond what the requ
 
 This creates an interesting dilemma for the player, where they can continue to use a weaker spell/item that they can use more often due to the activation time reduction, or a more powerful spell/item with higher AP requirements that therefore takes longer to use due to it being closer to their character's own APs, reducing the difference between the APs and thus a lower/no reduction.
 
-Consider the following chart, that demonstrates an example range of spells/items with different requirements in any given attribute, and the bonus for each of those spells/items when used by a range of characters with different amounts of points in that given attribute:
+Consider the following chart, that illustrates a range of spells/items with different requirements in any given attribute, and the bonus for each of those spells/items (note this chart doesn't factor in the compound effect of each decrease) when used by a range of characters with different amounts of points in that given attribute:
 
 <img width='50%' src="https://github.com/Arcanorum/rogueworld/assets/9785268/c3d4e418-7363-4ba8-b380-5b09f96e2832" />
 
+### Formula
+
+The formula for this bonus works as a [compound percentage decrease](https://www.youtube.com/watch?v=jMRro6cKljw), not a simple flat value based on the AP  requirement difference.
+
+If it worked using a simple total percentage value, then for an AP requirement difference of 5 with a reduction per point difference of 20%, then the reduction would be 100% reduction (5 x 20%), so the item or spell would activate instantly, or even in negative time if over 100% difference which doesn't make sense.
+
+So an example of the correct formula would look like the following. Assume the reduction per point difference is 10% and that the difference is 3.
+
+```
+Find the reduction percentage from one point
+    1
+- 0.1 (10%)
+  ___
+  0.9
+
+Find the compound reduction percentage for all points
+  0.9
+^   3 (AP difference)
+  _____
+  0.729
+
+Round up to 2 decimal places to find the final multiplier
+  0.73 (27% reduction)
+```
+
 // TODO what about multiple attribute requirements? provide more concrete examples, in particular with items
+
+// TODO what about reductions from other sources? like if I have 30% reduction from this mastery and another 20% reduction from something else (like a feat)? which is applied first?
