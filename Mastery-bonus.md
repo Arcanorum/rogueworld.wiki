@@ -30,6 +30,8 @@ The formula for this bonus works as a [compound percentage decrease](https://www
 
 If it worked using a simple total percentage value, then for an AP requirement difference of 5 with a reduction per point difference of 20%, then the reduction would be 100% reduction (5 x 20%), so the item or spell would activate instantly, or even in negative time if over 100% difference which doesn't make sense.
 
+This way, every additional point of difference has a smaller and smaller effect, eventually to the point that more points have no effect (since the multiplier is rounded up to the second decimal place), or a maximum of 99% reduction.
+
 So an example of the correct formula would look like the following. Assume the reduction per point difference is 10% and that the difference is 3.
 
 ```
@@ -48,6 +50,8 @@ Find the compound reduction percentage for all points
 Round up to 2 decimal places to find the final multiplier
   0.73 (27% reduction)
 ```
+
+> This is a subtle hidden mechanic that is not explicitly shown to the user, but provides additional depth that they can explore.
 
 // TODO what about multiple attribute requirements? provide more concrete examples, in particular with items
 
