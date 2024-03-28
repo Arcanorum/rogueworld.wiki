@@ -40,6 +40,8 @@ Restricting access to certain feats behind a time-gate like this is intended to 
 
 It also means that early-game feats (like those for gathering & crafting) won't be competing with as many other feats for a chance to appear in the list of options when a player goes to spend their feat points.
 
+It also allows for specific feats to be made available in a steady and controlled rate that doesn't risk bombarding new players with more options than they know what to do with at first, especially for more advanced spells, where the player should be given some time to get familiar with the game first and be presented with options as they are more ready for them. (**_Pick up and play_**)
+
 ## Feats list
 
 https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=1909510516
