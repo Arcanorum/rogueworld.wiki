@@ -18,7 +18,7 @@ Feat points can be spent on available¹ feats to unlock² them through the feats
 
 When choosing a feat to unlock, the player is presented with a limited³ range of options (3 or 4?) that are randomly picked from the feats that are currently available to them. This set of options is reset every time they unlock a feat.⁴ 
 
-> ¹ Available: A feat for which all of the requirements to be able to unlock it have been met, but that has **not** yet actually been unlocked, so cannot yet be used by that player. The availability of a feat may be determined by a character's attribute points, class, and previously unlocked feats. When checking the attribute point requirements of a feat, it is important to check against the APs of the level the character would have been at when they gained that feat point, **not** their current level, or this may incentivize players to stock up their feat points (or just go AFK and come back when they are a higher level) and only spend them at a higher character level when they know the better feats they want have been made available, to skip earlier (and generally weaker) feat options that have lower AP requirements.
+> ¹ Available: A feat for which all of the requirements to be able to unlock it have been met, but that has **not** yet actually been unlocked, so cannot yet be used by that player. The availability of a feat may be determined by a character's attribute points, level, and previously unlocked feats. When checking the level requirements of a feat, it is important to check against the level the character would have been at when they gained that feat point, **not** their current level, or this may incentivize players to stock up their feat points (or just go AFK and come back when they are a higher level) and only spend them at a higher character level when they know the better feats they want have been made available, to skip earlier (and generally weaker) feat options that have lower level requirements. Also, it is important when checking the AP requirements of a feat to check the against the character's base APs, **not** their current overall value, as some attributes can be temporarily boosted with "virtual" APs.
 
 > ² Unlocked: An feat that came up as an available option that the player then chose, and that they can now use. Once a feat is unlocked, it is no longer available and won't come up again in the pool of potential feats to pick from, so can't be picked multiple times.
 
@@ -26,11 +26,37 @@ When choosing a feat to unlock, the player is presented with a limited³ range o
 
 > ₄ With some weighting towards other available feats in the same line to make continuing that line and specialising further a bit easier. Like upgrades in Vampire Survivors. (**_Specialisation, Replayability_**)
 
-## Feat lines
+## Feat types
+
+#### Passive
+
+Feats that provide some constant benefit to the player once they are unlocked are considered "passive", such as the ability to craft a new item, or an increase to their attack rate with a certain weapon type.
+
+Passive feats are generally simple effects that just work in the background for the player and cannot be "activated".
+
+Particularly useful for new players who are still exploring the mechanics and who shouldn't be overwhelmed with too many complex spells.
+
+Giving them a range of passive feats first allows them to pile up a few passive effects that help them over the whole duration of the game, similar to [stack stick](https://youtu.be/I2PmhCpoonU?si=4OJgsZlVKyMk0w5W) characters in other games that are easy to be effective with and are generally noob friendly, but have a low skill ceiling.
+
+#### Spells
+
+Feats that are considered spells must be activated by the player, and usually have a target that they are cast on.
+
+Spells don't provide passive effects after being unlocked like passive feats, though the spell effect itself after being cast may have a passive bonus aspect, such as gaining HP every few seconds while under the effects of an enchantment.
+
+See [spells](https://github.com/Arcanorum/rogueworld/wiki/Spells).
+
+## Lines
 
 Certain feats require other prerequisite feats to have been unlocked before they are added to the pool of available feat options the next time the character spends a feat point. (**_Specialisation_**)
 
-For example, Bladesmith III requires Bladesmith II, which itself requires Bladesmith I.
+For example, Bladesmith III requires Bladesmith II, which itself requires Bladesmith.
+
+## Attribute point requirements
+
+Many feats, especially spells, require the player's character to have at least a certain amount of points in a range of attributes before that feat becomes available.
+
+This is to restrict feats to characters with a certain focus based on their class/race combo, so that not every character can just pick any feat, thus making certain players needed to fill certain roles in a team to get a wider use out of the range of all possible feats. (**_Specialisation_**)
 
 ## Level requirements
 
