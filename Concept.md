@@ -43,6 +43,7 @@ Effective teamwork is essential to the players' shared end goal, with the boss g
   - Cons:
     - Laning phase of each match leads to a lot of toxicity and anti-team sentiment, plays for most of the match like 5 separate 1v1s rather than a 5v5.
     - Very twitch based play and high skill floor, high barrier of entry for people who aren't such big gamers, less appealing and accessible to the more casual io game crowd.
+- Starve.io, Moomoo.io
 
 Various co-op and/or party games
 - Overcooked
