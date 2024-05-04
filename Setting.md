@@ -16,7 +16,7 @@ The setting of Rogueworld will incorporate sci-fi elements by exploring various 
 ### Knowns
 There are what the established rules and limitations of the game universe are, and in what ways they influence the world, characters, and mechanics.
 
-tower permanence, destructability, can excavate part of the tower and that will restrict where openings can appear on the surface, and the interior structure of the tower, can be exploited to remove things from existence, a particularly hard to destroy creature was removed from existence, a plane can cut itself off from a tower this way, some planes do this deliberately for towers that they get regular problems through (seal off a point of attack)
+tower permanence, destructability, can excavate part of the tower and that will restrict where openings can appear on the surface, and the interior structure of the tower, can be exploited to remove things from existence, a particularly hard to destroy creature was removed from existence, a plane can cut itself off from a tower this way, some planes do this deliberately for towers that they get regular problems through (seal off a point of attack) (the dark forest)
 the different plane types
 study of the towers, exploration/science, theories
 worship of the towers themselves, worship of other more powerful beings in other planes
@@ -24,7 +24,7 @@ worship of the towers themselves, worship of other more powerful beings in other
 ### Unknowns
 Possibilities, what the inhabitants of the universe don't know, what they are trying to find out
 
-the amount of towers in a plane, the amount of planes in a tower
+the amount of towers in a plane, the amount of planes in a tower, parallel universes
 size height/length of the towers
 the relationship between the towers and magic
 how many planes there are
