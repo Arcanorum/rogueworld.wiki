@@ -21,7 +21,7 @@ the different plane types
 study of the towers, exploration/science, theories
 worship of the towers themselves, worship of other more powerful beings in other planes
 
-#### Unknowns
+### Unknowns
 Possibilities, what the inhabitants of the universe don't know, what they are trying to find out
 
 the amount of towers in a plane, the amount of planes in a tower
