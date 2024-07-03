@@ -56,7 +56,7 @@ Magic should be for high-level play, for more skilled players, prevent new playe
 
 
 
-### Universe
+## Universe
 
 - Magic can be used to some extent by anyone and is not hereditary. Magic aptitude is strongly associated with certain personality traits, in particular things like creativity, inventiveness, and curiosity, their ability to conceive ideas in their head, or how vivid their "mind's eye" is if you will, given that magic is regarded as the practice of someone projecting their ideas about the world onto the world itself. That is not to say that anyone else cannot become better at magic through training and practice, though they will struggle to match those with a natural proficiency in it.
 
