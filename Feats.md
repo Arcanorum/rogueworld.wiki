@@ -70,4 +70,4 @@ It also allows for specific feats to be made available in a steady and controlle
 
 ## Feats list
 
-https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit#gid=1909510516
+https://docs.google.com/spreadsheets/d/1EA5FYPszOUZ4BeJnwwSdCBoW07LfOq2uroentpBYOVE/edit?gid=1772118703
