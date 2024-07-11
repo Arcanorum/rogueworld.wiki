@@ -8,17 +8,19 @@ Acts as a way to group certain game mechanics around a particular theme, and pro
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/2f1f737b-b136-46d2-8a58-3bf95b697170' height='64px' style="image-rendering: pixelated;">
 
-Melee items.
+Proficiency with melee items.
+
+Typically required for defence/damage reduction related passive effects, such as increased HP.
+
+Very simple and intuitive effects that don't require manual activation. (_**KISS**_)
 
 ## Dexterity
 
 <img src='https://github.com/Arcanorum/rogueworld/assets/9785268/3fecd56c-0dde-4b99-b550-82f8308c334b' height='64px' style="image-rendering: pixelated;">
 
-Ranged items.
+Proficiency with ranged items and traps.
 
-Detection/damage avoidance.
-
-Traps & sneak attack items (_**Tactics over twitch**_).
+Typically required for speed boost and damage avoidance related passive effects, and special attack combo based bonuses, such as dodges and counter-attacks.
 
 ## Aurology
 
@@ -83,3 +85,17 @@ Can be thought of as a loose way to express whether a spell should be considered
 Cursing is also more generally about curse manipulation, not just application, so may include things like altering existing curses in some way, or removing curses on allies.
 
 Governs most [curses](https://github.com/Arcanorum/rogueworld/wiki/Enchantments-&-Curses#curses).
+
+# Considered attributes
+
+Attributes that were thought about or partially planned, but decided not to go with for whatever reason.
+
+## Stealth
+
+Being able to sneak up on targets for surprise attacks, or avoid encounters entirely, or escape from dangerous situations.
+
+Seemed to support _**Tactics over twitch**_ well by encouraging planning of how to engage and awareness of target positioning, but stealth by it's nature doesn't really have anything to do with the team based aspect of the game, and is more suited to solitary play-styles.
+
+Stealth mechanics often add a lot of additional complexity to the codebase, with extra state to manage and [edge cases](https://www.youtube.com/watch?v=ccBQZVpVvAE) from interactions with other systems to worry about, and can lead to janky designs that have to try hard to make stealth viable while also not overpowered, or the stealth system just devolves into using a simple "invisibility" state that allows the players to bypass certain challenges entirely which seems boring and reductive.
+
+Potential to be reconsidered later, possibly being exclusive to the "evil" classes, as it would suit something like an assassin.
