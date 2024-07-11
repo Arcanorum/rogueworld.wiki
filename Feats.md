@@ -62,7 +62,7 @@ This is to restrict feats to characters with a certain focus based on their clas
 
 Feats may have a character level requirement and/or attribute point requirement(s) (especially for spells) that the player character must satisfy first before that feat becomes available.
 
-Restricting access to certain feats behind a time-gate like this is intended to allow low level characters to be more similar and flexible in their roles in the team early on, as there isn't as much need for role specialisation early on due to most players still being involved in gathering resources, exploring the map, and getting themselves established.
+Restricting access to certain feats behind a time-gate like this is intended to allow low level characters to be more similar and flexible in their roles in the team early on, as there isn't as much need for role specialisation early on due to most players still being involved in gathering resources, exploring the map, and getting familiar with each other and deciding who should do what.
 
 It also means that early-game feats (like those for gathering & crafting) won't be competing with as many other feats for a chance to appear in the list of options when a player goes to spend their feat points.
 
