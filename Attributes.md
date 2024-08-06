@@ -56,6 +56,10 @@ Summons have their own autonomy as defined by their AI scripts, which is intende
 
 If the same summon spell is cast again, the existing minion is destroyed and replaced by the new one.
 
+Minions that are created solely as a result of a spell are classified as "Ghosts", and have properties based on some existing creature, but weaker than the real thing. i.e. "Summon Spirit Wolf" may create a ghostly version of a wolf creature.
+
+Spells that are able to convert existing creatures into allies are classified as "Charms". i.e. "Charm Creature" may turn a wild creature into an ally.
+
 Governs most [summons](https://github.com/Arcanorum/rogueworld/wiki/Spells#summon).
 
 ## Enchanting
