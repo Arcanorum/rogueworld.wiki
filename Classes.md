@@ -97,8 +97,8 @@ Cursing |
 
 **Spell slots:** 1
 
-## Paladin
-![paladin](https://github.com/Arcanorum/rogueworld/assets/9785268/5679147b-004c-4db2-af0b-51fea31bb565)
+## Warden
+![warden](https://github.com/Arcanorum/rogueworld/assets/9785268/5679147b-004c-4db2-af0b-51fea31bb565)
 
 **Summary:** Hybrid melee-support, intended to be on the front lines where they can provide aid to other front line fighters (_**Reciprocity**_), both passively by deploying beneficial auras, and actively by enchanting allies, encouraging the rest of their team to move forward and get stuck into the fight. Access to the widest range of supportive auras and enchantments, which helps to keep them alive given their poor ranged offence options (_**Specialisation**_). Makes for a good meat-shield to benefit ranged damage dealer allies. (_**Purpose**_)
 
@@ -120,7 +120,7 @@ Cursing |
 
 **Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent auras to boost their spirits and allies alike (_**Tactics over twitch**_).
 
-**Unlocks when a game is finished with Paladin.**
+**Unlocks when a game is finished with Warden.**
 
 Attribute | Points
 -- | --
