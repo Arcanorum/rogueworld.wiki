@@ -68,15 +68,6 @@ Not front-loading the tutorial of the game like this avoids the first few minute
 
 **Summary:** The most basic class (_**K.I.S.S.**_), that serves to familiarise players to the core elements of the game (_**Pick up and play**_), and act as a backbone to a team composition. Primarily uses melee weapons, though also dexterous enough to use a limited assortment of ranged weapons. Intended to always be a reliable class to fall back on for anyone in a team, and a team of only Warriors should still be able to perform reasonably well, though not as well as a team with more specialised roles assigned. Access to only very basic offensive magic through low level curses, primarily to supplement their physical damage output.
 
-Attribute | Points
--- | --
-Strength | 3
-Dexterity | 2
-Aurology |
-Summoning |
-Enchanting |
-Cursing | 1
-
 **Spell slots:** 1
 
 ## Hunter
@@ -85,15 +76,6 @@ Cursing | 1
 **Summary:** The main ranged damage dealer (_**Specialisation**_), providing additional damage from afar, especially useful for picking off weakened enemies to remove them from a fight before they can recover (_**Purpose**_), and can also fall back on a limited set of melee weapons in a pinch if caught in close-quarters. Particularly useful in deciding when to engage through their use of long range weapons and basic summonable minions to distract enemies (_**Tactics over twitch**_).
 
 **Unlocks when a game is finished with Warrior.**
-
-Attribute | Points
--- | --
-Strength | 1
-Dexterity | 3
-Aurology |
-Summoning | 2
-Enchanting |
-Cursing |
 
 **Spell slots:** 1
 
@@ -104,15 +86,6 @@ Cursing |
 
 **Unlocks when a game is finished with Hunter.**
 
-Attribute | Points
--- | --
-Strength | 2
-Dexterity |
-Aurology | 3
-Summoning |
-Enchanting | 1
-Cursing |
-
 **Spell slots:** 2
 
 ## Druid
@@ -121,15 +94,6 @@ Cursing |
 **Summary:** Hybrid ranged-support, capable of aiding in combat themselves to a limited degree from a safe distance, but most useful for sending summoned nature spirits into battle to soak up incoming damage (_**Purpose**_), taking pressure off of allies (_**Reciprocity**_), and deploying potent auras to boost their spirits and allies alike (_**Tactics over twitch**_).
 
 **Unlocks when a game is finished with Warden.**
-
-Attribute | Points
--- | --
-Strength |
-Dexterity | 1
-Aurology | 2
-Summoning | 3
-Enchanting |
-Cursing |
 
 **Spell slots:** 2
 
@@ -140,15 +104,6 @@ Cursing |
 
 **Unlocks when a game is finished with Druid.**
 
-Attribute | Points
--- | --
-Strength |
-Dexterity |
-Aurology |
-Summoning |
-Enchanting | 3
-Cursing | 3
-
 **Spell slots:** 3
 
 ## Occultist
@@ -157,15 +112,6 @@ Cursing | 3
 **Summary:** The closest thing to a traditional mage, they have access to the widest range of magical abilities (_**Replayability**_), but lacking any particular speciality, being something of a highly flexible magical jack of all trades, well suited to covering duties that aren't already covered by some other role in a given team composition (_**Reciprocity**_). Given how many options they have available to them, they have the most scope for trying out creative combinations of magical effects that wouldn't otherwise be possible or viable for any other class (_**Exploration**_), and as such suits a player who already has a firm grasp of how each type of magic is applied in other classes, and who can bring this knowledge together to greater effect. Being over-reliant on their magic comes at the cost of a lack of consistent damage dealing ability through advanced weapons, and can risk becoming a worse version of some other specialist class if they focus on doing one thing and don't make effective use of their flexibility.
 
 **Unlocks when a game is finished with Witch Doctor.**
-
-Attribute | Points
--- | --
-Strength |
-Dexterity |
-Aurology | 1
-Summoning | 1
-Enchanting | 2
-Cursing | 2
 
 **Spell slots:** 3
 
@@ -182,15 +128,6 @@ Elements of this were incorporated into the Druid and Occultist, able to summon 
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Points
--- | --
-Strength |
-Dexterity |
-Aurology |
-Summoning | 3
-Enchanting |
-Cursing | 3
-
 ### Assassin
 Decided not to go with this archetype, as it goes against The Tribe pillar of _**Dependency**_, in that it is an inherently solitary playstyle, that doesn't work well with the chaos of multiple people running around in a combat encounter.
 
@@ -200,42 +137,15 @@ Elements of this were incorporated into the Hunter, such as careful planning via
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Points
--- | --
-Strength | 3
-Dexterity | 3
-Aurology |
-Summoning |
-Enchanting |
-Cursing |
-
 ### Plaguebearer
 AoE area denial combining auras and curses, applies negative effects across an area.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
 
-Attribute | Points
--- | --
-Strength |
-Dexterity |
-Aurology | 3
-Summoning |
-Enchanting |
-Cursing | 3
-
 ### Shadow Knight
 Offensive generalist with no team support capacity.
 
 Potential candidate for enemy team if a competitive mode is added to the game, where some players can play on the evil faction.
-
-Attribute | Points
--- | --
-Strength | 3
-Dexterity |
-Aurology |
-Summoning |
-Enchanting | 1
-Cursing | 2
 
 ### Monk / Priest / Healer
 I don't think a pure traditional healer class would be appropriate, given how they can make self-healing items redundant as a dedicated healer class is just a multi-purpose source of free infinite healing. Leads more into being more action oriented, vs more about planning encounters and the preparation and distribution of relevant healing items (_**Tactics over twitch**_). There should still be demand for producing and consuming healing items.
@@ -248,12 +158,3 @@ _Play on words with "sellsword" (a mercenary), but that uses some magic._
 _Similar in tone to something like a battle-mage, but not about casting basic projectile missile spells like fireball or whatever._
 
 Offensive magic user that specialises in melee combat augmented with powerful weapon enchantments, excelling at able to do single target burst damage with close range attacks.
-
-Attribute | Points
--- | --
-Strength | 3
-Dexterity |
-Aurology |
-Summoning |
-Enchanting | 3
-Cursing |
