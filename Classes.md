@@ -20,34 +20,34 @@ Additional options become available to players seeking more depth in character c
 
 #### Point distribution
 
-Each class provides 6 attribute points in total to a character.
+Each class provides 10 attribute points in total to a character.
 
-Any single attribute for a class can only have up to 3 points placed in it.
+Any single attribute for a class can only have up to 4 points placed in it.
 
-> This is done for the sake of keeping feats easy to balance around and to avoid having too many points being wasted on a character by them not offering access to many (if any) additional feats. If a character could have all 6 points put into Summoning, then at least 2 of those points would be wasted as there are no feats that require 6 points in Summoning.
+> This is done for the sake of keeping feats easy to balance around and to avoid having too many points being wasted on a character by them not offering access to many (if any) additional feats. If a character could have all 10 points put into Summoning, then at least 6 of those points would be wasted as there are no feats that require 10 points in Summoning.
 
-> Feat AP requirements are capped at 4 AP in any single attribute (max 3 from the class + 1 potential from race bonus), meaning any feats with a AP requirement of 5 or more in any attribute won't be accessible to any character (as there is no class/race combo that gives 5 points in any attribute).
+> Feat AP requirements are capped at 5 AP in any single attribute (max 4 from the class + 1 potential from race bonus), meaning any feats with a AP requirement of 6 or more in any attribute won't be accessible to any character (as there is no class/race combo that gives 6 points in any attribute).
 
 > When having an excess of points in an attribute, the mastery bonus system does offer some benefit, but this is mostly just a somewhat ham-fisted countermeasure against potentially useless APs anyway. Capping the points that a class gives any single attribute to 3 like this better addresses the root of the problem of there being ways of having too many points in an attribute beyond what actually offers some benefit.
 
 > With a higher max for the amount of points that can be put into an attribute, there is then in turn a need to provide more feats that require those higher APs, which just creates a situation where some feats end up having some contrived point distribution just to justify the fact that a character could in theory have that many points in those attributes.
 
-> Limiting the range of points that can be put into an attribute for a class to 1, 2, or 3 encourages feats to in turn be designed around this and have their AP requirements be balanced around a particular focus. For example, a spell with AP requirements of 3 Enchanting and 1 Summoning would be available to any class (or race combo) that has a primary focus (i.e. 3 points) in Enchanting and a secondary focus (i.e. 1 point) in Summoning.
+> Limiting the range of points that can be put into an attribute for a class to 1, 2, 3, or 4 encourages feats to in turn be designed around this and have their AP requirements be balanced around a particular focus. For example, a spell with AP requirements of 4 Enchanting and 1 Summoning would be available to any class (or race combo) that has a primary focus on Enchanting and a tertiary focus on Summoning.
 
 Most classes should follow the general principle of being designed around some combination of a:
-- Primary focus (3 APs); The main thing this class excels at and what they can specialise the most in, a major part of its identity.
-- Secondary focus (2 APs); The thing this class can fall back on and that gives them some amount of flexibility in their role, ideally supporting and/or augmenting their primary focus.
-- Tertiary focus (1 AP); Something that gives this class a few extra options to play with, but that doesn't greatly influence how this class is played.
+- Primary focus (4 APs); The main thing this class excels at and what they can specialise the most in, a major part of its identity.
+- Secondary focus (3 APs); The thing this class can fall back on and that gives them some amount of flexibility in their role, ideally supporting and/or augmenting their primary focus.
+- Tertiary focus (1 or 2 APs); Something that gives this class a few extra options to play with, but that doesn't greatly influence how this class is played. Can be used to introduce a limit set of new things to a player.
 
-Possible point arrangements for a class, ranging in terms of how much of a specialist the class is intended to be.
+Examples of possible point arrangements for a class, ranging in terms of how much of a specialist the class is intended to be.
 ```
-3 3          (Two primary focuses. Highly specialised and lacking flexibility.)
-3 2 1       
-3 1 1 1      (One primary focus, three tertiary focuses. Specialised in one thing, and can do several other things too to an extent.)
-2 2 2       
-2 2 1 1      (Two secondary focuses, two tertiary focuses. Some degree of specialisation, but also quite broad.)
-2 1 1 1 1
-1 1 1 1 1 1  (Six tertiary focuses. Can do a bit of everything but not very well.)
+4 4 2         (Two primary focuses, one tertiary focus. Highly specialised and lacking flexibility.)
+4 2 2 1 1
+4 3 2 1       (One primary focus, one secondary focus, and two tertiary focuses. Specialised in one thing, but can do several other things to an extent.)
+3 3 3 1
+3 3 2 2       (Two secondary focuses, two tertiary focuses. Some degree of specialisation, but also quite broad.)
+2 2 2 2 2
+2 2 2 1 1 1 1 (7 tertiary focuses. Can do a bit of everything but not very well. Try and avoid this kind of thing, as it lacks clarity and seems wasteful of the APs that could have been stacked into a single attribute to allow the character to excel at that attribute.)
 ```
 
 ### Limit initial class options
@@ -87,6 +87,8 @@ Not front-loading the tutorial of the game like this avoids the first few minute
 **Unlocks when a game is finished with Hunter.**
 
 **Spell slots:** 2
+
+_Was originally going to be called "Warden", but didn't wan't too many classes starting with "W"..._
 
 ## Druid
 ![druid](https://github.com/Arcanorum/rogueworld/assets/9785268/cff2a20d-fcd2-47bc-b334-d395f9eb39c3)
