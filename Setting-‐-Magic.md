@@ -66,6 +66,8 @@ Magic should be for high-level play, for more skilled players, prevent new playe
 
 - Most spells are not typically directly physically destructive. There are no fireballs or lightening bolts or similar depictions of magic used in combat in fiction.
 
+- There is no "elemental" magic, like fire, water, wind, earth, ice, electric, etc. magics or such that is directly usable by the player, but aspects of those themes are present within the game world, for example magical creatures such as fire elementals.
+
 - Using magic can be a strenuous activity for the user and can take some amount of time to cast (depending on the complexity and intensity of the spell), and someone can easily become exhausted quickly if using magic a lot in a short time. For this reason, in combat people still typically use traditional weapons, such as swords and bows, with magic being used situationally and sparingly as to avoid over-exertion, or even not at all with some fighters preferring to focus exclusively on their own martial prowess.
 
 - Spells that have a continuous effect over time only last for so long before they eventually fade and stop working. This can range from seconds, to minutes in some cases, but not hours or days.
