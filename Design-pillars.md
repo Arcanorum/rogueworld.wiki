@@ -65,6 +65,7 @@ The regeneration of the game world and wiping of existing characters when the ob
   - Don't assume any previous knowledge of a system or mechanic from some other game.
   - Treat every player as someone who is brand new to games in general.
   - Make it easy for non-gamer friends & family to play with an existing player.
+  - Respect each player's free time.
 - **K.I.S.S.**
   - Keep it simple, stupid.
   - Don't assume that everyone will be able to pick up every concept for a mechanic that we may think to add.
