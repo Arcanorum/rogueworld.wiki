@@ -72,8 +72,8 @@ Even within gaming, online multiplayer RPGs are relatively [niche](https://youtu
 - **K.I.S.S.**
   - Keep it simple, stupid.
   - Don't assume that everyone will be able to pick up every concept for a mechanic that we may think to add.
+  - Give players who have a low level of mechanical skill, or who just aren't that interested in moment-to-moment gameplay, a way to easily just chat or roleplay and enjoy the other player's company while adventuring, while not feeling like a burden.
   - Provide optional depth and complexity for those that want it, but keep it op-in (highly specialised classes).
 - **Tactics over twitch**
   - Reward strategising with other players to deal with encounters, over individual micro ability.
   - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
-  - Give players who have a low level of mechanical skill, or who just aren't that interested in moment-to-moment gameplay, a way to easily just chat or roleplay and enjoy the other player's company while adventuring, while not feeling like a burden.
