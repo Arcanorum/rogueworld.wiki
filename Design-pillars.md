@@ -60,12 +60,15 @@ The regeneration of the game world and wiping of existing characters when the ob
 
 ## Accessibility
 
+Even within gaming, online multiplayer RPGs are relatively [niche](https://youtu.be/34RPwDfLpKg?si=OBL9iuWtWTOgz3UV&t=344), with a high barrier to entry, and an expectation that potential players will want to spend hundreds, or thousands, of hours playing to make tangible progress and to remain relevant.
+
 **Pillars**
 - **Pick up and play**
   - Don't assume any previous knowledge of a system or mechanic from some other game.
-  - Treat every player as someone who is brand new to games in general.
+  - Treat every player as someone who is new to games in general. Don't expect anyone to be a seasoned gamer.
   - Make it easy for non-gamer friends & family to play with an existing player.
-  - Respect each player's free time.
+  - Respect each player's free time. Allow a meaningful play session to take place within a reasonable time window.
+  - Allow the game to be easily understood and interacted with by a wide range of players, of different languages, and using different devices.
 - **K.I.S.S.**
   - Keep it simple, stupid.
   - Don't assume that everyone will be able to pick up every concept for a mechanic that we may think to add.
@@ -73,3 +76,4 @@ The regeneration of the game world and wiping of existing characters when the ob
 - **Tactics over twitch**
   - Reward strategising with other players to deal with encounters, over individual micro ability.
   - Allow players with less trained reaction times/less experience in games to still be of use and not feel worse than other players, or that they are a burden to the team.
+  - Give players who have a low level of mechanical skill, or who just aren't that interested in moment-to-moment gameplay, a way to easily just chat or roleplay and enjoy the other player's company while adventuring, while not feeling like a burden.
