@@ -16,7 +16,7 @@ Address the lack of games in the multiplayer browser gaming space with a focus o
 
 Roleplaying with emphasis on frequent iterations of class archetypes/builds, especially ones that a player might not otherwise have considered trying, due the tendency for players to default to what they are used to from other games of a genre.
 
-Get players to explore more perspectives of their team than what they might used to, and be better able to empathise with the benefits and constraints of players in other roles, and develop a more holistic understanding of what good teamwork looks like within the context of the game.
+Get players to explore more perspectives of their team than what they might be used to, and be better able to empathise with the benefits and constraints of players in other roles, and develop a more holistic understanding of what good teamwork looks like within the context of the game.
 
 **Pillars**
 - **Reciprocity**
@@ -24,7 +24,7 @@ Get players to explore more perspectives of their team than what they might used
   - Prompt appreciation between players and remembrance of kind acts. _"Thanks!"_, _"I found these gems while I was exploring if you want them"_
   - Drive recognition of the player among the group. _"Timmy expanded the farm area"_, _"Janie is best at making magic gear"_.
 - **Specialisation**
-  - Sacrifice independence for power.
+  - Sacrifice independence for power. You are not a one-man-army. You are a part of a well oiled fighting machine.
   - Division of labour; Gain efficiency in something, but lack something else, become more dependent on other players, but also offer something new to the group.
 - **Dependency**
   - You depend on other players, so don't piss them off.
@@ -55,7 +55,8 @@ The regeneration of the game world and wiping of existing characters when the ob
   - Every map generation is unique, so nobody knows where the optimal places to do anything are, what the layout of the map is like, what environmental challenges they will have to deal with, and where certain valuable resources are.
   - Encourage players to explore the unknown world and gather more information to make better decisions based on.
 - **Embrace change**
-  - Less emphasis on being a long-term progression character-building sim, due to the impermanence of the characters and world instance itself.
+  - This is not a power fantasy. You are not a superhero. You are surviving against the odds, and death is expected.
+  - Less emphasis on being a long-term character-building sim focused on vertical progression, due to the impermanence of the characters and world instance itself.
   - Characters should have some feeling of being organically progressed, built to fit the team's immediate needs as they evolve, instead of being carefully planned and optimised to maximise efficiency.
 
 ## Accessibility
@@ -68,6 +69,11 @@ Even within gaming, online multiplayer RPGs are relatively [niche](https://youtu
   - Treat every player as someone who is new to games in general. Don't expect anyone to be a seasoned gamer.
   - Make it easy for non-gamer friends & family to play with an existing player.
   - Respect each player's free time. Allow a meaningful play session to take place within a reasonable time window.
+  - Play how you want
+    - Players should not feel the need to judge how optimal another player's build is before allowing them to do some content with them. (A party doing gear and skill bar checks on each other before letting someone run a dungeon with them.)
+    - Players shouldn't feel pressured into running whatever the "build of the month" is, since they can't.
+    - Not having a way to persist your character or have full control over your character customisations due to feats being random is intended to prevent meta-gaming and min-maxing, or just blindly following a build guide without exploring other options. Players should need to have a deep understanding of how each potential option randomly given to them will impact their character, and choose based on their overall character build goals rather than just checking a box.
+    - Players should be able to form groups quickly and easily, given that they don't have to wait around for another player with an optimal character for the team composition to join first. No waiting for a healer, a crowd control, etc., as anyone can go into that role as needed during the course of the game itself.
   - Allow the game to be easily understood and interacted with by a wide range of players, of different languages, and using different devices.
 - **K.I.S.S.**
   - Keep it simple, stupid.
