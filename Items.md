@@ -48,6 +48,9 @@ Can be loosely considered to be any kind of "main hand" item. Becomes the defaul
 
 - **Swords**: Deals damage at short range.
 - **Bows**: Reduces activation time of ranged attacks. Requires any arrows to be equipped.
+  - Bow type affects maximum range.
+  - Arrow damage decreases proportionally to how close the player is to the target compared to the maximum range of the bow.
+    - When the player is at maximum range (for their equipped bow) from the target, they will deal full damage, to encourage ranged attackers to maintain their distance and emphasise spatial awareness and weapon mechanics. (**_Tactics over twitch_**)
 - **Staffs**: Reduces cast time of all spells.
 
 ### Secondary
