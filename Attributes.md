@@ -10,7 +10,7 @@ Acts as a way to group certain game mechanics around a particular theme, and pro
 
 Proficiency with melee items.
 
-Typically required for defence/damage reduction related passive effects, such as increased HP.
+Typically required for offence related passive effects, such as increased physical damage dealt.
 
 Very simple and intuitive effects that don't require manual activation. (_**KISS**_)
 
@@ -21,6 +21,16 @@ Very simple and intuitive effects that don't require manual activation. (_**KISS
 Proficiency with ranged items and traps.
 
 Typically required for speed boost and damage avoidance related passive effects, and special attack combo based bonuses, such as dodges and counter-attacks.
+
+## Endurance
+
+<img src='https://github.com/Arcanorum/rogueworld/assets/9785268/todo' height='64px' style="image-rendering: pixelated;">
+
+Proficiency with defensive items.
+
+Typically required for defence/damage reduction related passive effects, such as increased HP.
+
+Very simple and intuitive effects that don't require manual activation. (_**KISS**_)
 
 ## Aurology
 
