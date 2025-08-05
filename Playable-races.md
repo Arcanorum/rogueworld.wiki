@@ -70,3 +70,15 @@ TODO
 **Feats**:
 - ???
 - +1 Summoning AP
+
+## Gargoyle
+
+![image](https://github.com/Arcanorum/rogueworld/assets/9785268/todo)
+
+TODO
+
+**Unlocks when a game is finished as an Serpis.**
+
+**Feats**:
+- ???
+- +1 Endurance AP
