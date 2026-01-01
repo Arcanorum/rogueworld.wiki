@@ -1,17 +1,22 @@
+## Overview
+
+Rogueworld is set in a familiar Middle-Earth-esque medieval fantasy world with wizards, warriors, goblins, dragons, and the like, focusing on a civilisation undergoing a rapid socioeconomic shift, in particular a growing inequaity of the wealth of it's inhabitants, and the widespread onset of a decay in the social order and falling trust in long-standing institutions.
+
+This setting is intended to act as a way to make a commentary on the direction of societies in the real world, with a focus on exploring the following topics, but using the fantasy presentation to avoid being too on the nose with the messages being presented:
+- The implications of gross wealth inequality and the concentration of power into the hands of a few.
+- The dangers of individualism and selfishness, and the importance of collective action in such situations.
+- To emphasise to the players just how much they actually depend on others for things they probably take for granted.
+
+The setting will be delivered to and explored by the players by focusing on the more granular aspects of life in such a medieval fantasy world, in particular the relationships between characters and the ways in which the growing inequality is affecting them on a personal level, rather than a single epic adventure to save the world using the power of some ancient powerful MacGuffin.
+
+This setting is intended to allow for the telling of many self-contained stories that approach the subject mater in different ways, and that present the players with varied options for how to proceed that they must decide on as a collective.
+
 ## Goals
 
-- Provide a semi-blank canvas.
-  - Facilitate players inserting their own characters and projecting their own idea about the adventures they go on within the game.
-  - Align the setting and narrative to reflect what the players actually go through on their journey, as every journey is different.
-  - There is no long-running history of this world, or an epic conflict going back generations that the player is being inserted into.
 - Present a grounded and relatable experience.
   - The player should not be "The Chosen One", or a demi-god, or a reincarnated epic hero from legend, destined to save the multi-verse from ultimate doom, or whatever, as it rarely makes sense in the context of a multiplayer game for everyone to be the main protagonist that everything revolves around.
   - Instead, players experience the journey of going from being a regular inhabitant of the game world with no noteworthy backstory of their own, starting off as just a bunch of humble peasant townsfolk, and rising to be the heroes of each other's stories through their actions, not those of some pre-defined timeline of events which they must play through.
 - Should be easy for new players to be able to get involved in and explore the game world, without feeling like they need to know a lot about the game world to be able to understand what is going on or they are doing, or feel like they are expected to have a certain base level of knowledge before stepping in. (**_Pick up and play_**)
-
-## Themes
-
-The setting of Rogueworld will incorporate sci-fi elements by exploring various concepts in theoretical physics, in particular parallel universes/multiverses, wormholes, infinities, space exploration, and warp them through a high-fantasy lens to form a set of rules upon which the game world is based.
 
 ### Knowns
 There are what the established rules and limitations of the game universe are, and in what ways they influence the world, characters, and mechanics.
@@ -20,6 +25,7 @@ tower permanence, destructability, can excavate part of the tower and that will 
 the different plane types
 study of the towers, exploration/science, theories
 worship of the towers themselves, worship of other more powerful beings in other planes
+guilds as standins for modern corporations, some competing, some colluding with each other.
 
 ### Unknowns
 Possibilities, what the inhabitants of the universe don't know, what they are trying to find out
